@@ -2198,6 +2198,54 @@
 			}
 		},
 		{
+			"id": "tOVms7h60cLLEhQgE",
+			"name": "Kinetic Energy",
+			"reference": "P129",
+			"tags": [
+				"Advantage",
+				"Power"
+			],
+			"modifiers": [
+				{
+					"id": "m9v1cDAR6SNkRAQLK",
+					"name": "Power modifier",
+					"reference": "P27",
+					"local_notes": "Elemental",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "mwKbRbmrbKdVnkk0v",
+					"name": "Power Modifier",
+					"reference": "P29",
+					"local_notes": "Super",
+					"cost_adj": "-10%",
+					"disabled": true
+				}
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "t1E1R2ISjSfSzOepu",
+			"name": "Kinetic Energy Talent",
+			"reference": "P129",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "thMur8Sjug3O7Wg8g",
 			"name": "Leech",
 			"reference": "P96",
