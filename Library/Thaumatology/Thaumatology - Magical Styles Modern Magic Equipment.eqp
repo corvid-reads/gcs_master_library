@@ -1,0 +1,42 @@
+{
+	"file_type": "equipment_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "eoiEXRspqb_RBJq2v",
+			"description": "Cigarette of Power",
+			"reference": "MSMM23",
+			"local_notes": "Price of the ingredients. Keeps for 4 weeks, lasts 5 minutes once lit",
+			"tags": [
+				"General Equipment"
+			],
+			"base_value": "20",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 20,
+				"extended_value": 20,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "e9GlY5PTz1T1GLUr2",
+			"description": "The Fog",
+			"reference": "MSMM19",
+			"local_notes": "1 dose, for a radius of 10 yards or 300 hexes of a hall, for 10 minutes",
+			"tags": [
+				"General Equipment"
+			],
+			"base_value": "750",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 750,
+				"extended_value": 750,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		}
+	]
+}
