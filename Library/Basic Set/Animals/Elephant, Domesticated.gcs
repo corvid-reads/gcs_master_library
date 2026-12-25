@@ -1544,7 +1544,7 @@
 					"id": "wf_LhEiqbFnIocbKx",
 					"sv": 1,
 					"damage": {
-						"type": "",
+						"type": "cr",
 						"base": "1d+1"
 					},
 					"usage": "Club",
@@ -1563,7 +1563,7 @@
 					],
 					"calc": {
 						"level": 12,
-						"damage": "1d+1"
+						"damage": "1d+1 cr"
 					}
 				}
 			],
@@ -1637,7 +1637,7 @@
 		}
 	],
 	"created_date": "2020-05-16T00:00:00-07:00",
-	"modified_date": "2020-06-20T13:42:00-07:00",
+	"modified_date": "2026-12-25T21:33:09+02:00",
 	"calc": {
 		"swing": "7d+1",
 		"thrust": "5d",
