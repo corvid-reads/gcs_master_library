@@ -2772,6 +2772,20 @@
 			}
 		},
 		{
+			"id": "tctgSJF5sijEuF99V",
+			"name": "Oracle (Digital)",
+			"reference": "P65",
+			"local_notes": "Works on large amounts of live data, with Research and Intelligence Analysis",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 15,
+			"calc": {
+				"points": 15
+			}
+		},
+		{
 			"id": "TwI4_n11fkJbGGqcI",
 			"name": "Order",
 			"reference": "P132",
@@ -3138,6 +3152,20 @@
 				"points": 5,
 				"level": 1,
 				"current_level": 1
+			}
+		},
+		{
+			"id": "tTj1bAQl8ssfTKYfS",
+			"name": "Protected Power (@Power@)",
+			"reference": "P69",
+			"local_notes": "+5 to resist Neutralize and to get through Resistible Static",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 5,
+			"calc": {
+				"points": 5
 			}
 		},
 		{
@@ -3619,6 +3647,26 @@
 			"levels": 1,
 			"calc": {
 				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tYw5LKQ6i2SVMiUWu",
+			"name": "Tunneling (Slow)",
+			"reference": "P85",
+			"local_notes": "2 yards per minute for each level",
+			"tags": [
+				"Advantage",
+				"Exotic",
+				"Physical"
+			],
+			"base_points": 5,
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 6,
 				"level": 1,
 				"current_level": 1
 			}
