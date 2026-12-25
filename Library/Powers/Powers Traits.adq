@@ -1833,6 +1833,24 @@
 			}
 		},
 		{
+			"id": "ttPw1YA2l8ede9agD",
+			"name": "Healing Talent",
+			"reference": "P128",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "TjcL1Gdg1kPa9EAL7",
 			"name": "Heat/Fire",
 			"reference": "P129",
@@ -1900,6 +1918,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tkVOEuAXdk7wUpaPi",
+			"name": "Heat/Fire Talent",
+			"reference": "P129",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -2032,6 +2068,24 @@
 			"base_points": 25,
 			"calc": {
 				"points": 25
+			}
+		},
+		{
+			"id": "tnq5G9StoEyNG3x7K",
+			"name": "Illusion Talent",
+			"reference": "P129",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -2326,6 +2380,24 @@
 			}
 		},
 		{
+			"id": "tgq6q_S4QT1J4DTVH",
+			"name": "Life Talent",
+			"reference": "P130",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "TKOUtwMKl918siqkD",
 			"name": "Light",
 			"reference": "P130",
@@ -2372,6 +2444,24 @@
 			}
 		},
 		{
+			"id": "t6LnbXhhl36mO-8HM",
+			"name": "Light Talent",
+			"reference": "P130",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "TB1I17UvZGnSj0ptC",
 			"name": "Machine Telepathy",
 			"reference": "P130",
@@ -2399,6 +2489,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "t3h99nA9GpEpHabua",
+			"name": "Machine Telepathy Talent",
+			"reference": "P130",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -2453,6 +2561,24 @@
 			}
 		},
 		{
+			"id": "trX5cYTgmf8ygkGa4",
+			"name": "Magnetism Talent",
+			"reference": "P131",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "TZ1CM0xLbfdlYIZy1",
 			"name": "Matter Control",
 			"reference": "P131",
@@ -2471,6 +2597,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tmS3xEa5ogkhQ1X9z",
+			"name": "Matter Control Talent",
+			"reference": "P131",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -2602,6 +2746,24 @@
 			}
 		},
 		{
+			"id": "tWF55iwGkK2DEaR2_",
+			"name": "Order Talent",
+			"reference": "P132",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "TFsJt9h_9jIGTvvHN",
 			"name": "Plant Control",
 			"reference": "P132",
@@ -2653,6 +2815,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "trcVnrZeXLKV6W8UX",
+			"name": "Plant Control Talent",
+			"reference": "P132",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -2879,6 +3059,24 @@
 			}
 		},
 		{
+			"id": "tOxSCmpI5r9vTCWEN",
+			"name": "Probability Alteration Talent",
+			"reference": "P132",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "TQZLh0B04ZRm1txUw",
 			"name": "Psychokinesis",
 			"reference": "P133",
@@ -2933,6 +3131,24 @@
 			}
 		},
 		{
+			"id": "tnF-DaH7N25bb7fHY",
+			"name": "Psychokinesis Talent",
+			"reference": "P133",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "TJO1QjreHmVaIfI46",
 			"name": "Radiation",
 			"reference": "P133",
@@ -2960,6 +3176,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tEbX6dai7vFvHFidb",
+			"name": "Radiation Talent",
+			"reference": "P133",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -3001,6 +3235,24 @@
 			}
 		},
 		{
+			"id": "tOcoFo4xTsvJzSNWH",
+			"name": "Sound/Vibration Talent",
+			"reference": "P133",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "T-9yU543v5UQisE9n",
 			"name": "Spirit Control",
 			"reference": "P134",
@@ -3036,6 +3288,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tWpxz52CIY8fHp7tK",
+			"name": "Spirit Control Talent",
+			"reference": "P134",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -3144,6 +3414,24 @@
 			}
 		},
 		{
+			"id": "tJZjsQtbyWHR-6p-F",
+			"name": "Telepathy Talent",
+			"reference": "P134",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "Tf97xeYbpPKeOMqI2",
 			"name": "Teleportation",
 			"reference": "P134",
@@ -3179,6 +3467,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tRiUtY7YdBpdFjw32",
+			"name": "Teleportation Talent",
+			"reference": "P134",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -3228,6 +3534,24 @@
 			}
 		},
 		{
+			"id": "tOmTqiiGqMD3AvwAd",
+			"name": "Time Mastery Talent",
+			"reference": "P135",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "T6DARg0kPGRoog03c",
 			"name": "Vampirism",
 			"reference": "P135",
@@ -3271,6 +3595,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tvpQUduXrmKMi2WsT",
+			"name": "Vampirism Talent",
+			"reference": "P135",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -3328,6 +3670,24 @@
 			}
 		},
 		{
+			"id": "tKmM9XslB_Or6CG3J",
+			"name": "Water Talent",
+			"reference": "P135",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "Tzfm1Htipx-bdZ2XV",
 			"name": "Weather Control",
 			"reference": "P136",
@@ -3379,6 +3739,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tIX42ZrOaP9EV1Or7",
+			"name": "Weather Control Talent",
+			"reference": "P136",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
