@@ -1,0 +1,52 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tZmgNv-uVTDJysSq9",
+			"name": "Cult Rank (@Cult@)",
+			"reference": "MSHM5,TMS21",
+			"local_notes": "Cult Secrets. Up to 5",
+			"tags": [
+				"Magic Perk",
+				"Social"
+			],
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tFDQVm_-s4LrS9DUY",
+			"name": "Extra Option, Secret Material (@Elixir@)",
+			"reference": "MSHM12,TMS24",
+			"local_notes": "Forgotten Wisdom. Make this elixir with Herb Lore, from herbs gathered with Naturalist",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tL4KZmOeicSYmd9SR",
+			"name": "Secret Spells (Hedge Magic)",
+			"reference": "MSHM13",
+			"local_notes": "Forgotten Wisdom. Allows the IQ/A spells of The Least of Spells, and Hedge Magician 1-4",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		}
+	]
+}
