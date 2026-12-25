@@ -8650,6 +8650,14 @@
 						"qualifier": "Heavy Weapons"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -8700,6 +8708,14 @@
 						"qualifier": "Heavy Weapons"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -8750,6 +8766,14 @@
 						"qualifier": "Automobile"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -8796,6 +8820,14 @@
 						"qualifier": "Architecture"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -8846,6 +8878,14 @@
 						"qualifier": "Clockwork"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -8896,6 +8936,14 @@
 						"qualifier": "Demolition"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -8942,6 +8990,14 @@
 						"qualifier": "Electrician"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -8988,6 +9044,14 @@
 						"qualifier": "Electronics Repair"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9042,6 +9106,14 @@
 						"qualifier": "Metallurgy"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9120,6 +9192,14 @@
 						"qualifier": "Micromachines"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9178,6 +9258,14 @@
 						"qualifier": "Geology"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9228,6 +9316,14 @@
 						"qualifier": "Nanomachines"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9278,6 +9374,14 @@
 						"qualifier": "Parachronic"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9342,6 +9446,14 @@
 						"qualifier": "Psychotronics"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9392,6 +9504,14 @@
 						"qualifier": "Robotics"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9442,6 +9562,14 @@
 						"qualifier": "Ships"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9492,6 +9620,14 @@
 						"qualifier": "Small Arms"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9542,6 +9678,14 @@
 						"qualifier": "Starships"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -9592,6 +9736,14 @@
 						"qualifier": "Temporal"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Engineer"
+					},
+					"modifier": -4
 				}
 			],
 			"prereqs": {
@@ -13672,6 +13824,30 @@
 				{
 					"type": "iq",
 					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Hazardous Materials"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Chemical"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Hazardous Materials"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Nuclear"
+					},
+					"modifier": -5
 				}
 			],
 			"tech_level": "",
@@ -13689,6 +13865,30 @@
 			"defaults": [
 				{
 					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Hazardous Materials"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Biological"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Hazardous Materials"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Nuclear"
+					},
 					"modifier": -5
 				}
 			],
@@ -13743,6 +13943,30 @@
 			"defaults": [
 				{
 					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Hazardous Materials"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Biological"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Hazardous Materials"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Chemical"
+					},
 					"modifier": -5
 				}
 			],
@@ -15499,6 +15723,14 @@
 						"qualifier": "Engineer"
 					},
 					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"modifier": -5
 				}
 			],
 			"tech_level": "",
@@ -15533,6 +15765,14 @@
 						"qualifier": "Engineer"
 					},
 					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"modifier": -5
 				}
 			],
 			"tech_level": "",
@@ -15557,6 +15797,14 @@
 					"name": {
 						"compare": "is",
 						"qualifier": "Computer Programming"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
 					},
 					"modifier": -5
 				}
@@ -15585,6 +15833,14 @@
 						"qualifier": "Cryptography"
 					},
 					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"modifier": -5
 				}
 			],
 			"tech_level": "",
@@ -15603,6 +15859,14 @@
 				{
 					"type": "iq",
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"modifier": -5
 				}
 			],
 			"tech_level": "",
@@ -15620,6 +15884,14 @@
 				{
 					"type": "iq",
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"modifier": -5
 				}
 			],
 			"optional_specialization": "Pure: @Optional specialty@",
@@ -15639,6 +15911,14 @@
 				{
 					"type": "iq",
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"modifier": -5
 				}
 			],
 			"tech_level": "",
@@ -15674,6 +15954,14 @@
 						"qualifier": "Navigation"
 					},
 					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"modifier": -5
 				}
 			],
 			"tech_level": "",
@@ -26815,6 +27103,14 @@
 						"qualifier": "Equines"
 					},
 					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Teamster"
+					},
+					"modifier": -3
 				}
 			],
 			"points": 1
