@@ -1976,7 +1976,7 @@
 					"id": "mOMSdlNapPhZ-GxbZ",
 					"name": "Independence",
 					"reference": "P95",
-					"cost_adj": "50%",
+					"cost_adj": "+40%",
 					"disabled": true
 				},
 				{
