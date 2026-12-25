@@ -10133,6 +10133,19 @@
 			}
 		},
 		{
+			"id": "tyADT41shzXQcmrhX",
+			"name": "Flat-Cost Signature Gear (@Item@)",
+			"reference": "B342",
+			"tags": [
+				"Perk",
+				"Social"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "tBp8Q-gJeFHzopeuI",
 			"name": "Flight",
 			"reference": "B56,P50,PSI14",
@@ -10290,6 +10303,42 @@
 			"base_points": 40,
 			"calc": {
 				"points": 40
+			}
+		},
+		{
+			"id": "teAq0a5EV_KsbRl5A",
+			"name": "Foresight",
+			"reference": "B326",
+			"local_notes": "One retroactive action per level in each game session",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t0Slje9kHsZNRoac3",
+			"name": "Foresight (@Type of Action or Situation@)",
+			"reference": "B326",
+			"local_notes": "One retroactive action per level in each game session",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -12169,6 +12218,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tJMJGrklPVw2uYU2W",
+			"name": "Impulse Points",
+			"reference": "B327",
+			"local_notes": "1 point per level to spend in play in place of character points, regain 1 per game session",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -25788,6 +25855,21 @@
 			}
 		},
 		{
+			"id": "tI288sOj7ORhOGf31",
+			"name": "Omnilingual",
+			"reference": "B327",
+			"local_notes": "Accented in every language you meet, or Native with Language Talent",
+			"tags": [
+				"Advantage",
+				"Language",
+				"Mental"
+			],
+			"base_points": 40,
+			"calc": {
+				"points": 40
+			}
+		},
+		{
 			"id": "todj00Fu5MUtTPuJt",
 			"name": "One Arm",
 			"reference": "B147",
@@ -36821,6 +36903,21 @@
 			"base_points": -5,
 			"calc": {
 				"points": -5
+			}
+		},
+		{
+			"id": "tcX99RjFUF2x-Tnf4",
+			"name": "Xeno-Omnilingual",
+			"reference": "B327",
+			"local_notes": "As Omnilingual, for every world of the campaign",
+			"tags": [
+				"Advantage",
+				"Language",
+				"Mental"
+			],
+			"base_points": 80,
+			"calc": {
+				"points": 80
 			}
 		},
 		{
