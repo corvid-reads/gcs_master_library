@@ -1,0 +1,94 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tYI-rzG7se4JIcAO7",
+			"name": "Known Spirit Name (@Spirit@)",
+			"reference": "TAB11",
+			"local_notes": "Lets you summon it with the Path of Spirit",
+			"tags": [
+				"Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tBpg2vcK1WuMDLQcU",
+			"name": "Magery (Path/Book)",
+			"reference": "TAB10,T123,B66",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"base_points": 5,
+			"points_per_level": 10,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to rituals of Path/Book magic",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 15,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tHojIg46bSQrS5eA1",
+			"name": "Path/Book Adept",
+			"reference": "TAB10,T123",
+			"local_notes": "Omits one element per level: @Elements@",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "if (entity.exists) {\n  const need = 12 + 6 * self.level;\n  var best = 0;\n  for (const skill of entity.findSkills(\"Ritual Magic\")) {\n    best = Math.max(best, skill.level);\n  }\n  best < need ? `Needs Ritual Magic at ${need}` : \"\"\n} else {\n  \"\"\n}"
+					},
+					{
+						"type": "script_prereq",
+						"script": "self.level > 3 ? \"Maximum 3 levels\" : \"\""
+					}
+				]
+			},
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tLxLUhHAh8ejzXj9u",
+			"name": "Unusual Background (Skinchange)",
+			"reference": "TAB11,T145",
+			"local_notes": "Can learn the Skinchange ritual for several shapes",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 10,
+			"calc": {
+				"points": 10
+			}
+		}
+	]
+}
