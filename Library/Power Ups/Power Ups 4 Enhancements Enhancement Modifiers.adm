@@ -271,8 +271,9 @@
 		{
 			"id": "mEPw3arucLNUneQGC",
 			"name": "Reliable",
-			"reference": "PU4:16",
-			"cost_adj": "5%"
+			"reference": "PU4:16,P109,B332",
+			"cost_adj": "5%",
+			"levels": 1
 		},
 		{
 			"id": "m7d5aNJp86rcfMm9w",
