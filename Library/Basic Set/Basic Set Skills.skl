@@ -420,7 +420,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -451,7 +451,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -478,7 +478,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -509,7 +509,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -536,7 +536,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -567,7 +567,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -594,7 +594,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -625,7 +625,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -652,7 +652,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -683,7 +683,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -710,7 +710,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -741,7 +741,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -768,7 +768,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -799,7 +799,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -826,7 +826,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -857,7 +857,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -884,7 +884,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -915,7 +915,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "@Specialty@"
+						"qualifier": "Regional"
 					},
 					"modifier": -3
 				}
@@ -7580,7 +7580,7 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "Electronics Operation"
+						"qualifier": "Electronics Repair"
 					},
 					"specialization": {
 						"compare": "is",
@@ -11407,7 +11407,7 @@
 			"defaults": [
 				{
 					"type": "iq",
-					"modifier": -5
+					"modifier": -6
 				},
 				{
 					"type": "skill",
@@ -11417,7 +11417,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "Earthlike"
+						"qualifier": "@Planet class@"
 					},
 					"modifier": -4
 				},
@@ -11429,7 +11429,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "Earthlike"
+						"qualifier": "@Planet class@"
 					},
 					"modifier": -4
 				},
@@ -11458,7 +11458,7 @@
 			"defaults": [
 				{
 					"type": "iq",
-					"modifier": -5
+					"modifier": -6
 				},
 				{
 					"type": "skill",
@@ -12410,7 +12410,7 @@
 						"compare": "is",
 						"qualifier": "Singing"
 					},
-					"modifier": -3
+					"modifier": -2
 				}
 			],
 			"prereqs": {
@@ -17505,7 +17505,8 @@
 					"name": {
 						"compare": "is",
 						"qualifier": "Mechanic"
-					}
+					},
+					"modifier": -4
 				}
 			],
 			"tech_level": "",
@@ -20324,7 +20325,7 @@
 						"compare": "is",
 						"qualifier": "Piloting"
 					},
-					"modifier": -5
+					"modifier": -4
 				}
 			],
 			"tech_level": "",
@@ -20596,7 +20597,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "Gilder"
+						"qualifier": "Glider"
 					},
 					"modifier": -2
 				},
@@ -21892,9 +21893,21 @@
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "Ritual Magic"
+						"qualifier": "Religious Ritual"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
 					},
 					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"modifier": -5
 				}
 			],
 			"points": 1
@@ -22550,7 +22563,19 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "Force"
+						"qualifier": "Force Shield"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Shield"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Shield"
 					},
 					"modifier": -2
 				}
@@ -22584,6 +22609,18 @@
 						"qualifier": "Buckler"
 					},
 					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Shield"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Shield"
+					},
+					"modifier": -2
 				}
 			],
 			"points": 1
@@ -22603,6 +22640,30 @@
 				{
 					"type": "dx",
 					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Shield"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Buckler"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Shield"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Force Shield"
+					},
+					"modifier": -2
 				}
 			],
 			"points": 1
@@ -23325,7 +23386,7 @@
 			"defaults": [
 				{
 					"type": "iq",
-					"modifier": -6
+					"modifier": -5
 				},
 				{
 					"type": "skill",
@@ -24537,7 +24598,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "Swamplands"
+						"qualifier": "Swampland"
 					},
 					"modifier": -3
 				},
@@ -24647,7 +24708,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "Swamplands"
+						"qualifier": "Swampland"
 					},
 					"modifier": -3
 				},
@@ -26023,7 +26084,7 @@
 			"defaults": [
 				{
 					"type": "per",
-					"modifier": -6
+					"modifier": -5
 				},
 				{
 					"type": "skill",
