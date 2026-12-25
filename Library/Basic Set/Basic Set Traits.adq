@@ -7228,7 +7228,7 @@
 		{
 			"id": "tL8SmaiHeI7AHymFs",
 			"name": "Destiny (@Advantage@)",
-			"reference": "B132",
+			"reference": "B48",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -7238,21 +7238,21 @@
 				{
 					"id": "mjGMDpih8D-uLkRKb",
 					"name": "Minor",
-					"reference": "B132",
+					"reference": "B48",
 					"cost_adj": "5",
 					"disabled": true
 				},
 				{
 					"id": "mVSDIe4nQ1BW7hN0_",
 					"name": "Major",
-					"reference": "B132",
+					"reference": "B48",
 					"cost_adj": "10",
 					"disabled": true
 				},
 				{
 					"id": "mg8raH4MgiuO7Xj92",
 					"name": "Great",
-					"reference": "B132",
+					"reference": "B48",
 					"cost_adj": "15",
 					"disabled": true
 				}
@@ -7264,7 +7264,7 @@
 		{
 			"id": "t_gTxjGXAEkv9wZ45",
 			"name": "Destiny (@Disadvantage@)",
-			"reference": "B132",
+			"reference": "B131",
 			"tags": [
 				"Disadvantage",
 				"Mental",
@@ -7274,7 +7274,7 @@
 				{
 					"id": "mXdNdLHeEL3icBrc0",
 					"name": "Minor",
-					"reference": "B132",
+					"reference": "B131",
 					"cost_adj": "-5",
 					"disabled": true
 				},
@@ -7399,7 +7399,7 @@
 		{
 			"id": "t1bq3ymXf8j46txqd",
 			"name": "Digital Mind",
-			"reference": "B49",
+			"reference": "B48",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -28660,7 +28660,7 @@
 		{
 			"id": "tr50dTLVYH7iPjw-8",
 			"name": "Secret Identity (@Secret ID@)",
-			"reference": "B152",
+			"reference": "B153",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -33331,7 +33331,7 @@
 		{
 			"id": "tNxhI7CrefYdy90UI",
 			"name": "Talent (Musical Ability)",
-			"reference": "B90,PU3:13",
+			"reference": "B91,PU3:13",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -33411,7 +33411,7 @@
 		{
 			"id": "tVSvpNDA9zcfsWNA0",
 			"name": "Talent (Outdoorsman)",
-			"reference": "B90,PU3:14",
+			"reference": "B91,PU3:14",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -33522,7 +33522,7 @@
 		{
 			"id": "tQ3xiqvixTRB9d7zT",
 			"name": "Talent (Smooth Operator)",
-			"reference": "B90,PU3:15",
+			"reference": "B91,PU3:15",
 			"tags": [
 				"Advantage",
 				"Mental",
