@@ -1,0 +1,302 @@
+{
+	"file_type": "skill_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "s_m9ZqpX3PROt8lpQ",
+			"name": "Alchemy",
+			"reference": "TAB12,B174",
+			"local_notes": "No default for Chemistry",
+			"tags": [
+				"Magical",
+				"Natural Science",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && Math.abs(entity.skillLevel(\"Ritual Magic\", \"Esoteric Philosophy\") - self.level) > 2) ? \"Must be within 2 levels of Ritual Magic (Esoteric Philosophy)\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && (entity.skillLevel(\"Chemistry\") + entity.skillLevel(\"Philosophy\", \"Neoclassical\") + entity.skillLevel(\"Physics\")) / 3 < self.level) ? \"Cannot exceed the average of Chemistry, Philosophy (Neoclassical) and Physics\" : \"\""
+					}
+				]
+			},
+			"tech_level": "",
+			"points": 1
+		},
+		{
+			"id": "sz4QadJPqgBl8qE21",
+			"name": "Herb Lore",
+			"reference": "TAB12,B199",
+			"tags": [
+				"Plant"
+			],
+			"difficulty": "iq/vh",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "contains",
+							"qualifier": "naturalist"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && Math.abs(entity.skillLevel(\"Ritual Magic\", \"Witchcraft\") - self.level) > 2) ? \"Must be within 2 levels of Ritual Magic (Witchcraft)\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Pharmacy\", \"Herbal\") < self.level) ? \"Skill cannot exceed Pharmacy (Herbal)\" : \"\""
+					}
+				]
+			},
+			"tech_level": "",
+			"points": 1
+		},
+		{
+			"id": "st4ti_JFiykS2ZJbQ",
+			"name": "Path of Cunning",
+			"reference": "TAB11,T140",
+			"local_notes": "For Ritual Magic (Esoteric Philosophy), without a default from it",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "Esoteric Philosophy"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"Esoteric Philosophy\") < self.level) ? \"Skill cannot exceed Ritual Magic (Esoteric Philosophy)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sP_43Wo_f0153cwpb",
+			"name": "Path of Health",
+			"reference": "TAB11,T148",
+			"local_notes": "For Ritual Magic (Esoteric Philosophy)",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Esoteric Philosophy"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "Esoteric Philosophy"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"Esoteric Philosophy\") < self.level) ? \"Skill cannot exceed Ritual Magic (Esoteric Philosophy)\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Physician\") < self.level) ? \"Skill cannot exceed Physician\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sUNSsGA0JDtdJe1GL",
+			"name": "Path of Nature",
+			"reference": "TAB11,T155",
+			"local_notes": "For Ritual Magic (Esoteric Philosophy)",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Esoteric Philosophy"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "Esoteric Philosophy"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"Esoteric Philosophy\") < self.level) ? \"Skill cannot exceed Ritual Magic (Esoteric Philosophy)\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Naturalist\", \"Earthlike\") < self.level) ? \"Skill cannot exceed Naturalist (Earthlike)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sOy0_U8OGw89q98la",
+			"name": "Ritual Magic",
+			"reference": "TAB11,B218",
+			"local_notes": "Also needs written Native comprehension of a language",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"specialization": "Esoteric Philosophy",
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"modifier": -5
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Philosophy"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 12
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "Neoclassical"
+						}
+					},
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Theology"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 12
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "Known Lands"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && Math.abs(entity.skillLevel(\"Alchemy\") - self.level) > 2) ? \"Must be within 2 levels of Alchemy\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sxtmoN5Z9b0D4mAee",
+			"name": "Ritual Magic",
+			"reference": "TAB11,B218",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"specialization": "Witchcraft",
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"modifier": -5
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && Math.abs(entity.skillLevel(\"Herb Lore\") - self.level) > 2) ? \"Must be within 2 levels of Herb Lore\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		}
+	]
+}
