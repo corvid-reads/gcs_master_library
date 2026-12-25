@@ -146,6 +146,34 @@
 			"cost_adj": "+300%"
 		},
 		{
+			"id": "mf7i7z44Gqp0HzqYE",
+			"name": "Cosmic",
+			"reference": "PU4:9",
+			"local_notes": "Complete maneuverability, for Enhanced Move",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "mCVUoZjKvcJHZTO6R",
+			"name": "Cosmic",
+			"reference": "PU4:9",
+			"local_notes": "Instantaneous acceleration, for Enhanced Move",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "moOCW2WbuwE679xNM",
+			"name": "Cosmic",
+			"reference": "PU4:9",
+			"local_notes": "Retained speed, for Enhanced Move",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "mXta_eMVJB1GbpMFx",
+			"name": "Second-Nature",
+			"reference": "PU4:9",
+			"local_notes": "All three kinds of Cosmic for Enhanced Move",
+			"cost_adj": "+150%"
+		},
+		{
 			"id": "mkHVSVqPjEGUwox-t",
 			"name": "Decreased Immunity",
 			"reference": "PU4:13",
