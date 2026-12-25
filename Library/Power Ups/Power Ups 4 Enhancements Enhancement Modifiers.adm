@@ -479,6 +479,7 @@
 					"id": "mQ9boQ3GquCiY46xX",
 					"name": "Melee Capable",
 					"reference": "PU4:19",
+					"local_notes": "Plus the cost of Melee Attack for its reach",
 					"cost_adj": "40%"
 				},
 				{
