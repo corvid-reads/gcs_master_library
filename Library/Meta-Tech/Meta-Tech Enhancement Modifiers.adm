@@ -1,0 +1,373 @@
+{
+	"file_type": "trait_modifier_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "mYnVFHwKILlmwNQCU",
+			"name": "Area Effect, Sphere",
+			"reference": "MT29",
+			"local_notes": "First level, 2 yd radius",
+			"cost_adj": "+40%"
+		},
+		{
+			"id": "mdkbwCzwqGHuRN248",
+			"name": "Area Effect, Sphere",
+			"reference": "MT29",
+			"local_notes": "In addition, each further level doubles the radius",
+			"cost_adj": "+75%",
+			"levels": 1
+		},
+		{
+			"id": "mcrvHPhUty8Jb9PSi",
+			"name": "Area Effect, Vertical",
+			"reference": "MT29",
+			"local_notes": "<script>self.attachedTo ? `${4 * 2**self.level} yd` : \"4 x 2^level yd\"</script> high",
+			"cost_adj": "+50%",
+			"levels": 1,
+			"calc": {
+				"resolved_notes": "4 x 2^level yd high"
+			}
+		},
+		{
+			"id": "mx8GUW9NRa0MiKUG8",
+			"name": "Armor Divisor (100)",
+			"reference": "MT29",
+			"cost_adj": "+300%",
+			"features": [
+				{
+					"type": "selector_override",
+					"field": "weapon_armor_divisor",
+					"value": "100",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					}
+				}
+			]
+		},
+		{
+			"id": "mHILunmwSpM39jkFL",
+			"name": "Bodkin Points",
+			"reference": "MT29",
+			"local_notes": "Impaling attack can become piercing with its armor divisor a step better",
+			"cost_adj": "+20%"
+		},
+		{
+			"id": "mhamj_bUCm9pzRM6f",
+			"name": "Cancellation",
+			"reference": "MT29",
+			"local_notes": "By touch or by using the ability on the subject again",
+			"cost_adj": "+10%"
+		},
+		{
+			"id": "m07TfB9jYOkQ67Ms8",
+			"name": "Cancellation",
+			"reference": "MT29",
+			"local_notes": "Free action",
+			"cost_adj": "+20%"
+		},
+		{
+			"id": "mGrudWRHPgyRTQEcB",
+			"name": "Cosmic",
+			"reference": "MT29",
+			"local_notes": "Erodes DR",
+			"cost_adj": "+100%"
+		},
+		{
+			"id": "mpm28i4PucjlVIrt-",
+			"name": "Cosmic",
+			"reference": "MT29",
+			"local_notes": "Irresistible assault",
+			"cost_adj": "+300%"
+		},
+		{
+			"id": "mk68cYmRPSh2F7D7H",
+			"name": "Cosmic",
+			"reference": "MT30",
+			"local_notes": "Rainbow damage",
+			"cost_adj": "+300%"
+		},
+		{
+			"id": "m9joZmv7Lc5XtFreJ",
+			"name": "Cosmic",
+			"reference": "MT30",
+			"local_notes": "Up to 15 levels of Reliable",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "mybg8UFLbZMoE670I",
+			"name": "Cosmic",
+			"reference": "MT30",
+			"local_notes": "Up to 20 levels of Reliable",
+			"cost_adj": "+100%"
+		},
+		{
+			"id": "mDGY-JSokiof2R2hv",
+			"name": "Cosmic",
+			"reference": "MT30",
+			"local_notes": "Up to 25 levels of Reliable",
+			"cost_adj": "+300%"
+		},
+		{
+			"id": "mrRkIlu7LNArGx00E",
+			"name": "Counts as (@Rare Type@)",
+			"reference": "MT30",
+			"cost_adj": "+10%"
+		},
+		{
+			"id": "mDglmsf9tqi7jCDOE",
+			"name": "Counts as (@Occasional Type@)",
+			"reference": "MT30",
+			"cost_adj": "+20%"
+		},
+		{
+			"id": "mNOUSA4RBJBAxpHP-",
+			"name": "Counts as (@Common Type@)",
+			"reference": "MT30",
+			"cost_adj": "+30%"
+		},
+		{
+			"id": "m22Jz1Niy55UhQpbD",
+			"name": "Counts as (@Very Common Type@)",
+			"reference": "MT30",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "mtZtz50MkA1Cv4Yuw",
+			"name": "Cumulative Damage Modifiers",
+			"reference": "MT30",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "mIHD8TmXbSMfQcOQ8",
+			"name": "Follow-Up, Universal",
+			"reference": "MT30",
+			"local_notes": "@All melee attacks, all ranged attacks or all weapon attacks@ only",
+			"cost_adj": "+40%"
+		},
+		{
+			"id": "mp0ory3dTZ69GwlET",
+			"name": "Follow-Up, Universal",
+			"reference": "MT30",
+			"local_notes": "@All unarmed attacks or a category of melee weapons@ only",
+			"cost_adj": "+30%"
+		},
+		{
+			"id": "mi9Vt9023Ji2DzomC",
+			"name": "Follow-Up, Universal",
+			"reference": "MT30",
+			"local_notes": "@Skill@ only",
+			"cost_adj": "+20%"
+		},
+		{
+			"id": "mcq7o7KaBKpleznlN",
+			"name": "Hotshotable",
+			"reference": "MT31",
+			"local_notes": "Malf. 16",
+			"cost_adj": "+20%"
+		},
+		{
+			"id": "mzo_hQgJ0mpvfUCV6",
+			"name": "Hotshotable",
+			"reference": "MT31",
+			"local_notes": "Malf. 15",
+			"cost_adj": "+15%"
+		},
+		{
+			"id": "mgfDyCAAF2QuqUKmW",
+			"name": "Hotshotable",
+			"reference": "MT31",
+			"local_notes": "Malf. 14",
+			"cost_adj": "+10%"
+		},
+		{
+			"id": "m_11VUbVP2vBJKacB",
+			"name": "Hotshotable",
+			"reference": "MT31",
+			"local_notes": "Malf. 13",
+			"cost_adj": "+5%"
+		},
+		{
+			"id": "m-NzTjoLcSz1VuRp6",
+			"name": "Independent",
+			"reference": "MT32",
+			"local_notes": "Weapon, 1 attack per turn per level, limited by your maneuver",
+			"cost_adj": "+100%",
+			"levels": 1
+		},
+		{
+			"id": "mgmpBc2wnywLoR0bE",
+			"name": "Independent",
+			"reference": "MT32",
+			"local_notes": "Weapon, 1 attack per turn per level, not limited by your maneuver",
+			"cost_adj": "+300%",
+			"levels": 1
+		},
+		{
+			"id": "mPgElDhUDX_uP-whT",
+			"name": "Melee Attack",
+			"reference": "MT32",
+			"local_notes": "Usable in one or two hands, +1 damage with two",
+			"cost_adj": "+0%"
+		},
+		{
+			"id": "mowimUjUXc5tU54Bo",
+			"name": "Melee Attack (Dual)",
+			"reference": "MT33",
+			"local_notes": "In addition to Dual, each weapon beyond two",
+			"cost_adj": "+5%",
+			"levels": 1
+		},
+		{
+			"id": "maNR0zthDUE5GvEjt",
+			"name": "Melee Attack (Flailing)",
+			"reference": "MT33",
+			"cost_adj": "+30%"
+		},
+		{
+			"id": "m-NWgmRsBpmOhai7a",
+			"name": "Melee Attack (Flexible)",
+			"reference": "MT33",
+			"local_notes": "-2 to Parry",
+			"cost_adj": "+10%",
+			"features": [
+				{
+					"type": "weapon_parry_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": -2
+				}
+			]
+		},
+		{
+			"id": "mz6XrO2QQrS73eFXI",
+			"name": "Melee Attack (Heavy)",
+			"reference": "MT33",
+			"local_notes": "+10% weight per level when parrying",
+			"cost_adj": "+5%",
+			"levels": 1
+		},
+		{
+			"id": "m4wTvuer0m9dWR7eH",
+			"name": "Melee Attack (Modified Parry)",
+			"reference": "MT33",
+			"local_notes": "+1 to Parry per level, up to +4",
+			"cost_adj": "+10%",
+			"features": [
+				{
+					"type": "weapon_parry_bonus",
+					"selection_type": "this_weapon",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1,
+					"leveled": true
+				}
+			],
+			"levels": 1
+		},
+		{
+			"id": "maVkGrBt_H88g9tyk",
+			"name": "Melee Attack (Modified Parry)",
+			"reference": "MT33",
+			"local_notes": "Fencing parry",
+			"cost_adj": "+0%"
+		},
+		{
+			"id": "mcLBN7qn-_XPHs16U",
+			"name": "Melee Attack (Modified Parry)",
+			"reference": "MT33",
+			"local_notes": "Fencing parry without its drawbacks",
+			"cost_adj": "+20%"
+		},
+		{
+			"id": "m3by9i9lZ8HlX-Zlq",
+			"name": "Muscle-Powered Range",
+			"reference": "MT33",
+			"local_notes": "Range is x1/x10 of ST",
+			"cost_adj": "+0%"
+		},
+		{
+			"id": "mE-VsOxwFm9tqfIpJ",
+			"name": "Real Time",
+			"reference": "MT33",
+			"local_notes": "Uses per game day become uses per hour of play, uses per game week become uses per session",
+			"cost_adj": "+0%"
+		},
+		{
+			"id": "mrbU2ve6jmaMy6G1U",
+			"name": "Reduced Bulk",
+			"reference": "MT30",
+			"local_notes": "Bulk is 1 better per level, 0 at best",
+			"cost_adj": "+10%",
+			"levels": 1
+		},
+		{
+			"id": "m5CRJIO0OIKcNe6ii",
+			"name": "Reduced Recoil",
+			"reference": "MT30",
+			"local_notes": "Rcl is 1 lower per level, 0 at best",
+			"cost_adj": "+20%",
+			"levels": 1
+		},
+		{
+			"id": "m3d7e-qCJvDZIj1bT",
+			"name": "Regulatable Limitation (@Limitation@)",
+			"reference": "MT34",
+			"local_notes": "Set level to 40, minus 1 per percentage point of the limitation, minus 5 if it takes a Ready maneuver, minimum 5",
+			"cost_adj": "+1%",
+			"levels": 40
+		},
+		{
+			"id": "mUmaS2D57zFBCJ3yw",
+			"name": "Reliable",
+			"reference": "MT30",
+			"local_notes": "Ranged attack without a resistance roll",
+			"cost_adj": "+10%",
+			"levels": 1
+		},
+		{
+			"id": "mtBDELD9KHoB_REWL",
+			"name": "Selective Damage Type",
+			"reference": "MT34",
+			"local_notes": "@Damage Types@, 1 level per additional type",
+			"cost_adj": "+20%",
+			"levels": 1
+		},
+		{
+			"id": "mCENgYe5JJmPQosDk",
+			"name": "Selective Damage Type",
+			"reference": "MT34",
+			"local_notes": "All types",
+			"cost_adj": "+100%"
+		},
+		{
+			"id": "me_k_d3tmWIKiAhWQ",
+			"name": "Selective Effect, Smart",
+			"reference": "MT34",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "moFucJxgunzvx4icQ",
+			"name": "ST-Based",
+			"reference": "MT34",
+			"local_notes": "@Swing or thrust@ damage only",
+			"cost_adj": "+80%"
+		},
+		{
+			"id": "m26-7vROtZ1SuHOWV",
+			"name": "ST-Based",
+			"reference": "MT34",
+			"local_notes": "In addition, for damage other than crushing, cutting or impaling",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "mCDdxBs_7Q8MBIcse",
+			"name": "Throwing Range",
+			"reference": "MT32",
+			"cost_adj": "+5%"
+		}
+	]
+}

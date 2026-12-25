@@ -1,0 +1,348 @@
+{
+	"file_type": "trait_modifier_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "mUMks2sTRp4VwUYjf",
+			"name": "Accessibility",
+			"reference": "MT32",
+			"local_notes": "As long as battery holds out",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mGzT6fZCIhb6-oB8w",
+			"name": "Accessibility",
+			"reference": "MT5",
+			"local_notes": "FP costs must use built-in ER",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mJjbtCeMmmcfxRrow",
+			"name": "Charged",
+			"reference": "MT31",
+			"local_notes": "@2-5@ uses, never recharges",
+			"cost_adj": "x2/5"
+		},
+		{
+			"id": "mfaITH5iPhxT4w9x4",
+			"name": "Charged",
+			"reference": "MT31",
+			"local_notes": "@6-9@ uses, never recharges",
+			"cost_adj": "x3/5"
+		},
+		{
+			"id": "mgpwDP-3bTcHYGAvE",
+			"name": "Charged",
+			"reference": "MT31",
+			"local_notes": "@10-14@ uses, never recharges",
+			"cost_adj": "x4/5"
+		},
+		{
+			"id": "mvH7yXsxszli96Ysq",
+			"name": "Costs Fatigue, ER",
+			"reference": "MT24",
+			"local_notes": "1 ER per level",
+			"cost_adj": "-10%",
+			"levels": 1
+		},
+		{
+			"id": "myp0Y-mTRQon_nrRZ",
+			"name": "Extra Bulk",
+			"reference": "MT30",
+			"local_notes": "Bulk is 1 worse per level",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
+			"id": "mOWWFgAxyvbXvRyRA",
+			"name": "Extra Minimum ST",
+			"reference": "MT30",
+			"local_notes": "+3 or +1/3 to minimum ST per level, whichever is larger",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
+			"id": "mpg4Gwa1U677GjAfW",
+			"name": "Extra Minimum ST",
+			"reference": "MT30",
+			"local_notes": "In addition, needs a weapon rest or bipod",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mdU8oH_wDU47iCXGH",
+			"name": "Extra Minimum ST",
+			"reference": "MT30",
+			"local_notes": "In addition, must be mounted",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "m8Dzq3A8n803qefD4",
+			"name": "Hard to Use",
+			"reference": "MT30",
+			"local_notes": "Ranged attack without a resistance roll, -3 per level, up to -12",
+			"cost_adj": "-10%",
+			"levels": 1
+		},
+		{
+			"id": "mcDCdV0_gVs3fGXiE",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "@11-15@ uses per day",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mjnxLY32htWLxN2cZ",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "Once every 2-3 days",
+			"cost_adj": "-50%"
+		},
+		{
+			"id": "mSedDq_cVLewHImSg",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "Once every 4-7 days",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "mTYPObRgMjMBNcDrB",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "Once every 2 weeks",
+			"cost_adj": "-70%"
+		},
+		{
+			"id": "mt-dpQMIGh9CcxMVN",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "Once every month",
+			"cost_adj": "-80%"
+		},
+		{
+			"id": "mXPCED_0-qSO8Umhk",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "2 uses per day, Continuous",
+			"cost_adj": "-35%"
+		},
+		{
+			"id": "mJH5eI22Wey_93oSC",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "@3-4@ uses per day, Continuous",
+			"cost_adj": "-25%"
+		},
+		{
+			"id": "m0z2MrwjRYVimztbZ",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "@5-10@ uses per day, Continuous",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "m1NivdR3LAd_O1WPY",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "@11-15@ uses per day, Continuous",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mImqin8zOe4Aax78U",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "Once per day, Quick Reload",
+			"cost_adj": "-40/3%"
+		},
+		{
+			"id": "mEPzOZodO1jgRLxiS",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "2 uses per day, Quick Reload",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "msrzsvcWgKcYbMnHT",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "@3-4@ uses per day, Quick Reload",
+			"cost_adj": "-20/3%"
+		},
+		{
+			"id": "m7aFIKZYYIq_eHUBe",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "@5-10@ uses per day, Quick Reload",
+			"cost_adj": "-10/3%"
+		},
+		{
+			"id": "muOk9kYl_jIZQaX23",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "In addition, Special Reload, @very common condition@",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mpwMSNZxvOMbAJEMU",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "In addition, Special Reload, @common condition@",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "meBnPps0PcpuXCezz",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "In addition, Special Reload, @occasional condition@",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "msTlw5wuYJs7JyvwK",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "In addition, Special Reload, @rare condition@",
+			"cost_adj": "-40%"
+		},
+		{
+			"id": "mmtSIrsMt3tfjW8LY",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "In addition, Special Reload, @very common substance@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "m6OJErhixhmhi50zk",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "In addition, Special Reload, @common, occasional or rare substance@",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mBNvRLRsTvlEFFvmq",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "Thrown",
+			"cost_adj": "-25%"
+		},
+		{
+			"id": "mAZEKc0oXnLAUTEk7",
+			"name": "Limited Use",
+			"reference": "MT32",
+			"local_notes": "Thrown, with Regulatable Limitation (Melee Attack)",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mCKaUiauho5NNWfiM",
+			"name": "Melee Attack",
+			"reference": "MT32",
+			"local_notes": "Reach 1-5",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mTjEv3yduT8YCYgKd",
+			"name": "Melee Attack",
+			"reference": "MT32",
+			"local_notes": "Reach 1-6",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mcnF-iOLIOQtpZZoP",
+			"name": "Melee Attack",
+			"reference": "MT32",
+			"local_notes": "Reach 1-7",
+			"cost_adj": "+0%"
+		},
+		{
+			"id": "mrhxR-PMPz_SFSifI",
+			"name": "Melee Attack",
+			"reference": "MT32",
+			"local_notes": "Changing reach takes a Ready maneuver",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mGUqQ5waFXx5RcAQw",
+			"name": "Melee Attack",
+			"reference": "MT32",
+			"local_notes": "Occupies one hand",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mRIoYvsj7R2iKq3FQ",
+			"name": "Melee Attack",
+			"reference": "MT32",
+			"local_notes": "Occupies two hands",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mr6WHYUKA-58lKDB9",
+			"name": "Melee Attack",
+			"reference": "MT32",
+			"local_notes": "Becomes unready after attacking",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mVXNSpbb7P7D11BrV",
+			"name": "Melee Attack (Lighter)",
+			"reference": "MT33",
+			"local_notes": "-20% weight per level when parrying",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
+			"id": "mmEv4Fq4zBLvjF3xM",
+			"name": "Melee Attack (Modified Parry)",
+			"reference": "MT33",
+			"local_notes": "Cannot parry after attacking",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "msN7Dkohh3X2xXi_a",
+			"name": "Real Time",
+			"reference": "MT33",
+			"local_notes": "One use per task",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mkeha56TMqJWwqkI7",
+			"name": "Real Time",
+			"reference": "MT33",
+			"local_notes": "One use per scene",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mS-zWaHVXXQ-thAM_",
+			"name": "Real Time",
+			"reference": "MT33",
+			"local_notes": "One use per session",
+			"cost_adj": "-60%"
+		},
+		{
+			"id": "m6mt_dPr55HJeyj5_",
+			"name": "Real Time",
+			"reference": "MT33",
+			"local_notes": "One use per adventure",
+			"cost_adj": "-80%"
+		},
+		{
+			"id": "mVk6dpsjsOeKw3hEu",
+			"name": "Real Time",
+			"reference": "MT33",
+			"local_notes": "One use per campaign",
+			"cost_adj": "x1/5"
+		},
+		{
+			"id": "mYQLDW-Mj5TqEX9og",
+			"name": "Single-Use",
+			"reference": "MT31",
+			"local_notes": "One use, then the ability is gone",
+			"cost_adj": "x1/5"
+		},
+		{
+			"id": "mPihBE5ycqIgbqpL8",
+			"name": "Weaponized",
+			"reference": "MT35",
+			"local_notes": "In addition, -1 to the resistance roll per level, up to -5",
+			"cost_adj": "+10%",
+			"levels": 1
+		}
+	]
+}
