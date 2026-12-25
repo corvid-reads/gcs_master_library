@@ -3402,7 +3402,7 @@
 					"id": "mudfXS7elzqUsdzRg",
 					"name": "Physical Only",
 					"reference": "B71",
-					"cost_adj": "100%",
+					"cost_adj": "+50%",
 					"disabled": true
 				},
 				{
