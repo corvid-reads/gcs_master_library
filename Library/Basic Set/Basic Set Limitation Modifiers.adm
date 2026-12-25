@@ -922,7 +922,7 @@
 			"id": "mwOn3HOcXabGaSQBP",
 			"name": "Sense-Based (@senses@)",
 			"reference": "B115",
-			"local_notes": "Manually add -5% for each sense beyond the first",
+			"local_notes": "Manually add +5% for the second sense and for the third",
 			"cost_adj": "-20%"
 		},
 		{
