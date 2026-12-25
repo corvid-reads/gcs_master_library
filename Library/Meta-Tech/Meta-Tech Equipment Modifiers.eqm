@@ -1,0 +1,992 @@
+{
+	"file_type": "equipment_modifier_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "FsmSiEeCTAYV69uFf",
+			"name": "Meta-Tech Modifiers",
+			"reference": "MT14",
+			"children": [
+				{
+					"id": "fe98JMSgC0eSu8PJH",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-1 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+0.2 CF"
+				},
+				{
+					"id": "fm8dlwRZBfkI0AME-",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-2 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+0.4 CF"
+				},
+				{
+					"id": "f9OnrVVEup6Fh_7eH",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-3 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+0.6 CF"
+				},
+				{
+					"id": "fypj6qcX0_vVSoCdW",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-4 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+0.8 CF"
+				},
+				{
+					"id": "fguWND4WA8xXMNarW",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-5 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+1 CF"
+				},
+				{
+					"id": "f08L5SI7RshMVmZCp",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-6 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+1.2 CF"
+				},
+				{
+					"id": "fKZev0qLm-u85VaD-",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-7 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+1.4 CF"
+				},
+				{
+					"id": "fppyn6zXIxD296Lkb",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-8 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+1.6 CF"
+				},
+				{
+					"id": "fTLC54fSmvLYUhbYw",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-9 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+1.8 CF"
+				},
+				{
+					"id": "ff1uu09LJKhNAHSMa",
+					"name": "Disguised",
+					"reference": "MT14",
+					"local_notes": "-10 to discover its nature",
+					"cost_type": "to_base_cost",
+					"cost": "+2 CF"
+				},
+				{
+					"id": "fLUcfcD3jXoro-GdM",
+					"name": "Easy Repairs",
+					"reference": "MT14",
+					"local_notes": "-10% to repair time and cost",
+					"cost_type": "to_base_cost",
+					"cost": "+1 CF"
+				},
+				{
+					"id": "f4N3ZR7eFCWG7ignw",
+					"name": "Easy Repairs",
+					"reference": "MT14",
+					"local_notes": "-20% to repair time and cost",
+					"cost_type": "to_base_cost",
+					"cost": "+4 CF"
+				},
+				{
+					"id": "fxEbioLG2FCGOEBQj",
+					"name": "Effortless",
+					"reference": "MT14",
+					"local_notes": "+1 to operate, repair or modify",
+					"cost_type": "to_base_cost",
+					"cost": "+4 CF"
+				},
+				{
+					"id": "fUjNy43Cjy3MLYc07",
+					"name": "Effortless",
+					"reference": "MT14",
+					"local_notes": "+2 to operate, repair or modify",
+					"cost_type": "to_base_cost",
+					"cost": "+19 CF"
+				},
+				{
+					"id": "ftR1g8hULLG8mEqaT",
+					"name": "Effortless",
+					"reference": "MT14",
+					"local_notes": "+TL/2 (round up) to operate, repair or modify, TL5+",
+					"cost_type": "to_base_cost",
+					"cost": "+99 CF"
+				},
+				{
+					"id": "fn6mWuVma5Z2aFLhq",
+					"name": "Energy Hog",
+					"reference": "MT14",
+					"local_notes": "1/2 operating time or shots",
+					"cost_type": "to_base_cost",
+					"cost": "-0.2 CF"
+				},
+				{
+					"id": "fiReIzU2rdk7qtvK9",
+					"name": "Energy Hog",
+					"reference": "MT14",
+					"local_notes": "1/4 operating time or shots",
+					"cost_type": "to_base_cost",
+					"cost": "-0.4 CF"
+				},
+				{
+					"id": "fpnCzlH_nJl6JoOah",
+					"name": "Energy Hog",
+					"reference": "MT14",
+					"local_notes": "1/8 operating time or shots",
+					"cost_type": "to_base_cost",
+					"cost": "-0.6 CF"
+				},
+				{
+					"id": "fsodudisu7qy_0AS0",
+					"name": "Energy Hog",
+					"reference": "MT14",
+					"local_notes": "1/16 operating time or shots",
+					"cost_type": "to_base_cost",
+					"cost": "-0.8 CF"
+				},
+				{
+					"id": "fv9v2sJopKvs1CtlS",
+					"name": "Energy Hog",
+					"reference": "MT14",
+					"local_notes": "Needs external power",
+					"cost_type": "to_base_cost",
+					"cost": "-1 CF"
+				},
+				{
+					"id": "fln9LpzaO84DVc81f",
+					"name": "Energy-Saver",
+					"reference": "MT14",
+					"local_notes": "2x operating time or shots",
+					"cost_type": "to_base_cost",
+					"cost": "+0.2 CF"
+				},
+				{
+					"id": "fdcJ3bMiI7WLzh5De",
+					"name": "Energy-Saver",
+					"reference": "MT14",
+					"local_notes": "4x operating time or shots",
+					"cost_type": "to_base_cost",
+					"cost": "+0.4 CF"
+				},
+				{
+					"id": "f-3_BlEKKVKNRlmQJ",
+					"name": "Energy-Saver",
+					"reference": "MT14",
+					"local_notes": "8x operating time or shots",
+					"cost_type": "to_base_cost",
+					"cost": "+0.6 CF"
+				},
+				{
+					"id": "fJQ-ZvnqKyHejLRFR",
+					"name": "Energy-Saver",
+					"reference": "MT14",
+					"local_notes": "16x operating time or shots",
+					"cost_type": "to_base_cost",
+					"cost": "+0.8 CF"
+				},
+				{
+					"id": "f4E4ck5g28p1p-lu6",
+					"name": "Finicky",
+					"reference": "MT15",
+					"local_notes": "-1 to use",
+					"cost_type": "to_base_cost",
+					"cost": "-0.1 CF"
+				},
+				{
+					"id": "fdd7FPoaV1ab_A47x",
+					"name": "Finicky",
+					"reference": "MT15",
+					"local_notes": "-2 to use",
+					"cost_type": "to_base_cost",
+					"cost": "-0.2 CF"
+				},
+				{
+					"id": "f_trwfwZaLVNd9J0B",
+					"name": "Finicky",
+					"reference": "MT15",
+					"local_notes": "-3 to use",
+					"cost_type": "to_base_cost",
+					"cost": "-0.3 CF"
+				},
+				{
+					"id": "fZNrrTATnWMY_rbHF",
+					"name": "Finicky",
+					"reference": "MT15",
+					"local_notes": "-4 to use",
+					"cost_type": "to_base_cost",
+					"cost": "-0.4 CF"
+				},
+				{
+					"id": "fc7kn-6U0O58f9nZp",
+					"name": "Finicky",
+					"reference": "MT15",
+					"local_notes": "-5 to use",
+					"cost_type": "to_base_cost",
+					"cost": "-0.5 CF"
+				},
+				{
+					"id": "fjd6ClgC3anN8YutV",
+					"name": "Hardened",
+					"reference": "MT15",
+					"local_notes": "+3 to HT rolls not to be disabled",
+					"cost_type": "to_base_cost",
+					"cost": "+0.3 CF"
+				},
+				{
+					"id": "f5SSYJppsbnVvVZJJ",
+					"name": "Hardened",
+					"reference": "MT15",
+					"local_notes": "+8 to HT rolls not to be disabled",
+					"cost_type": "to_base_cost",
+					"cost": "+0.5 CF"
+				},
+				{
+					"id": "fFDkH0EeVUGkQzc5z",
+					"name": "Hardened",
+					"reference": "MT15",
+					"local_notes": "Cannot be disabled",
+					"cost_type": "to_base_cost",
+					"cost": "+1 CF"
+				},
+				{
+					"id": "fi6NuqKNLSmEv8C_F",
+					"name": "Limited/Loyal",
+					"reference": "MT15",
+					"local_notes": "Only works for the authorized user, who can transfer it",
+					"cost_type": "to_base_cost",
+					"cost": "+1 CF"
+				},
+				{
+					"id": "f8ST-g3Waujz_88jX",
+					"name": "Limited/Loyal",
+					"reference": "MT15",
+					"local_notes": "Only works for @Nation, Religion or Race@",
+					"cost_type": "to_base_cost",
+					"cost": "-0.2 CF"
+				},
+				{
+					"id": "fe8FIIquXlyra0kzu",
+					"name": "Limited/Loyal",
+					"reference": "MT15",
+					"local_notes": "Only works for @Type of Creature or Folk of a City@",
+					"cost_type": "to_base_cost",
+					"cost": "-0.4 CF"
+				},
+				{
+					"id": "f0ZCRDOdWUUHmz-Tj",
+					"name": "Limited/Loyal",
+					"reference": "MT15",
+					"local_notes": "Only works for @One Family or the Worthy@",
+					"cost_type": "to_base_cost",
+					"cost": "-0.6 CF"
+				},
+				{
+					"id": "fPmtqGpFKVSeAtvmJ",
+					"name": "Limited/Loyal",
+					"reference": "MT15",
+					"local_notes": "Only works for @Person@",
+					"cost_type": "to_base_cost",
+					"cost": "-0.8 CF"
+				},
+				{
+					"id": "f8CxhRM2FPp5tx2Xn",
+					"name": "Metamorphic",
+					"reference": "MT15",
+					"local_notes": "@Form@, must manually add +0.1 CF for each further form",
+					"cost_type": "to_base_cost",
+					"cost": "+0.1 CF"
+				},
+				{
+					"id": "fSV_Bz1ZaDXW0I4Pu",
+					"name": "Metamorphic",
+					"reference": "MT15",
+					"local_notes": "Any form",
+					"cost_type": "to_base_cost",
+					"cost": "+4 CF"
+				},
+				{
+					"id": "fcA8h6jt_yNXWWM3z",
+					"name": "Metamorphic",
+					"reference": "MT15",
+					"local_notes": "SM changes by up to 1, must manually add +0.1 CF for each further 1",
+					"cost_type": "to_base_cost",
+					"cost": "+0.1 CF"
+				},
+				{
+					"id": "fLoB9-E4vLoblA2ol",
+					"name": "Metamorphic",
+					"reference": "MT15",
+					"local_notes": "One other SM, 1 away, must manually add +0.05 CF for each further 1",
+					"cost_type": "to_base_cost",
+					"cost": "+0.05 CF"
+				},
+				{
+					"id": "fOaCT8TnPi_-pTVhh",
+					"name": "Redline-Resistant",
+					"reference": "MT15",
+					"local_notes": "Extra effort at -1 per +5%",
+					"cost_type": "to_base_cost",
+					"cost": "+2 CF"
+				},
+				{
+					"id": "fDWTyuJWK9tMj53aS",
+					"name": "Redline-Resistant",
+					"reference": "MT15",
+					"local_notes": "Extra effort at -1 per +10%",
+					"cost_type": "to_base_cost",
+					"cost": "+5 CF"
+				},
+				{
+					"id": "f6hWA4O8UCv9gq6MO",
+					"name": "Redline-Resistant",
+					"reference": "MT15",
+					"local_notes": "Extra effort at -1 per +20%",
+					"cost_type": "to_base_cost",
+					"cost": "+19 CF"
+				},
+				{
+					"id": "f3hQThMSfGsPn19Ge",
+					"name": "Redline-Resistant",
+					"reference": "MT15",
+					"local_notes": "In addition, extra effort uses the better of IQ and @Attribute@",
+					"cost_type": "to_base_cost",
+					"cost": "+1 CF"
+				},
+				{
+					"id": "fmo30M328wU71d4Av",
+					"name": "Self-Powered",
+					"reference": "MT15",
+					"cost_type": "to_base_cost",
+					"cost": "+4 CF"
+				},
+				{
+					"id": "f-8_xkKTfL1McDiyZ",
+					"name": "Summonable",
+					"reference": "MT15",
+					"local_notes": "Comes by @land or water@",
+					"cost_type": "to_base_cost",
+					"cost": "+9 CF"
+				},
+				{
+					"id": "fE40Up3ZSBwntK1Ue",
+					"name": "Summonable",
+					"reference": "MT15",
+					"local_notes": "Flies",
+					"cost_type": "to_base_cost",
+					"cost": "+19 CF"
+				},
+				{
+					"id": "fXn-L5b4U6sTQj115",
+					"name": "Summonable",
+					"reference": "MT15",
+					"local_notes": "Teleports",
+					"cost_type": "to_base_cost",
+					"cost": "+49 CF"
+				},
+				{
+					"id": "fRZzB7fTMUYdmAuNG",
+					"name": "Summonable",
+					"reference": "MT15",
+					"local_notes": "Finds its way back in time",
+					"cost_type": "to_base_cost",
+					"cost": "+4 CF"
+				},
+				{
+					"id": "f2ZcsTWRatdDhVwwd",
+					"name": "Summonable",
+					"reference": "MT15",
+					"local_notes": "In addition, 2x Move, must manually add +1 CF for each further multiple",
+					"cost_type": "to_base_cost",
+					"cost": "+1 CF"
+				},
+				{
+					"id": "fIAGpk9KbSLk0VIRO",
+					"name": "Summonable",
+					"reference": "MT15",
+					"local_notes": "In addition, needs @gesture or command word@",
+					"cost_type": "to_base_cost",
+					"cost": "-0.5 CF"
+				},
+				{
+					"id": "fdDfIE5qBjWZdvw4j",
+					"name": "Uncomplicated",
+					"reference": "MT15",
+					"cost_type": "to_base_cost",
+					"cost": "+1 CF"
+				},
+				{
+					"id": "fH71fL49eK2Xipcpq",
+					"name": "Attachable Slot",
+					"reference": "MT10",
+					"local_notes": "For @Type of Attachable@, 1 slot",
+					"cost_type": "to_base_cost",
+					"cost": "+0.1 CF"
+				},
+				{
+					"id": "fEzMF8B5wmzsyi0UT",
+					"name": "Dedicated Attachable",
+					"reference": "MT10",
+					"local_notes": "Only fits gear with a slot for it",
+					"cost_type": "to_base_cost",
+					"cost": "-0.1 CF"
+				},
+				{
+					"id": "fkHnAFq5OiO9yr3tc",
+					"name": "Flawed",
+					"reference": "MT7",
+					"local_notes": "@Side Effect or Bug@",
+					"cost_type": "to_base_cost",
+					"cost": "-0.25 CF"
+				}
+			]
+		},
+		{
+			"id": "FUPZbLlMQp_z8hkoT",
+			"name": "Origins",
+			"reference": "MT16",
+			"local_notes": "Base cost modifiers; pick one origin, and what is said to be in addition",
+			"children": [
+				{
+					"id": "fQotuV57xVxooeHiO",
+					"name": "Alchemical",
+					"reference": "MT16",
+					"local_notes": "Operated with Alchemy, uses potions as batteries",
+					"cost": "-5%"
+				},
+				{
+					"id": "fOsTBnBYzKr_5spSJ",
+					"name": "Alchemical",
+					"reference": "MT16",
+					"local_notes": "Operated with Alchemy, uses potions as batteries, volatile",
+					"cost": "-25%"
+				},
+				{
+					"id": "f5Mfy24dc4c2p2pWZ",
+					"name": "Alchemical",
+					"reference": "MT16",
+					"local_notes": "In addition, protected reagents",
+					"cost": "+5%"
+				},
+				{
+					"id": "fv3FXZjmA3iCBf7fm",
+					"name": "Alchemical",
+					"reference": "MT16",
+					"local_notes": "Pharmaceutical"
+				},
+				{
+					"id": "fHFvsf70lVQv29Mar",
+					"name": "Bio-Organic Technology",
+					"reference": "MT16",
+					"local_notes": "Alive",
+					"cost": "-10%"
+				},
+				{
+					"id": "fXHExa9foF04Raj2K",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, eats what humans do",
+					"cost": "+10%"
+				},
+				{
+					"id": "fDKt11lpEjWlZI6DE",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, eats only @Common Food@",
+					"cost": "-10%"
+				},
+				{
+					"id": "fDT01KuH45cxZH6Bv",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, eats only @Occasional Food@",
+					"cost": "-20%"
+				},
+				{
+					"id": "fg9_-QW6XSpT8_gSN",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, eats only @Rare Food@",
+					"cost": "-30%"
+				},
+				{
+					"id": "fIvr1MxN6DryMKmHH",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, Dependency on @Very Common Item@",
+					"cost": "+5%"
+				},
+				{
+					"id": "fR2GliPvNUlS3zTWw",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, Dependency on @Occasional Item@",
+					"cost": "-10%"
+				},
+				{
+					"id": "fDgW9vTV22oBKI3QM",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, Dependency on @Rare Item@",
+					"cost": "-20%"
+				},
+				{
+					"id": "ftpH-nAiDQnpWXabp",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, heals naturally",
+					"cost": "+30%"
+				},
+				{
+					"id": "fmrFCD-gKvxLHuMeg",
+					"name": "Bio-Organic Technology",
+					"reference": "MT17",
+					"local_notes": "In addition, dies at 0 HP",
+					"cost": "-50%"
+				},
+				{
+					"id": "fSK87iXIHri8GJgo2",
+					"name": "Chi Artifact",
+					"reference": "MT17",
+					"local_notes": "Operated with Meditation",
+					"cost": "+5%"
+				},
+				{
+					"id": "fKMJ-hSljxUzswo7J",
+					"name": "Clockwork Tech",
+					"reference": "MT17",
+					"local_notes": "Must be wound"
+				},
+				{
+					"id": "fTZrLqRb5w7QOgnfD",
+					"name": "Cosmic",
+					"reference": "MT17",
+					"local_notes": "No skill needed to operate",
+					"cost": "+350%"
+				},
+				{
+					"id": "fRB1_PRk9joO_aHfJ",
+					"name": "Cthulhutech",
+					"reference": "MT17",
+					"local_notes": "Fright Check on each use",
+					"cost": "-40%"
+				},
+				{
+					"id": "fuVtZtXzGuye63mw4",
+					"name": "Cthulhutech",
+					"reference": "MT17",
+					"local_notes": "Fright Check on each use, without help from Fearlessness, Unfazeable, etc.",
+					"cost": "-80%"
+				},
+				{
+					"id": "fmO8EAVcgaO0mJcn9",
+					"name": "Cthulhutech",
+					"reference": "MT18",
+					"local_notes": "In addition, Power Corrupts",
+					"cost": "-20%"
+				},
+				{
+					"id": "fpwqPQY2eKjmFIBZj",
+					"name": "Cultural",
+					"reference": "MT18",
+					"local_notes": "Only for people of @Culture@"
+				},
+				{
+					"id": "fOiD2rq6ai1_OVwRB",
+					"name": "Dieselpunk",
+					"reference": "MT18",
+					"local_notes": "Operated with Machine Operation, burns liquid fuel",
+					"cost": "-5%"
+				},
+				{
+					"id": "fYW_hFJdZgxx8BZxc",
+					"name": "Divine Relic",
+					"reference": "MT18",
+					"local_notes": "Operated with Hidden Lore, Religious Ritual or Theology, affected by sanctity",
+					"cost": "-10%"
+				},
+				{
+					"id": "fn2cyw2kxDMuUecny",
+					"name": "Divine Relic",
+					"reference": "MT18",
+					"local_notes": "Moral",
+					"cost": "-20%"
+				},
+				{
+					"id": "fpU_Z_SPiMLqBO2YA",
+					"name": "Enchanted Item",
+					"reference": "MT18",
+					"local_notes": "Operated with Thaumatology, needs @Mana, Powerstone or Energy Reserve@",
+					"cost": "-10%"
+				},
+				{
+					"id": "fcAM3yqOccIb96JTU",
+					"name": "Enchanted Item",
+					"reference": "MT18",
+					"local_notes": "In addition, 1 more requirement",
+					"cost": "-10%"
+				},
+				{
+					"id": "fXTZ_whvRjx7ycBg0",
+					"name": "Enchanted Item",
+					"reference": "MT18",
+					"local_notes": "In addition, 2 more requirements",
+					"cost": "-20%"
+				},
+				{
+					"id": "fMjSWRzOMxltgHDRK",
+					"name": "Enchanted Item",
+					"reference": "MT18",
+					"local_notes": "In addition, 3 more requirements",
+					"cost": "-30%"
+				},
+				{
+					"id": "fDxqJiV0IVJ7jD2cX",
+					"name": "Enchanted Item",
+					"reference": "MT18",
+					"local_notes": "In addition, Power Corrupts",
+					"cost": "-20%"
+				},
+				{
+					"id": "fF2E1Pz028bmM3I_9",
+					"name": "High-Tech",
+					"reference": "MT18",
+					"local_notes": "Half a TL ahead",
+					"cost": "+50%"
+				},
+				{
+					"id": "fCeTq6dKFIS2iXSO3",
+					"name": "High-Tech",
+					"reference": "MT18",
+					"local_notes": "1 TL ahead",
+					"cost": "+100%"
+				},
+				{
+					"id": "fzsGzInv-dkwQBrVJ",
+					"name": "High-Tech",
+					"reference": "MT18",
+					"local_notes": "2 TLs ahead",
+					"cost": "+300%"
+				},
+				{
+					"id": "fpaMX3xU73EgZ2KjT",
+					"name": "High-Tech",
+					"reference": "MT18",
+					"local_notes": "3 TLs ahead",
+					"cost": "+700%"
+				},
+				{
+					"id": "f17HloIU86oohqO94",
+					"name": "Materials",
+					"reference": "MT19",
+					"local_notes": "@Material@, no skill needed to activate",
+					"cost": "+70%"
+				},
+				{
+					"id": "f26vLHGQNfYU2CM5y",
+					"name": "Materials",
+					"reference": "MT19",
+					"local_notes": "@Material@, also needed for power",
+					"cost": "+40%"
+				},
+				{
+					"id": "ftSZdCpXo4AunrDvE",
+					"name": "Materials",
+					"reference": "MT19",
+					"local_notes": "@Material@, easily bought",
+					"cost": "+90%"
+				},
+				{
+					"id": "fikHuuftTU31ajWpG",
+					"name": "Materials",
+					"reference": "MT19",
+					"local_notes": "@Material@, easily bought, also needed for power",
+					"cost": "+80%"
+				},
+				{
+					"id": "f7AC9ceIK_t-gT9po",
+					"name": "Mythological",
+					"reference": "MT19",
+					"local_notes": "Operated with Hidden Lore, History, Philosophy or Theology"
+				},
+				{
+					"id": "fMr3WdP1f09QCBJX-",
+					"name": "Nanotech",
+					"reference": "MT19",
+					"local_notes": "SM -19, 1 FP per use, must be Self-Powered",
+					"cost": "-5%"
+				},
+				{
+					"id": "fcWxb8U6RKDgA_yP4",
+					"name": "Natural/Paranatural",
+					"reference": "MT19",
+					"local_notes": "Operated with Esoteric Medicine, Herb Lore or Religious Ritual, fails outside of nature",
+					"cost": "-10%"
+				},
+				{
+					"id": "f8UxKSFnJoO2a_ztZ",
+					"name": "Necromantic",
+					"reference": "MT20",
+					"local_notes": "Operated with Expert Skill (Thanatology)"
+				},
+				{
+					"id": "fEnS07Mdnd0kqpGBB",
+					"name": "Necromantic",
+					"reference": "MT20",
+					"local_notes": "In addition, @blood sacrifice, no life energies nearby or death energies nearby@",
+					"cost": "-10%"
+				},
+				{
+					"id": "fgy6eh37ta87SiPqE",
+					"name": "Necromantic",
+					"reference": "MT20",
+					"local_notes": "In addition, costs 1 HP per use, must manually add -10% for each further HP",
+					"cost": "-10%"
+				},
+				{
+					"id": "f3N9ztX1PAbw1eWYy",
+					"name": "Necromantic",
+					"reference": "MT20",
+					"local_notes": "Annihilates souls",
+					"cost": "-80%"
+				},
+				{
+					"id": "fs17sQ3K61EmLL2zX",
+					"name": "Ontological Remnant",
+					"reference": "MT20",
+					"local_notes": "Aura of weirdness",
+					"cost": "-20%"
+				},
+				{
+					"id": "fiozSKeqO47a2pOfE",
+					"name": "Psi-Tech",
+					"reference": "MT20",
+					"local_notes": "Operated with Electronics Operation or Machine Operation (Psychotronics)",
+					"cost": "-10%"
+				},
+				{
+					"id": "fC4RiDD_a_Jpc8qOU",
+					"name": "Spirit Fetish",
+					"reference": "MT20",
+					"local_notes": "Contest with the spirit to operate",
+					"cost": "-20%"
+				},
+				{
+					"id": "fTR8z9rZBBzPOw5nt",
+					"name": "Spirit Fetish",
+					"reference": "MT20",
+					"local_notes": "Willing spirit",
+					"cost": "-10%"
+				},
+				{
+					"id": "f6eHkxNVM-bIqTdEs",
+					"name": "Spirit Fetish",
+					"reference": "MT20",
+					"local_notes": "In addition, affected by mana",
+					"cost": "-10%"
+				},
+				{
+					"id": "ffXxxfrMe4nhuKgyH",
+					"name": "Steam-Tech",
+					"reference": "MT20",
+					"local_notes": "Operated with Machine Operation, needs a steam engine",
+					"cost": "-20%"
+				},
+				{
+					"id": "fVUV4voINn7wY97Z3",
+					"name": "Superscience",
+					"reference": "MT21"
+				},
+				{
+					"id": "fQEtci6dPn8yLT84i",
+					"name": "Weird",
+					"reference": "MT21",
+					"local_notes": "Operated with Weird Science"
+				}
+			]
+		},
+		{
+			"id": "F-E35pBinYt8G5qlz",
+			"name": "Pharmaceutical Forms",
+			"reference": "MT11",
+			"local_notes": "Base cost modifiers, in addition to that of the origin",
+			"children": [
+				{
+					"id": "f1TK5dqjCAwFk8bHm",
+					"name": "Aerosol",
+					"reference": "MT11",
+					"local_notes": "Immediate",
+					"cost": "+40%"
+				},
+				{
+					"id": "fEMUdH5P95l_zpUhR",
+					"name": "Drinkable",
+					"reference": "MT11",
+					"local_notes": "Onset 1d minutes",
+					"cost": "-60%"
+				},
+				{
+					"id": "fXQWyOIdd-ii7BbtM",
+					"name": "Grenade",
+					"reference": "MT11",
+					"local_notes": "Immediate"
+				},
+				{
+					"id": "flACwnih7cv89qLeM",
+					"name": "Injectable",
+					"reference": "MT11",
+					"local_notes": "Immediate",
+					"cost": "+40%"
+				},
+				{
+					"id": "fWMWy0pY9PehLLSCR",
+					"name": "Ointment",
+					"reference": "MT11",
+					"local_notes": "Onset 1d minutes",
+					"cost": "-60%"
+				},
+				{
+					"id": "fzJLWkJA42QRx4cUK",
+					"name": "Pastille",
+					"reference": "MT11",
+					"local_notes": "Immediate",
+					"cost": "+50%"
+				},
+				{
+					"id": "fPY0zJ0hJUDFz1_4r",
+					"name": "Patch",
+					"reference": "MT11",
+					"local_notes": "Immediate",
+					"cost": "-30%"
+				},
+				{
+					"id": "fwKIVNdJbkrFFqFEY",
+					"name": "Pill",
+					"reference": "MT12",
+					"local_notes": "Onset 1dx10 minutes",
+					"cost": "-55%"
+				},
+				{
+					"id": "ffnZ1x3b4KUzIThKB",
+					"name": "Powder",
+					"reference": "MT12",
+					"local_notes": "Onset 1d minutes",
+					"cost": "-60%"
+				},
+				{
+					"id": "fbItzR4jAdOffsy1g",
+					"name": "Smokable/Inhalant",
+					"reference": "MT12",
+					"local_notes": "Onset 1d minutes",
+					"cost": "+30%"
+				},
+				{
+					"id": "frEglvuLiy_Yw4xzl",
+					"name": "Skill Roll Needed",
+					"reference": "MT11",
+					"local_notes": "In addition to the form",
+					"cost": "-10%"
+				}
+			]
+		},
+		{
+			"id": "F_Y9X-aUAor3wsT_j",
+			"name": "Cost Multipliers",
+			"reference": "MT8",
+			"children": [
+				{
+					"id": "flefsGKH9saG40MV3",
+					"name": "Ubiquity",
+					"reference": "MT8",
+					"local_notes": "Very Rare",
+					"cost_type": "to_final_base_cost",
+					"cost": "x25"
+				},
+				{
+					"id": "f7NJZXmCcHorJ2fS5",
+					"name": "Ubiquity",
+					"reference": "MT8",
+					"local_notes": "Rare",
+					"cost_type": "to_final_base_cost",
+					"cost": "x5"
+				},
+				{
+					"id": "fVz9C1NBaE097g0ln",
+					"name": "Ubiquity",
+					"reference": "MT8",
+					"local_notes": "Common",
+					"cost_type": "to_final_base_cost",
+					"cost": "x0.2"
+				},
+				{
+					"id": "fU8jtLN3qWkPKgN5V",
+					"name": "Ubiquity",
+					"reference": "MT8",
+					"local_notes": "Very Common",
+					"cost_type": "to_final_base_cost",
+					"cost": "x0.04"
+				},
+				{
+					"id": "fVdX7QJtY1vG4-Pe6",
+					"name": "Ubiquity",
+					"reference": "MT8",
+					"local_notes": "Ubiquitous",
+					"cost_type": "to_final_base_cost",
+					"cost": "x0.01"
+				},
+				{
+					"id": "f-Fgxmmj75q16_qp0",
+					"name": "Cybernetics",
+					"reference": "MT10",
+					"cost_type": "to_final_base_cost",
+					"cost": "x2"
+				},
+				{
+					"id": "fzyglV3VQxNMGO9qe",
+					"name": "Single-Use",
+					"reference": "MT31",
+					"cost_type": "to_final_base_cost",
+					"cost": "x0.2"
+				},
+				{
+					"id": "fhK7RC_L2PNErN-jH",
+					"name": "Charged",
+					"reference": "MT31",
+					"local_notes": "@2-5@ uses",
+					"cost_type": "to_final_base_cost",
+					"cost": "x0.4"
+				},
+				{
+					"id": "fddGOT94EwkIEpeWa",
+					"name": "Charged",
+					"reference": "MT31",
+					"local_notes": "@6-9@ uses",
+					"cost_type": "to_final_base_cost",
+					"cost": "x0.6"
+				},
+				{
+					"id": "f3D8-SeKlaxMh0oSD",
+					"name": "Charged",
+					"reference": "MT31",
+					"local_notes": "@10-14@ uses",
+					"cost_type": "to_final_base_cost",
+					"cost": "x0.8"
+				}
+			]
+		}
+	]
+}
