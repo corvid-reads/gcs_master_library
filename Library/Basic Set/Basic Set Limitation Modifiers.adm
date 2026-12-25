@@ -8,7 +8,8 @@
 			"reference": "B110,P99",
 			"local_notes": "1 point per level",
 			"cost_adj": "-1%",
-			"hide_notes": true
+			"hide_notes": true,
+			"levels": 1
 		},
 		{
 			"id": "mjuUqIZoOHqvugUN1",
@@ -959,7 +960,8 @@
 			"reference": "B115,P106",
 			"local_notes": "1 point per level",
 			"cost_adj": "-1%",
-			"hide_notes": true
+			"hide_notes": true,
+			"levels": 1
 		},
 		{
 			"id": "mQjsgnm-42rgt94Au",
