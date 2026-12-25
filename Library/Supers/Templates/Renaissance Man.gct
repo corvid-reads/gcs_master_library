@@ -1558,56 +1558,56 @@
 				{
 					"id": "s1rXY40e-FZEu1_n1",
 					"name": "Detective!",
-					"reference": "PU7:28",
+					"reference": "PU7:29",
 					"difficulty": "iq/w",
 					"points": 6
 				},
 				{
 					"id": "stOEKIWwoWpFSUiWy",
 					"name": "Encyclopedist!",
-					"reference": "PU7:28",
+					"reference": "PU7:30",
 					"difficulty": "iq/w",
 					"points": 6
 				},
 				{
 					"id": "sn6sHinzQ8uXPoeoN",
 					"name": "Explorer!",
-					"reference": "PU7:28",
+					"reference": "PU7:30",
 					"difficulty": "iq/w",
 					"points": 6
 				},
 				{
 					"id": "sGbGFAGv4vlaBePSd",
 					"name": "Inventor!",
-					"reference": "PU7:28",
+					"reference": "PU7:32",
 					"difficulty": "iq/w",
 					"points": 6
 				},
 				{
 					"id": "s24-XVZI8TAvxuBav",
 					"name": "Medicine!",
-					"reference": "PU7:28",
+					"reference": "PU7:33",
 					"difficulty": "iq/w",
 					"points": 6
 				},
 				{
 					"id": "sN5GwUhdzhkvzkfdr",
 					"name": "Psychologist!",
-					"reference": "PU7:28",
+					"reference": "PU7:34",
 					"difficulty": "iq/w",
 					"points": 6
 				},
 				{
 					"id": "sm311gVhyrDAl3q-y",
 					"name": "Scholar!",
-					"reference": "PU7:28",
+					"reference": "PU7:35",
 					"difficulty": "iq/w",
 					"points": 6
 				},
 				{
 					"id": "st6qXmc25InGLoAMi",
 					"name": "Science!",
-					"reference": "PU7:28",
+					"reference": "PU7:35",
 					"difficulty": "iq/w",
 					"points": 6
 				}

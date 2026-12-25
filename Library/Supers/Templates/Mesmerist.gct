@@ -3214,14 +3214,14 @@
 				{
 					"id": "stau1a_fttNF1a1ha",
 					"name": "Fake!",
-					"reference": "PU7 pg.30",
+					"reference": "PU7:30",
 					"difficulty": "iq/w",
 					"points": 24
 				},
 				{
 					"id": "smfIyvF_zqvuSJzCC",
 					"name": "Psychologist!",
-					"reference": "PU7 pg.34",
+					"reference": "PU7:34",
 					"difficulty": "iq/w",
 					"points": 24
 				}
