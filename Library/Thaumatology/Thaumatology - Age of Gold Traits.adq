@@ -1,0 +1,103 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tPYg-iPcGKnsQLCbI",
+			"name": "Unrealized Potential",
+			"reference": "TAG29",
+			"local_notes": "Counts toward buying Magery 0 in play, and 1 more level of Magery for each level after the first",
+			"tags": [
+				"Mental",
+				"Perk",
+				"Supernatural"
+			],
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tZyQiXTrtiNO1e5hJ",
+			"name": "Unusual Background (Arch-Mage)",
+			"reference": "TAG28",
+			"local_notes": "Allows Magery 4 and up",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 30,
+			"calc": {
+				"points": 30
+			}
+		},
+		{
+			"id": "tC4oYLxU3m8z2YmTF",
+			"name": "Unusual Background (Elixir Knowledge)",
+			"reference": "TAG28",
+			"local_notes": "@Elixir@",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 5,
+			"calc": {
+				"points": 5
+			}
+		},
+		{
+			"id": "tPJo3ZphpR1o5bdAX",
+			"name": "Unusual Background (Insightful Alchemist)",
+			"reference": "TAG28",
+			"local_notes": "Philosopher's Stone, and elixirs of Endurance, Healing, Health, Magic Resistance, Universal Antidote and Wisdom",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 15,
+			"calc": {
+				"points": 15
+			}
+		},
+		{
+			"id": "tmYiDma-OS1nzAxvs",
+			"name": "Unusual Background (Paut Knowledge)",
+			"reference": "TAG28",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"modifiers": [
+				{
+					"id": "mL51-LuO5w-X6tArL",
+					"name": "With Insightful Alchemist",
+					"reference": "TAG28",
+					"cost_adj": "-5",
+					"disabled": true
+				}
+			],
+			"base_points": 10,
+			"calc": {
+				"points": 10
+			}
+		},
+		{
+			"id": "t5RQ0dyGpNFobHWnN",
+			"name": "Unusual Background (Ritual Witchcraft)",
+			"reference": "TAG17",
+			"local_notes": "Ritual Magic (Witchcraft) above IQ+1, in some parts of the world",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 10,
+			"calc": {
+				"points": 10
+			}
+		}
+	]
+}
