@@ -640,6 +640,41 @@
 					"cost_adj": "310%"
 				}
 			]
+		},
+		{
+			"id": "M-p8jPaF1Z0-55NDk",
+			"name": "Meta-Enhancements",
+			"reference": "PU4:4",
+			"children": [
+				{
+					"id": "m2DR5x7KyBKPF7Ltx",
+					"name": "Aura of Power",
+					"reference": "PU4:4",
+					"local_notes": "Area Effect, 2 yards; Aura; Malediction 1; Melee Attack, Reach C; Reduced Duration, 1/60; Requires Will Roll; Selective Area; Takes Extra Time 1",
+					"cost_adj": "+175%"
+				},
+				{
+					"id": "mpuH3F9R7LNafE7tp",
+					"name": "Baneful Song",
+					"reference": "PU4:5",
+					"local_notes": "Area Effect, 2 yards; Bard-Song; Based on Will; Emanation; Malediction 1; Reduced Duration, 1/60; Selective Area",
+					"cost_adj": "+105%"
+				},
+				{
+					"id": "mjlQ3nhRlo7FNVIRE",
+					"name": "Beneficial Song",
+					"reference": "PU4:5",
+					"local_notes": "Area Effect, 2 yards; Bard-Song; Based on Per; Emanation; Malediction 1; Reduced Duration, 1/60; Selective Area",
+					"cost_adj": "+105%"
+				},
+				{
+					"id": "m1AWjn1aTqY_qf1Al",
+					"name": "Elemental Storm",
+					"reference": "PU4:6",
+					"local_notes": "Requires Gestures; Area Effect, 16 yards; Bombardment, Skill 14; Emanation; Limited Use, 1/day; Nuisance Effect; Overhead; Persistent",
+					"cost_adj": "+190%"
+				}
+			]
 		}
 	]
 }
