@@ -1484,6 +1484,14 @@
 					"disabled": true
 				},
 				{
+					"id": "m93oGgsQABeQWZgTE",
+					"name": "Power Modifier",
+					"reference": "P27",
+					"local_notes": "Magical",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mn17Dx2uMrROe-jT1",
 					"name": "Power Modifier",
 					"reference": "P28",
@@ -1977,6 +1985,14 @@
 					"reference": "P28",
 					"local_notes": "Psionic",
 					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "mNWbHJnclMLUvV6Ne",
+					"name": "Power Modifier",
+					"reference": "P28",
+					"local_notes": "Spirit",
+					"cost_adj": "-25%",
 					"disabled": true
 				},
 				{
@@ -3557,6 +3573,14 @@
 					"name": "Power Modifier",
 					"reference": "P27",
 					"local_notes": "Magical",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "myyoz8DsvjSbXp6ea",
+					"name": "Power Modifier",
+					"reference": "P28",
+					"local_notes": "Psionic",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
