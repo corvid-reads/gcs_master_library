@@ -1,0 +1,104 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tA62_4WwBUcp6IkdB",
+			"name": "Sacrificial Balance",
+			"reference": "TUM17",
+			"local_notes": "Credit with a sacrificial brokerage, 1 HP per level",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"points_per_level": 2,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 2,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tkqrQjJ6JwuqwfD4j",
+			"name": "Skill Bonus - Fortune-Telling (@Specialty@)",
+			"reference": "TUM17",
+			"local_notes": "Up to 3 levels, always with Preparation Required",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural",
+				"Talent"
+			],
+			"modifiers": [
+				{
+					"id": "MhL6L-UTtdElmM6cD",
+					"name": "Preparation Required",
+					"reference": "B114",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mZK2vimWyGL6r59xO",
+							"name": "1 Minute",
+							"reference": "B114",
+							"cost_adj": "-20%",
+							"disabled": true
+						},
+						{
+							"id": "mOBAUW_zaP_Ao9-6R",
+							"name": "10 Minutes",
+							"reference": "B114",
+							"cost_adj": "-30%",
+							"disabled": true
+						},
+						{
+							"id": "m_tSKP_Dn7sNRXXXu",
+							"name": "1 Hour",
+							"reference": "B114",
+							"cost_adj": "-50%",
+							"disabled": true
+						},
+						{
+							"id": "mxqYla2tagLM1v_Hw",
+							"name": "8 Hours",
+							"reference": "B114",
+							"cost_adj": "-60%",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"points_per_level": 2,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Fortune-Telling"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
+			}
+		}
+	]
+}
