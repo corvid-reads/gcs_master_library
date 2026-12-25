@@ -3057,6 +3057,22 @@
 					"disabled": true
 				},
 				{
+					"id": "mMU8_aE9STxIgSKkX",
+					"name": "Environmental (@Environment@)",
+					"reference": "B40",
+					"local_notes": "Easy to come by, such as the ground",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "meJOdUenk7liqbVGE",
+					"name": "Environmental (@Environment@)",
+					"reference": "B40",
+					"local_notes": "Hard to come by, such as dense vegetation",
+					"cost_adj": "-40%",
+					"disabled": true
+				},
+				{
 					"id": "manbXHlr5AEJVJOpU",
 					"name": "One Shot",
 					"reference": "B40",
@@ -4282,6 +4298,13 @@
 				{
 					"id": "miD8uN_pa3VHoOSdB",
 					"name": "Visible",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "m9FpPmYGtptv8NI8g",
+					"name": "ESP",
+					"reference": "B42",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -6474,6 +6497,13 @@
 				"Mental"
 			],
 			"modifiers": [
+				{
+					"id": "mqGJ-nl1aJ-9AfgsU",
+					"name": "ESP",
+					"reference": "B47",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
 				{
 					"id": "mJ5GG1A-ydx8LO5y-",
 					"name": "Hypersensory",
@@ -22930,6 +22960,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mb-7z-OeNlr8Lhznn",
+					"name": "Telepathic",
+					"reference": "B69",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mBDCm4MbOznTO-pRE",
 					"name": "Independent",
 					"reference": "P61",
@@ -23175,6 +23212,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mtlrX0wA6DWy5ROQU",
+					"name": "Telepathic",
+					"reference": "B70",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mUPms1Ic3Z-7C6jno",
 					"name": "Multiple Contacts",
 					"reference": "P62",
@@ -23202,6 +23246,13 @@
 					"name": "Cybernetic",
 					"reference": "B70",
 					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mjK_ZcQzqVPTFJ6ki",
+					"name": "Telepathic",
+					"reference": "B70",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
@@ -26957,6 +27008,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mIfJJ4rIMmDxWZgNM",
+					"name": "Telepathic",
+					"reference": "B76",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mdez0G7GqsfiQKdZd",
 					"name": "Full Memory Access",
 					"reference": "P67",
@@ -27119,6 +27177,13 @@
 					"disabled": true
 				},
 				{
+					"id": "m1KXvShLdF4vlR3aR",
+					"name": "ESP",
+					"reference": "B77",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "msiLjwlEIi-a9iTUK",
 					"name": "Directed",
 					"reference": "P68",
@@ -27270,6 +27335,13 @@
 				"Supernatural"
 			],
 			"modifiers": [
+				{
+					"id": "mKWpNgkNP_jvut4qV",
+					"name": "ESP",
+					"reference": "B78",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
 				{
 					"id": "mSDqxKvo_RROUvlpN",
 					"name": "Directed",
@@ -33950,6 +34022,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mUN3ecG-XO1d5WzuB",
+					"name": "Telepathic",
+					"reference": "B91",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "ml6V6dzntV0S7FcV5",
 					"name": "Directional Sound",
 					"reference": "P81",
@@ -34048,6 +34127,13 @@
 					"name": "Visible",
 					"reference": "B92",
 					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "mCqITVNfXP-HIiW4T",
+					"name": "Psychokinetic",
+					"reference": "B92",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
@@ -34224,6 +34310,13 @@
 					"name": "Heat",
 					"reference": "B92",
 					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mVTt5HQ0S57D8eQis",
+					"name": "Psychokinetic",
+					"reference": "B93",
+					"cost_adj": "-10%",
 					"disabled": true
 				}
 			],
@@ -36163,6 +36256,13 @@
 					"reference": "B99",
 					"local_notes": "100000 miles",
 					"cost_adj": "-5%",
+					"disabled": true
+				},
+				{
+					"id": "m8Da4Qg1S6-Os_4Qe",
+					"name": "Psionic Teleportation",
+					"reference": "B99",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
