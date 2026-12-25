@@ -1633,7 +1633,7 @@
 								{
 									"id": "t1xPOo3lhm1rm0PdU",
 									"name": "Universal Translator",
-									"reference": "DW32",
+									"reference": "DW32,B327",
 									"base_points": 30,
 									"calc": {
 										"points": 30
@@ -7155,7 +7155,7 @@
 						{
 							"id": "tHtQfiZ6uk8GfdH33",
 							"name": "Cutting-Edge Training",
-							"reference": "DW51",
+							"reference": "DW51,B328",
 							"local_notes": "@Specialisation@",
 							"points_per_level": 1,
 							"can_level": true,
