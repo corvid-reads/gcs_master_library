@@ -302,6 +302,28 @@
 			"cost_adj": "-10%"
 		},
 		{
+			"id": "m6yxTC4ufTpbpKZd7",
+			"name": "Corrupting",
+			"reference": "PU8:12",
+			"local_notes": "1 point of Corruption per point saved",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m-b1vgrSRYq8YinW3",
+			"name": "Corrupting",
+			"reference": "PU8:12",
+			"local_notes": "For a disadvantage with a self-control roll",
+			"cost_adj": "+20%"
+		},
+		{
+			"id": "mJNb2-roMcR3clw8W",
+			"name": "Costs Fatigue, Variable",
+			"reference": "PU8:12,P101",
+			"local_notes": "Level is the average FP cost",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
 			"id": "mnudwff5LgzhS30-m",
 			"name": "Costs Hit Points",
 			"reference": "PU8:12",
@@ -618,6 +640,13 @@
 			"cost_adj": "-5%"
 		},
 		{
+			"id": "madDO_kEiQure13HE",
+			"name": "Mitigator (Horde Intelligence)",
+			"reference": "PU8:6",
+			"local_notes": "For a racial IQ penalty",
+			"cost_adj": "-60%"
+		},
+		{
 			"id": "moQUGI51PHt4DU_Jm",
 			"name": "Missing Damage Effect",
 			"reference": "PU8:16",
@@ -630,6 +659,12 @@
 			"reference": "PU8:16",
 			"local_notes": "@Absence of Non-Damaging Effect@",
 			"cost_adj": "-10%"
+		},
+		{
+			"id": "mYV6aI3QB8JH__aJn",
+			"name": "No DR Reduction",
+			"reference": "PU8:16,P102",
+			"cost_adj": "-20%"
 		},
 		{
 			"id": "mcbmvT79gLeM7RAq1",
@@ -838,6 +873,20 @@
 			"cost_adj": "-80%"
 		},
 		{
+			"id": "mmVfPOs9fipCVP50t",
+			"name": "Substantial Only",
+			"reference": "PU8:18",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mpjb8DjCTULfPh1Dg",
+			"name": "Temporary Disadvantage, Shutdown (@Disadvantage@)",
+			"reference": "PU8:18,P106",
+			"local_notes": "1 point per level",
+			"cost_adj": "-1%",
+			"levels": 1
+		},
+		{
 			"id": "mzIJEY41h2ayyE4kc",
 			"name": "Terminal Condition (@Condition@)",
 			"reference": "PU8:18",
@@ -857,6 +906,62 @@
 			"reference": "PU8:18",
 			"local_notes": "Common Knowlege",
 			"cost_adj": "-20%"
+		},
+		{
+			"id": "m5bYYk-ZBxEnkkM_Q",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "10 minutes, @very common trigger@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mi9UrvvAxgTLTCC30",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "10 minutes, @common trigger@",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mOp5Wk5jEUXx8Q4G3",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "10 minutes, @occasional trigger@",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mpGO8OU1B5phQzjrB",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "10 minutes, @rare trigger@",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m7qXwOKZ8e1wHzkDg",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "1 hour, @common trigger@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mZ3ehw-VxLkzA5oSY",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "1 hour, @occasional trigger@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mfR24inwv1fseqWGn",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "1 hour, @rare trigger@",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mQCUyVwbA4T_Ie1rj",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "8 hours, @rare trigger@",
+			"cost_adj": "-5%"
 		},
 		{
 			"id": "mx5IZjxSbLWQpRhqk",
