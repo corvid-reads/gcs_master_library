@@ -1,0 +1,38 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tlz6MoBf2im7lUqxC",
+			"name": "Rules Exemption, No Magic Ingredients (@Spell@)",
+			"reference": "MSTM15,TMS29",
+			"local_notes": "Casts this spell without ingredients where Magic Ingredients (M8) are in use",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tz_JmJbRvSwvz5i3n",
+			"name": "School Rank (@School@)",
+			"reference": "MSTM5,TMS21",
+			"local_notes": "Bodily Magic. Up to the level in the style minus 1",
+			"tags": [
+				"Magic Perk",
+				"Social"
+			],
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
+			}
+		}
+	]
+}
