@@ -809,8 +809,9 @@
 		{
 			"id": "mJtRU2g7yqEQ4vLaj",
 			"name": "Short-Range",
-			"reference": "PU8:18",
-			"cost_adj": "-10%"
+			"reference": "PU8:18,P112",
+			"cost_adj": "-10%",
+			"levels": 1
 		},
 		{
 			"id": "m9IMB9yjdZZpOraDK",
