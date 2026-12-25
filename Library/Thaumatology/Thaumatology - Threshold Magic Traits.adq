@@ -15,7 +15,7 @@
 				{
 					"id": "m78lmARySNkbOrGBn",
 					"name": "Reduced Threshold",
-					"reference": "Th:79",
+					"reference": "T79",
 					"local_notes": "Decreases your Threshold by 20%/lvl (default: Thr 30 -6/lvl)",
 					"tags": [
 						"Limitation",
@@ -28,7 +28,8 @@
 						{
 							"type": "attribute_bonus",
 							"attribute": "tm_threshold",
-							"amount": -6
+							"amount": -6,
+							"per_level": true
 						}
 					],
 					"levels": 1,
@@ -37,7 +38,7 @@
 				{
 					"id": "mmH1aQHfMKXgLcZEX",
 					"name": "Seriously Calamity-Prone",
-					"reference": "Th:79",
+					"reference": "T79",
 					"local_notes": "Each level reduces the number of Excess Points (default: 5) which give a +1 bonus on Calamity rolls by 1.",
 					"tags": [
 						"Limitation",
@@ -60,7 +61,7 @@
 				{
 					"id": "mb0jA-T1C3Ihh1bah",
 					"name": "Slower Magical Recovery",
-					"reference": "Th:79",
+					"reference": "T79",
 					"local_notes": "Each level subtracts -25% from your Recharge Rate (default: 8 -2/lvl).",
 					"tags": [
 						"Limitation",
@@ -90,7 +91,7 @@
 				{
 					"id": "m-mtZOR5dZTA5MoUy",
 					"name": "Threshold-based magic",
-					"reference": "Th:76",
+					"reference": "T76",
 					"local_notes": "Needs Threshold Magic Attributes File!"
 				},
 				{
@@ -217,7 +218,7 @@
 						},
 						"notes": {
 							"compare": "does_not_contain",
-							"qualifier": "Decreased Threshold"
+							"qualifier": "Reduced Threshold"
 						}
 					}
 				]
@@ -328,7 +329,7 @@
 						},
 						"notes": {
 							"compare": "does_not_contain",
-							"qualifier": "Reduced Magical Recovery"
+							"qualifier": "Slower Magical Recovery"
 						}
 					},
 					{
