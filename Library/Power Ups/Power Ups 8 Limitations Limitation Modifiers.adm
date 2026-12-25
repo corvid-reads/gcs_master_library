@@ -559,7 +559,7 @@
 			"name": "Minimum Duration",
 			"reference": "PU8:15",
 			"local_notes": "Less than 1 hour",
-			"cost_adj": "-5%"
+			"cost_adj": "+0%"
 		},
 		{
 			"id": "moem3CAw5nYSlxOso",
