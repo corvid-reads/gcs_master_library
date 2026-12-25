@@ -31677,6 +31677,8 @@
 					"name": "Requires Low Gravity",
 					"reference": "P79",
 					"local_notes": "@Threshold@",
+					"cost_adj": "-5%",
+					"levels": 1,
 					"disabled": true
 				}
 			],
