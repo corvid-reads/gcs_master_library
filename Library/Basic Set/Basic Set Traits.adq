@@ -27066,6 +27066,16 @@
 				"Mental",
 				"Supernatural"
 			],
+			"modifiers": [
+				{
+					"id": "m4oZ5p8EfLZxZR7bG",
+					"name": "One Spell Only",
+					"reference": "TUM41",
+					"local_notes": "@Spell@",
+					"cost_adj": "-80%",
+					"disabled": true
+				}
+			],
 			"points_per_level": 10,
 			"features": [
 				{
@@ -27318,6 +27328,13 @@
 					"name": "Visions",
 					"reference": "PSI17",
 					"cost_adj": "50%",
+					"disabled": true
+				},
+				{
+					"id": "moMCcn0B1CU9ROWw1",
+					"name": "Spirit-Based",
+					"reference": "TUM42",
+					"cost_adj": "-25%",
 					"disabled": true
 				}
 			],
