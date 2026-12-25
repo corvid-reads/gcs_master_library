@@ -760,6 +760,13 @@
 			"cost_adj": "50%"
 		},
 		{
+			"id": "mwZKa5_hUwkHVblUL",
+			"name": "Contact Agent",
+			"reference": "B103,P101",
+			"local_notes": "Area Effect or Cone",
+			"cost_adj": "+150%"
+		},
+		{
 			"id": "mCsIKBy7rW_6bXh1d",
 			"name": "Cosmic",
 			"reference": "B103",
