@@ -1,0 +1,44 @@
+{
+	"file_type": "equipment_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "eR2ybe7CKWOD6l6Rr",
+			"description": "Paut",
+			"reference": "TAG20,T52",
+			"local_notes": "1 dose. Restores 1 FP spent on magic",
+			"tags": [
+				"Potion"
+			],
+			"base_value": "1000",
+			"base_weight": "1 oz",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 1000,
+				"extended_value": 1000,
+				"weight": "0.0625 lb",
+				"extended_weight": "0.0625 lb"
+			}
+		},
+		{
+			"id": "eTYJpo98Zz1LAR4BW",
+			"description": "Ritual Magic Tools (@Tradition@)",
+			"reference": "TAG16",
+			"local_notes": "$20 to $50 and 1 to 2 lb. Without them -5 to rituals, with improvised ones -2",
+			"tags": [
+				"Tools"
+			],
+			"base_value": "50",
+			"base_weight": "2 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 50,
+				"extended_value": 50,
+				"weight": "2 lb",
+				"extended_weight": "2 lb"
+			}
+		}
+	]
+}
