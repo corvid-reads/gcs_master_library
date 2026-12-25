@@ -22121,6 +22121,125 @@
 			],
 			"modifiers": [
 				{
+					"id": "mnvaVgS3CVVZcK2Hr",
+					"name": "Can't Maintain Spells",
+					"reference": "T23",
+					"cost_adj": "-30%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mmEfAk_X-AhvpAytD",
+					"name": "Can't Use External Energy",
+					"reference": "T23",
+					"local_notes": "No Powerstones, paut, sacrifices or the like",
+					"cost_adj": "-15%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mjxZBU6Cd6-FZzc72",
+					"name": "Cannot Learn Spells",
+					"reference": "T22",
+					"local_notes": "Only senses magic and aids Thaumatology",
+					"cost_adj": "-60%",
+					"disabled": true
+				},
+				{
+					"id": "mvUuLK0160NYFET6q",
+					"name": "Casts Without Encumbrance/Metal Armor Problems",
+					"reference": "T28",
+					"local_notes": "Where other mages have them",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "mhEnaQvgjbS85woIG",
+					"name": "Casts Without Encumbrance/Metal Armor Problems",
+					"reference": "T28",
+					"local_notes": "Where other mages have them. Only halves the penalty",
+					"cost_adj": "+30%",
+					"disabled": true
+				},
+				{
+					"id": "mse8PZUZJ9rbSz-t5",
+					"name": "Casts Without Encumbrance/Metal Armor Problems",
+					"reference": "T28",
+					"local_notes": "Where other mages have twice their encumbrance as a penalty",
+					"cost_adj": "+80%",
+					"disabled": true
+				},
+				{
+					"id": "mz9EWxK_deVDTOTzO",
+					"name": "Casts Without Encumbrance/Metal Armor Problems",
+					"reference": "T28",
+					"local_notes": "Where other mages have twice their encumbrance as a penalty. Only halves it",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "m5QUOZQINiRrXXGuy",
+					"name": "Ceremonial Magery",
+					"reference": "T23",
+					"local_notes": "Casts only by Ceremonial Magic",
+					"cost_adj": "-40%",
+					"disabled": true
+				},
+				{
+					"id": "mULdZajXDTi7_0tqT",
+					"name": "Cyclical Magery (Astrological)",
+					"reference": "T23",
+					"local_notes": "Works in one month of the year",
+					"cost_adj": "-80%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mibvIeiWjfT81u0mV",
+					"name": "Cyclical Magery (Ill-Omened Dates)",
+					"reference": "T23",
+					"local_notes": "Fails on @a Few Dates@",
+					"cost_adj": "-5%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mMZESyf60BGIOkDVF",
+					"name": "Cyclical Magery (Ill-Omened Dates)",
+					"reference": "T23",
+					"local_notes": "Fails on @More Dates@",
+					"cost_adj": "-10%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mdEkeFXf75L_IPps9",
+					"name": "Cyclical Magery (Lunar)",
+					"reference": "T23",
+					"local_notes": "Fails for 3 days around the @New or Full@ moon",
+					"cost_adj": "-5%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mjkMsuEfSXbSe4aYx",
+					"name": "Cyclical Magery (Lunar)",
+					"reference": "T23",
+					"local_notes": "Works only while the moon is @Waxing or Waning@",
+					"cost_adj": "-40%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mD-ZJR6kZFA3LD846",
+					"name": "Cyclical Magery (Lunar)",
+					"reference": "T23",
+					"local_notes": "Works for 2 or 3 days of the lunar month",
+					"cost_adj": "-80%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
 					"id": "mtwqU3fcOaem8bFIH",
 					"name": "Dance",
 					"cost_adj": "-40%",
@@ -22149,6 +22268,150 @@
 					"disabled": true
 				},
 				{
+					"id": "mlD5cQ7kupv5tyw0y",
+					"name": "Easily Resisted Magery",
+					"reference": "T24",
+					"local_notes": "Targets resist at +1 per level, or with Magic Resistance times 1 + level",
+					"cost_adj": "-5%",
+					"affects": "levels_only",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mj0ukNlbGGd0-tN4H",
+					"name": "Easy Casting",
+					"reference": "T28",
+					"local_notes": "Magic Rituals one category simpler per level",
+					"cost_adj": "+40%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mhk4UEifyrkANoUNX",
+					"name": "Enchantment-Only Magery",
+					"reference": "T24",
+					"local_notes": "Learns spells of any college, but only to enchant",
+					"cost_adj": "-30%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "miONjPFcTPc6rXEvA",
+					"name": "Encumbrance Problems",
+					"reference": "T28",
+					"local_notes": "Where other mages have none. Encumbrance level as a penalty to spells",
+					"cost_adj": "-20%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mTGkfr-Ao4WnytNCz",
+					"name": "Encumbrance Problems",
+					"reference": "T28",
+					"local_notes": "Where other mages have none. Twice the encumbrance level as a penalty to spells",
+					"cost_adj": "-25%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mFKjxamX9i9MkqHMa",
+					"name": "External Energy Only",
+					"reference": "T24",
+					"local_notes": "Never uses your own FP",
+					"cost_adj": "-60%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m4TspAndEgSjtK5BL",
+					"name": "Extravagant Rituals",
+					"reference": "T24",
+					"local_notes": "Magic Rituals one category harder per level, up to 3 levels",
+					"cost_adj": "-10%",
+					"affects": "levels_only",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mqdf1nfXWetE_hkS_",
+					"name": "Fading Spell Effects",
+					"reference": "T24",
+					"local_notes": "Lasting effects end after 1d hours, enchantments after 2d days or weeks",
+					"cost_adj": "-20%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mGb7upfe40nE5bDCY",
+					"name": "Injurious Magic",
+					"reference": "T25",
+					"local_notes": "First energy point of a casting or maintenance costs HP",
+					"cost_adj": "-30%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "maAWHEa0fZK5ZVMx3",
+					"name": "Injurious Magic",
+					"reference": "T25",
+					"local_notes": "All energy costs HP",
+					"cost_adj": "-50%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mhgKXop1MlPHRmwqJ",
+					"name": "Inspired Learning",
+					"reference": "T67",
+					"local_notes": "Learns spells without teachers or books",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "md0OWZbEfGBeF7hmI",
+					"name": "Limited Colleges (2 Colleges)",
+					"reference": "T25",
+					"local_notes": "@Colleges@",
+					"cost_adj": "-30%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m41shxu-AUBUJ20s4",
+					"name": "Limited Colleges (3 Colleges)",
+					"reference": "T25",
+					"local_notes": "@Colleges@",
+					"cost_adj": "-20%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mKE4MRaBz8qKE7_Lj",
+					"name": "Limited Colleges (4 Colleges)",
+					"reference": "T25",
+					"local_notes": "@Colleges@",
+					"cost_adj": "-10%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mpdPfVA253BuoCirw",
+					"name": "Metal Armor Problems",
+					"reference": "T28",
+					"local_notes": "Where other mages have none. Weight of metal near the body / 5 lb as a penalty to spells",
+					"cost_adj": "-20%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mE_FSgXtDbVS-MirT",
+					"name": "No Magic Item Sensitivity",
+					"reference": "T67",
+					"local_notes": "Neither notices magic items nor uses mage-only ones",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
 					"id": "mwfZ4hw25U-iVWCdM",
 					"name": "Night-Aspected",
 					"cost_adj": "-40%",
@@ -22164,10 +22427,145 @@
 					"disabled": true
 				},
 				{
+					"id": "mKN7OCClo8qubw2RK",
+					"name": "One College",
+					"reference": "T42",
+					"local_notes": "@College@, where there are 2 colleges",
+					"cost_adj": "-10%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mg0PagpY3zkMuiqbn",
+					"name": "One College",
+					"reference": "T42",
+					"local_notes": "@College@, where there are 3 to 6 colleges",
+					"cost_adj": "-20%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mzwO2r0bOV003WYjZ",
+					"name": "One College",
+					"reference": "T42",
+					"local_notes": "@College@, where there are 7 to 14 colleges",
+					"cost_adj": "-30%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m7wdgU_6jLmHt-XYf",
+					"name": "One College",
+					"reference": "T42",
+					"local_notes": "@College@, where there are more than 30 colleges",
+					"cost_adj": "-60%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "ma1kryEjVV51I2igl",
+					"name": "One-Spell Magery",
+					"reference": "T25",
+					"local_notes": "@Spell@",
+					"cost_adj": "-80%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mhfKJku1hj567KefJ",
+					"name": "One-Spell Magery (2 Spells)",
+					"reference": "T25",
+					"local_notes": "@Spells@",
+					"cost_adj": "-75%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "msR_06cWvxrCIouGd",
+					"name": "One-Spell Magery (3 Spells)",
+					"reference": "T25",
+					"local_notes": "@Spells@",
+					"cost_adj": "-70%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mMeo43CaGJmD1KaXS",
+					"name": "One-Spell Magery (4 Spells)",
+					"reference": "T25",
+					"local_notes": "@Spells@",
+					"cost_adj": "-65%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mk9TGNobGYqxV_RNY",
+					"name": "Radically Unstable Magery",
+					"reference": "T26",
+					"local_notes": "Failures are critical, unless a second roll succeeds. Effective skill 15 at most",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "metwNrB_sXahM3Kd7",
+					"name": "Radically Unstable Magery",
+					"reference": "T26",
+					"local_notes": "Failures are critical. Effective skill 15 at most",
+					"cost_adj": "-30%",
+					"disabled": true
+				},
+				{
+					"id": "mhtZhUKHqtIjq4JqX",
+					"name": "Radically Unstable Magery",
+					"reference": "T26",
+					"local_notes": "Failures are critical, with the worst of 3 results. Effective skill 15 at most",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
 					"id": "mPWIeUq0LCgtchmGn",
 					"name": "Solitary",
 					"cost_adj": "-40%",
 					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mheGKjg5p0ZNBt3N5",
+					"name": "Solitary Ceremonial",
+					"reference": "T28",
+					"local_notes": "Ceremonial Magic without others",
+					"cost_adj": "+10%",
+					"disabled": true
+				},
+				{
+					"id": "mT0-7Rok_my6fBGwW",
+					"name": "Stable Casting",
+					"reference": "T28",
+					"local_notes": "A second roll can make a critical failure an ordinary one",
+					"cost_adj": "+40%",
+					"disabled": true
+				},
+				{
+					"id": "m3VQuGryARJHdzTJP",
+					"name": "Subtle Aura",
+					"reference": "T29",
+					"local_notes": "-5 to notice your magic in your aura",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "mXMPW12o18j11PWS-",
+					"name": "Subtle Aura",
+					"reference": "T29",
+					"local_notes": "Your aura never shows your magic",
+					"cost_adj": "+40%",
+					"disabled": true
+				},
+				{
+					"id": "mF5D4IMQcjqsaQAw9",
+					"name": "Switchable",
+					"reference": "T29",
+					"cost_adj": "+10%",
 					"disabled": true
 				},
 				{
