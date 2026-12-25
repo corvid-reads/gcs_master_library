@@ -22,6 +22,14 @@
 			"cost_adj": "50%"
 		},
 		{
+			"id": "maIUDUUSBai04nlbA",
+			"name": "Alternative Enhancements (@Enhancements@)",
+			"reference": "PU4:13",
+			"local_notes": "Level is the highest cost plus 1/5 of the others",
+			"cost_adj": "+1%",
+			"levels": 5
+		},
+		{
 			"id": "mJ4fxQ_hJHsqPgccX",
 			"name": "Based on @Different Attribute@, Own Roll",
 			"reference": "PU4:12",
@@ -143,6 +151,13 @@
 			"reference": "PU4:13",
 			"cost_adj": "50%",
 			"levels": 1
+		},
+		{
+			"id": "mONVyK7KpwLhJUGh0",
+			"name": "Decreased Immunity 0",
+			"reference": "PU4:13",
+			"local_notes": "@New effect@, alternative of the same level",
+			"cost_adj": "+20%"
 		},
 		{
 			"id": "moKVcWNA9IRjkxsYI",
@@ -325,6 +340,14 @@
 			"cost_adj": "5%"
 		},
 		{
+			"id": "mizKXN1DfHxts9VbP",
+			"name": "Variable Enhancement",
+			"reference": "PU4:5",
+			"local_notes": "Any enhancements up to 1% per level, at least 5 levels",
+			"cost_adj": "+10%",
+			"levels": 5
+		},
+		{
 			"id": "mVFTCZjNBE3JG9BXV",
 			"name": "World Spanning",
 			"reference": "PU4:18",
@@ -474,6 +497,14 @@
 					"name": "Hazard: Heat",
 					"reference": "PU4:19",
 					"cost_adj": "20%"
+				},
+				{
+					"id": "mjsU0VRktfBQca7eG",
+					"name": "Incendiary, Burning Attack",
+					"reference": "PU4:19",
+					"local_notes": "Levels 2, 3, and 4 also need Cosmic at +50%, +100%, and +300%",
+					"cost_adj": "+10%",
+					"levels": 1
 				},
 				{
 					"id": "mQ9boQ3GquCiY46xX",
