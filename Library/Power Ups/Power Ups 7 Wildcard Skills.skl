@@ -1,0 +1,746 @@
+{
+	"file_type": "skill_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "sZDxD1EkTf77yD1By",
+			"name": "Art!",
+			"reference": "PU7:27",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sWhkosIdb5IAqctDT",
+			"name": "Assassin!",
+			"reference": "PU7:27",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "s0d6-eQvFjJjnE8Oc",
+			"name": "Barbarian!",
+			"reference": "PU7:27",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sqRCJHU7r6JquqAOq",
+			"name": "Bard!",
+			"reference": "PU7:27",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sogD6PDMiyuuiBFDA",
+			"name": "Blade!",
+			"reference": "PU7:28",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "s1Ove527wLqGKkYSr",
+			"name": "Boat!",
+			"reference": "PU7:28",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sftUb4Z0A7D_VyNHa",
+			"name": "Bow!",
+			"reference": "PU7:28",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sKADhxCurEqoKrRU3",
+			"name": "Businessman!",
+			"reference": "PU7:28",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "smLHKxDH2mjzdL7mo",
+			"name": "Cleaner!",
+			"reference": "PU7:28",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sC8UAiayZmysxBHUR",
+			"name": "Cleric!",
+			"reference": "PU7:28",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sMjzEjyQWLo3rCmoz",
+			"name": "College!",
+			"reference": "PU7:16",
+			"tags": [
+				"Wildcard"
+			],
+			"nameables": {
+				"College": {
+					"label": "College",
+					"tooltip": "A magical college",
+					"options": [
+						"Air",
+						"Animal",
+						"Body Control",
+						"Communication & Empathy",
+						"Earth",
+						"Enchantment",
+						"Fire",
+						"Food",
+						"Gate",
+						"Healing",
+						"Illusion & Creation",
+						"Knowledge",
+						"Light & Darkness",
+						"Making & Breaking",
+						"Meta",
+						"Mind Control",
+						"Movement",
+						"Necromancy",
+						"Plant",
+						"Protection & Warning",
+						"Sound",
+						"Technology",
+						"Water",
+						"Weather"
+					],
+					"free_form": true,
+					"not_blank": true
+				}
+			},
+			"specialization": "@College@",
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sR9Rsn6tUmB2J-ZWA",
+			"name": "Computers!",
+			"reference": "PU7:29",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sGyxv_gaueRiETDYV",
+			"name": "Courtier!",
+			"reference": "PU7:29",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sMZZX7GGnu7sBFccd",
+			"name": "Demolition Man!",
+			"reference": "PU7:29",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "smSrGLHXHgd5HUh5d",
+			"name": "Detective!",
+			"reference": "PU7:29,B175",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sDvySqZD2bo_UigYO",
+			"name": "Drive!",
+			"reference": "PU7:29",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "s2uoWSF-RjsUpRFWu",
+			"name": "Druid!",
+			"reference": "PU7:29",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sGn0NFX94TOJBOl_M",
+			"name": "Encyclopedist!",
+			"reference": "PU7:30",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sPss1HNEQdCDoHMox",
+			"name": "Explorer!",
+			"reference": "PU7:30",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "per/w",
+			"points": 1
+		},
+		{
+			"id": "snBx29zCPln3pXpYU",
+			"name": "Face Man!",
+			"reference": "PU7:30",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sI2R05w_eUWfaEAE_",
+			"name": "Fake!",
+			"reference": "PU7:30",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sb9KNPktiTI6lyVQD",
+			"name": "Fist!",
+			"reference": "PU7:30",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "s_sDiB_7vRal2w4E-",
+			"name": "Forceful Chi!",
+			"reference": "PU7:17",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sRak6x3v5NkgHCadw",
+			"name": "Gun!",
+			"reference": "PU7:30,B175",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sOpruA8eh5tVc--v0",
+			"name": "Hacker!",
+			"reference": "PU7:31",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "su5mowKs6g--dydzw",
+			"name": "History!",
+			"reference": "PU7:31",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sLk_jlYKMsWlZcqw7",
+			"name": "Holy Warrior!",
+			"reference": "PU7:31",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sC7mmoxuByPtd1PWs",
+			"name": "Horseman!",
+			"reference": "PU7:31",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "s_HzI3G2SbfZJJJNq",
+			"name": "Hunter!",
+			"reference": "PU7:31",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "ss7AmVuVYj8FkOAmM",
+			"name": "Infiltrator!",
+			"reference": "PU7:31",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sT0TGttHJx6AYGZXP",
+			"name": "Inner Balance!",
+			"reference": "PU7:17",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "will/w",
+			"points": 1
+		},
+		{
+			"id": "sGKdZ1vxAN0oCUEYV",
+			"name": "Inventor!",
+			"reference": "PU7:32",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "s3lWUQx9PDlJPKu0n",
+			"name": "Investigator!",
+			"reference": "PU7:32",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sUnbZ0JX5RCpp6vnQ",
+			"name": "Katana!",
+			"reference": "PU7:32",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sLFV_D8G-pj3xEHfC",
+			"name": "Knight!",
+			"reference": "PU7:32",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sTQvcIKVJFnJeb-DN",
+			"name": "Lore!",
+			"reference": "PU7:32",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "s5c_FiJ62KQzbsaCb",
+			"name": "Magic!",
+			"reference": "PU7:32",
+			"local_notes": "Casts any spell at minus its prerequisite count",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Magery"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sSIgSuTpG04PXj97U",
+			"name": "Map!",
+			"reference": "PU7:33",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "szhfbp_QZO7bDxcME",
+			"name": "Martial Artist!",
+			"reference": "PU7:33",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sV8TM2ofGJdyDXhPS",
+			"name": "Mechanism!",
+			"reference": "PU7:33",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "spGLOI8h2Wayxn9J6",
+			"name": "Medic!",
+			"reference": "PU7:33",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "s4_FwVg4aYnuOTPbd",
+			"name": "Medicine!",
+			"reference": "PU7:33",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "suA1RP_8eSmTyIHAt",
+			"name": "Memetics!",
+			"reference": "PU7:33",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sWT8AX-0ui9ESEkUK",
+			"name": "Money!",
+			"reference": "PU7:34",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sqviJVxJ9wiyToWGA",
+			"name": "Move!",
+			"reference": "PU7:34",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sVL5CgXRMl_AEOCCs",
+			"name": "Negotiator!",
+			"reference": "PU7:34",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sagtoofYDg5-IXhR1",
+			"name": "Occult!",
+			"reference": "PU7:34",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sxVhvubXeCK3yldgg",
+			"name": "Perform!",
+			"reference": "PU7:34",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "spzxhjYlPQy-HCyzl",
+			"name": "Pilot!",
+			"reference": "PU7:34",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sP2j7hG2itEx9f-Mp",
+			"name": "Pirate!",
+			"reference": "PU7:34",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sa2FG-VEYLoTQHtPd",
+			"name": "Psychologist!",
+			"reference": "PU7:34",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "s09nDsq54ejbjFe2x",
+			"name": "Scholar!",
+			"reference": "PU7:35",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "slljTbVR9QH6c8ATf",
+			"name": "Science!",
+			"reference": "PU7:35,B175",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "s5C1gM_HqCKFmERHP",
+			"name": "Scout!",
+			"reference": "PU7:35",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "swOyfxXlfmcGCXp0Q",
+			"name": "Security!",
+			"reference": "PU7:35",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "per/w",
+			"points": 1
+		},
+		{
+			"id": "szHk_k_U29xDcHq4_",
+			"name": "Servant!",
+			"reference": "PU7:35",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "ssAeGtGUvRXbFHwUs",
+			"name": "Shooter!",
+			"reference": "PU7:35",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sjjJt4D4alTTU5r7r",
+			"name": "Spy!",
+			"reference": "PU7:36",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sZQVdWKBbyJ4969hg",
+			"name": "Stick!",
+			"reference": "PU7:36",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "s5LOWJ9LAxQ830fAC",
+			"name": "Swashbuckler!",
+			"reference": "PU7:36",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sWKCNeriyKAd5Qk3i",
+			"name": "Sword!",
+			"reference": "PU7:36,B175",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sKGo2RUZVKdKgzj36",
+			"name": "Talker!",
+			"reference": "PU7:36",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "szGMdbYvoWlYd2ytz",
+			"name": "Ten-Hut!",
+			"reference": "PU7:36",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sFWH05Tid8jb6h3Qz",
+			"name": "Thief!",
+			"reference": "PU7:37",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "so_HBKSMPnQyiwfCz",
+			"name": "Throw!",
+			"reference": "PU7:37",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sApLJv8pyvg_C7Qe-",
+			"name": "Wheel Man!",
+			"reference": "PU7:37",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "seH6hMLLpMzZZS4Sj",
+			"name": "Whip!",
+			"reference": "PU7:37",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "dx/w",
+			"points": 1
+		},
+		{
+			"id": "sHmVt-Lq8DY08TviO",
+			"name": "Wire Rat!",
+			"reference": "PU7:37",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		},
+		{
+			"id": "sqGWWhsDMv2TFcSmX",
+			"name": "Wizard!",
+			"reference": "PU7:37",
+			"tags": [
+				"Wildcard"
+			],
+			"difficulty": "iq/w",
+			"points": 1
+		}
+	]
+}
