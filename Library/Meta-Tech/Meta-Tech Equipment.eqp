@@ -1,0 +1,447 @@
+{
+	"file_type": "equipment_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "etwbvKCsokrWr7sqT",
+			"description": "Aja's Healing Paste",
+			"reference": "MT36",
+			"local_notes": "Heals 3d HP after 1d minutes, then 1 HP per hour and immunity to poison and sickness for 48 hours. Single use.",
+			"tech_level": "0^",
+			"legality_class": "4",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "465",
+			"base_weight": "1.3 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 465,
+				"extended_value": 465,
+				"weight": "1.3 lb",
+				"extended_weight": "1.3 lb"
+			}
+		},
+		{
+			"id": "egI-_lRwYGIBbeD13",
+			"description": "Amulet Arcane",
+			"reference": "MT36",
+			"local_notes": "No sense or device can detect the wearer. Operated with Occultism or Stealth, based on Will.",
+			"tech_level": "6^",
+			"legality_class": "3",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "474000",
+			"base_weight": "0.1 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 474000,
+				"extended_value": 474000,
+				"weight": "0.1 lb",
+				"extended_weight": "0.1 lb"
+			}
+		},
+		{
+			"id": "eFqjg4d-28GxvUSTL",
+			"description": "Bounding Boots",
+			"reference": "MT36",
+			"local_notes": "Warps the wearer up to 100 yards to a place in sight. Operated with Expert Skill (Pneumatology), Hidden Lore (Spirit Lore) or Occultism-3, based on Will.",
+			"tech_level": "8^",
+			"legality_class": "4",
+			"tags": [
+				"Clothing",
+				"Meta-Tech"
+			],
+			"base_value": "315080",
+			"base_weight": "3 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 315080,
+				"extended_value": 315080,
+				"weight": "3 lb",
+				"extended_weight": "3 lb"
+			}
+		},
+		{
+			"id": "eORC8f6pqukP12hKT",
+			"description": "Enchanted Radio-Thermal Generator",
+			"reference": "MT37",
+			"local_notes": "Powers up to 250 lb of electrical equipment, or gives 300 FP to Draw Power. 0.1 rad per hour within 1 yard. Operated with Electronics Operation or Thaumatology.",
+			"tech_level": "5+2",
+			"legality_class": "3",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "384750",
+			"base_weight": "100 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 384750,
+				"extended_value": 384750,
+				"weight": "100 lb",
+				"extended_weight": "100 lb"
+			}
+		},
+		{
+			"id": "eC46K4Y0Odp3pUnvo",
+			"description": "Excalibur",
+			"reference": "MT37",
+			"local_notes": "+6 to hit and +5 to other rolls to use it. Affects insubstantial, erodes DR, damages what parries or blocks it. The scabbard gives +10 HP, Injury Tolerance (No Blood, Unliving), Magic Resistance 10, Unkillable 1 and Very Rapid Healing.",
+			"tech_level": "3^",
+			"legality_class": "4",
+			"tags": [
+				"Melee Weapon",
+				"Meta-Tech"
+			],
+			"base_value": "293056800",
+			"base_weight": "3 lb",
+			"weapons": [
+				{
+					"id": "wSHDYsB_TJHAVudkU",
+					"sv": 1,
+					"damage": {
+						"type": "(∞) cut dkb",
+						"st": "sw",
+						"base": "3d+3"
+					},
+					"strength": "10",
+					"usage": "Swung",
+					"reach": "1",
+					"parry": "4F",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Rapier"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Saber"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Sword"
+							},
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"damage": "sw+3d+3 (∞) cut dkb"
+					}
+				},
+				{
+					"id": "wTSzAJthXfELdRz_3",
+					"sv": 1,
+					"damage": {
+						"type": "(∞) imp",
+						"st": "thr",
+						"base": "3d+4"
+					},
+					"strength": "10",
+					"usage": "Thrust",
+					"reach": "1",
+					"parry": "4F",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Rapier"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Saber"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Two-Handed Sword"
+							},
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"damage": "thr+3d+4 (∞) imp"
+					}
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 293056800,
+				"extended_value": 293056800,
+				"weight": "3 lb",
+				"extended_weight": "3 lb"
+			}
+		},
+		{
+			"id": "epsPhU-3RxcWKnbxL",
+			"description": "Healing Sarcophagus",
+			"reference": "MT38",
+			"local_notes": "Heals up to 80 HP, disease, affliction and lost limbs. Operated with Hidden Lore, Religious Ritual or Theology.",
+			"tech_level": "2^",
+			"legality_class": "2",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "8850",
+			"base_weight": "3000 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 8850,
+				"extended_value": 8850,
+				"weight": "3,000 lb",
+				"extended_weight": "3,000 lb"
+			}
+		},
+		{
+			"id": "eNTQM8wqZUdl3QWOn",
+			"description": "Hither-Thither Trunks",
+			"reference": "MT38",
+			"local_notes": "Two trunks that share an extra space for 400 lb, across any distance, time or world. Operated with Weird Science.",
+			"tech_level": "5^",
+			"legality_class": "0",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "4165800",
+			"base_weight": "96 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 4165800,
+				"extended_value": 4165800,
+				"weight": "96 lb",
+				"extended_weight": "96 lb"
+			}
+		},
+		{
+			"id": "eKmUrecbnJQ1umSz3",
+			"description": "Mojo Bag",
+			"reference": "MT39",
+			"local_notes": "+1 to all rolls made by or for the carrier, and may save from critical failures.",
+			"tech_level": "4^",
+			"legality_class": "3",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "1235520",
+			"base_weight": "0.3 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 1235520,
+				"extended_value": 1235520,
+				"weight": "0.3 lb",
+				"extended_weight": "0.3 lb"
+			}
+		},
+		{
+			"id": "eSaXwuv2qYu_9Y7t9",
+			"description": "Morpheus Nanomites",
+			"reference": "MT39",
+			"local_notes": "No need to sleep, immunity to unconsciousness, 1 FP per minute of rest. Operated with Electronics Operation, based on HT.",
+			"tech_level": "11^",
+			"legality_class": "3",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "1596000",
+			"base_weight": "0 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 1596000,
+				"extended_value": 1596000,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eHe7MAVa-FJm60o3d",
+			"description": "Mule-Frame Exoskeleton",
+			"reference": "MT39",
+			"local_notes": "Enhanced Move 1 (Ground), Super Climbing 6, Super Jump 3. 3xS/24 hr or 2xC/32 hr. Operated with Battlesuit.",
+			"tech_level": "9",
+			"legality_class": "3",
+			"tags": [
+				"Armor",
+				"Defenses",
+				"Meta-Tech"
+			],
+			"base_value": "665280",
+			"base_weight": "100 lb",
+			"features": [
+				{
+					"type": "attribute_bonus",
+					"limitation": "lifting_only",
+					"attribute": "st",
+					"amount": 6
+				},
+				{
+					"type": "attribute_bonus",
+					"limitation": "striking_only",
+					"attribute": "st",
+					"amount": 6
+				},
+				{
+					"type": "dr_bonus",
+					"locations": [
+						"all"
+					],
+					"amount": 7
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 665280,
+				"extended_value": 665280,
+				"weight": "100 lb",
+				"extended_weight": "100 lb"
+			}
+		},
+		{
+			"id": "eUEdpnVbVpXAnl1f5",
+			"description": "Personal Chronowarp",
+			"reference": "MT40",
+			"local_notes": "Altered Time Rate 3 and Enhanced Time Sense. T/22.5 min or 2xA/30 min. Operated with Electronics Operation (Parachronic).",
+			"tech_level": "12^",
+			"legality_class": "2",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "2734200",
+			"base_weight": "0.015 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 2734200,
+				"extended_value": 2734200,
+				"weight": "0.015 lb",
+				"extended_weight": "0.015 lb"
+			}
+		},
+		{
+			"id": "eEIzAoAJ1ZusebKjv",
+			"description": "Power Ring",
+			"reference": "MT40",
+			"local_notes": "Energy Reserve 30 for the wearer's abilities, and a supersuit at will.",
+			"tech_level": "10^",
+			"legality_class": "3",
+			"tags": [
+				"Meta-Tech"
+			],
+			"base_value": "13687800",
+			"base_weight": "0.25 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 13687800,
+				"extended_value": 13687800,
+				"weight": "0.25 lb",
+				"extended_weight": "0.25 lb"
+			}
+		},
+		{
+			"id": "ehIqej_IiEOEUM6p6",
+			"description": "Tethering Arrow",
+			"reference": "MT40",
+			"local_notes": "Instead of damage, a Binding with ST equal to the damage roll + 10. Engulfing, DR is ST/2. Single use.",
+			"tech_level": "1^",
+			"legality_class": "3",
+			"tags": [
+				"AmmoType:Arrow",
+				"Ammunition",
+				"Meta-Tech",
+				"Missile Weapon"
+			],
+			"base_value": "52",
+			"base_weight": "0.1 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 52,
+				"extended_value": 52,
+				"weight": "0.1 lb",
+				"extended_weight": "0.1 lb"
+			}
+		}
+	]
+}
