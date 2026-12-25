@@ -364,6 +364,35 @@
 				"level": 1,
 				"current_level": 1
 			}
+		},
+		{
+			"id": "tBcxSHl38eHV7REON",
+			"name": "Unusual Background (Emergency Threshold Casting)",
+			"reference": "T80",
+			"local_notes": "For fatigue-based mages, with Threshold 0, where not everyone can do it",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 10,
+			"calc": {
+				"points": 10
+			}
+		},
+		{
+			"id": "t7MlRgTSclsRuaNIC",
+			"name": "Variable Energy Access",
+			"reference": "T79",
+			"local_notes": "Casts the same spells with FP or with Tally",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"base_points": 50,
+			"calc": {
+				"points": 50
+			}
 		}
 	]
 }

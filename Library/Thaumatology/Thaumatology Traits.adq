@@ -1,0 +1,583 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tzQtsPPLyF61awzU5",
+			"name": "Bardic Talent",
+			"reference": "T204",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tg266tSoLlUruCZKA",
+			"name": "Bardic Talent",
+			"reference": "T204",
+			"local_notes": "Also adds to musical skills",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t1_8ikuTjqpqZghB8",
+			"name": "Elemental Command Talent",
+			"reference": "T205",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tDQ_-YO8U7DuobjBH",
+			"name": "Fractional Magery 0 (Path/Book)",
+			"reference": "T123",
+			"local_notes": "Removes 1 per level of a non-mage's -5 to rituals, up to 4 levels",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tERbIoMdmRXrkmXND",
+			"name": "High Craft Talent",
+			"reference": "T205",
+			"local_notes": "@Craft@. Needs the craft skill at 15",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tZlRxAc7mlgfm_FIL",
+			"name": "Holiness",
+			"reference": "T205",
+			"local_notes": "Talent for Personal Holiness",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t-mVmk-7Mp7_ykvJc",
+			"name": "Magery (Path/Book)",
+			"reference": "T123,B66",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"modifiers": [
+				{
+					"id": "mtomFyBpo5cFEpzU9",
+					"name": "One Path/Book Only",
+					"reference": "T123",
+					"local_notes": "@Path or Book@, for Magery 0",
+					"cost_adj": "-60%",
+					"disabled": true
+				},
+				{
+					"id": "mzKH1DGOfy8WThY8z",
+					"name": "One Ritual Only",
+					"reference": "T123",
+					"local_notes": "@Ritual@, for Magery 0",
+					"cost_adj": "-80%",
+					"disabled": true
+				}
+			],
+			"base_points": 5,
+			"points_per_level": 10,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to rituals of Path/Book magic",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 15,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tLRFFk1IuQOn3JFga",
+			"name": "No Legs (Portable)",
+			"reference": "T119",
+			"tags": [
+				"Disadvantage",
+				"Exotic",
+				"Physical"
+			],
+			"base_points": -30,
+			"calc": {
+				"points": -30
+			}
+		},
+		{
+			"id": "tsHUYaZyUTytO7lZe",
+			"name": "No-Mana Shutdown",
+			"reference": "T119",
+			"local_notes": "Comatose where there is no mana",
+			"tags": [
+				"Disadvantage",
+				"Exotic",
+				"Physical"
+			],
+			"base_points": -20,
+			"calc": {
+				"points": -20
+			}
+		},
+		{
+			"id": "t8dGgtOaxuuCWwvhb",
+			"name": "Path/Book Adept",
+			"reference": "T123",
+			"local_notes": "Omits one element per level: @Elements@",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "self.level > 3 ? \"Maximum 3 levels\" : \"\""
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "mRtVUlHskfPkumg0k",
+					"name": "Choice of Element",
+					"reference": "T124",
+					"local_notes": "Of two elements",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "mqKKJqsbRftF6yFwn",
+					"name": "Choice of Element",
+					"reference": "T124",
+					"local_notes": "Of all three elements",
+					"cost_adj": "+40%",
+					"disabled": true
+				},
+				{
+					"id": "my_DwQ9VV_VYvRCQr",
+					"name": "One Path/Book Only",
+					"reference": "T124",
+					"local_notes": "@Path or Book@",
+					"cost_adj": "-40%",
+					"disabled": true
+				},
+				{
+					"id": "mkuebJZo4WQyC1xE0",
+					"name": "One Ritual Only",
+					"reference": "T124",
+					"local_notes": "@Ritual@",
+					"cost_adj": "-80%",
+					"disabled": true
+				}
+			],
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tNafCYiQHREkUHADw",
+			"name": "Plane-Walking Talent",
+			"reference": "T206",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tIVszCVwzH0Kb2AzS",
+			"name": "Power Investiture (Shamanic)",
+			"reference": "T66,B77",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"points_per_level": 10,
+			"features": [
+				{
+					"type": "spell_bonus",
+					"match": "all_colleges",
+					"name": {
+						"compare": "is"
+					},
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tul9qpkxE265wInTx",
+			"name": "Raw Magic Store",
+			"reference": "T228",
+			"local_notes": "Holds 1 point of Raw Magic per level",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tKixw4_-ZjWDACgZ2",
+			"name": "Reincarnate Talent",
+			"reference": "T207",
+			"local_notes": "Not for skills from Modular Abilities or Wild Talent",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "ttf_X832FTp0kJJys",
+			"name": "Shamanic Talent",
+			"reference": "T207",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Will rolls to resist possession by spirits",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "teneHFqKr6zT74SEW",
+			"name": "Soothsaying Talent",
+			"reference": "T208",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Power"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t7JrV7G5i7SUXXPdi",
+			"name": "Spiritual Distortion",
+			"reference": "T93,T94",
+			"local_notes": "Up to 10 levels",
+			"tags": [
+				"Disadvantage",
+				"Mental",
+				"Supernatural"
+			],
+			"points_per_level": -3,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to spells cast without spiritual assistance",
+					"amount": -1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": -3,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tw-IPZOfV917cOhlW",
+			"name": "Trademark (Spell Signature)",
+			"reference": "T25,B159",
+			"local_notes": "@Side Effect@",
+			"tags": [
+				"Disadvantage",
+				"Mental"
+			],
+			"base_points": -5,
+			"calc": {
+				"points": -5
+			}
+		},
+		{
+			"id": "tNC07YpAbPUMFbcS3",
+			"name": "Twisted Mana Generator",
+			"reference": "T61",
+			"local_notes": "Twists magic by you and on you. 0 points where magic is extremely rare",
+			"tags": [
+				"Disadvantage",
+				"Mental",
+				"Supernatural"
+			],
+			"base_points": -15,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from those who can see your aura",
+					"amount": -3
+				}
+			],
+			"calc": {
+				"points": -15
+			}
+		},
+		{
+			"id": "tAU7StjEQhZEeb6ZT",
+			"name": "Twisted Mana Generator",
+			"reference": "T62",
+			"local_notes": "Twists all magic within 2 yards",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"modifiers": [
+				{
+					"id": "m6myRFS1RH_NBtZHy",
+					"name": "Increased Area",
+					"reference": "T62",
+					"local_notes": "Doubles the radius per level",
+					"cost_adj": "+50%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mAcd7dpf7kJ-CGzs0",
+					"name": "Switchable",
+					"reference": "T62",
+					"cost_adj": "+100%",
+					"disabled": true
+				}
+			],
+			"base_points": 15,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from those who can see your aura",
+					"amount": -3
+				}
+			],
+			"calc": {
+				"points": 15
+			}
+		},
+		{
+			"id": "tpBueBipSWKyYazbd",
+			"name": "Unknown True Name",
+			"reference": "T245",
+			"local_notes": "No bonus for your True Name when casting on yourself",
+			"tags": [
+				"Mental",
+				"Quirk"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
+			"id": "tLDNptYAIM4ovFNEI",
+			"name": "Unusual Background (Archmage)",
+			"reference": "T20",
+			"local_notes": "One level for each level of Magery beyond 3",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tU8E84QNFN1qiUCNX",
+			"name": "Unusual Background (Supernatural Ancestry)",
+			"reference": "T197",
+			"local_notes": "One level for each nonhuman great-grandparent. Each allows one exotic or supernatural advantage",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "trJJIl4ofCEl6gSqF",
+			"name": "Wild Mana Generator",
+			"reference": "T61",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"modifiers": [
+				{
+					"id": "mT5OPFj_mSgOo9Qtq",
+					"name": "Area Effect",
+					"reference": "T61",
+					"local_notes": "1 yard, doubled by each level after the first",
+					"cost_adj": "+50%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mr8oJtfTlrWI3-RbS",
+					"name": "Switchable",
+					"reference": "T61",
+					"cost_adj": "+100%",
+					"disabled": true
+				}
+			],
+			"base_points": 100,
+			"calc": {
+				"points": 100
+			}
+		},
+		{
+			"id": "tcV5fsMPHKE9Nik_q",
+			"name": "Word of Power (@Word@)",
+			"reference": "T179",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"base_points": 10,
+			"calc": {
+				"points": 10
+			}
+		}
+	]
+}
