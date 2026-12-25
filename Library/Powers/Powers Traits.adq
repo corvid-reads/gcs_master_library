@@ -186,7 +186,7 @@
 		{
 			"id": "teLIoOWqfXQ8b0FjS",
 			"name": "Anti-Magic Talent",
-			"reference": "P121",
+			"reference": "P122",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -961,7 +961,7 @@
 				{
 					"id": "mcN-QpJguNCCcERPC",
 					"name": "Specific item",
-					"reference": "P92",
+					"reference": "P93",
 					"cost_adj": "x1",
 					"disabled": true
 				},
@@ -1266,7 +1266,7 @@
 		{
 			"id": "txoHnENTs4JGyO0vB",
 			"name": "Earth Talent",
-			"reference": "P127",
+			"reference": "P126",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -1370,7 +1370,7 @@
 		{
 			"id": "tOWPAOMruH3aztMnW",
 			"name": "Electrokinesis Talent",
-			"reference": "P123",
+			"reference": "P127",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -1605,7 +1605,7 @@
 		{
 			"id": "tANykeguQvHuHo2Y-",
 			"name": "Force Construct Talent",
-			"reference": "P127",
+			"reference": "P128",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -1707,7 +1707,7 @@
 		{
 			"id": "t8C5tyUxuku9TKGyA",
 			"name": "Good Talent",
-			"reference": "P127",
+			"reference": "P128",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -1755,7 +1755,7 @@
 		{
 			"id": "tLWVQnkH0LJjDGTNW",
 			"name": "Gravity Talent",
-			"reference": "P127",
+			"reference": "P128",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -2273,12 +2273,14 @@
 				{
 					"id": "mBhIM3EtuVVCO8wqv",
 					"name": "Accelerated Healing",
+					"reference": "P96",
 					"cost_adj": "25%",
 					"disabled": true
 				},
 				{
 					"id": "mSFBoDxwnm2Y6dprJ",
 					"name": "Heals FP",
+					"reference": "P96",
 					"local_notes": "After HP",
 					"cost_adj": "30%",
 					"disabled": true
@@ -2286,6 +2288,7 @@
 				{
 					"id": "m7zGVd3yQWnH9ahZG",
 					"name": "Heals FP",
+					"reference": "P96",
 					"local_notes": "Player Chooses",
 					"cost_adj": "60%",
 					"disabled": true
@@ -2293,42 +2296,49 @@
 				{
 					"id": "md6m4GuOSg2n00qdY",
 					"name": "Steal FP",
+					"reference": "P96",
 					"cost_adj": "-25%",
 					"disabled": true
 				},
 				{
 					"id": "m0u4_tFp3ths3GtLy",
 					"name": "Steal FP then HP",
+					"reference": "P96",
 					"cost_adj": "50%",
 					"disabled": true
 				},
 				{
 					"id": "mYWdmDAvbeqslUDaB",
 					"name": "Steal ST",
+					"reference": "P96",
 					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "m2OtdWuaCkjbyeLdh",
 					"name": "Steal HT",
+					"reference": "P96",
 					"cost_adj": "100%",
 					"disabled": true
 				},
 				{
 					"id": "mLp5803NJx_aNyp02",
 					"name": "Steal DX",
+					"reference": "P96",
 					"cost_adj": "300%",
 					"disabled": true
 				},
 				{
 					"id": "mmsxCtGaOy4zRIY_k",
 					"name": "Steal IQ",
+					"reference": "P96",
 					"cost_adj": "300%",
 					"disabled": true
 				},
 				{
 					"id": "mXLBWbvdh2JftJCcZ",
 					"name": "Steal Youth",
+					"reference": "P96",
 					"local_notes": "Temporary",
 					"cost_adj": "300%",
 					"disabled": true
@@ -2336,6 +2346,7 @@
 				{
 					"id": "mTc6NkCOvNcW9rGpA",
 					"name": "Steal Youth",
+					"reference": "P96",
 					"local_notes": "Permanent",
 					"cost_adj": "450%",
 					"disabled": true
@@ -2343,6 +2354,7 @@
 				{
 					"id": "mO06Wza1l_rXuwvZ5",
 					"name": "Only Heals FP",
+					"reference": "P96",
 					"cost_adj": "-20%",
 					"disabled": true
 				},
@@ -2701,7 +2713,7 @@
 				{
 					"id": "mXs6oXsYZwJerhW-0",
 					"name": "One Power",
-					"reference": "P97",
+					"reference": "P98",
 					"local_notes": "@Power@",
 					"cost_adj": "-50%",
 					"disabled": true

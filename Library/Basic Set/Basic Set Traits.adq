@@ -4327,7 +4327,7 @@
 				{
 					"id": "mr-9_2waSNaDYg1x2",
 					"name": "Projection",
-					"reference": "P43",
+					"reference": "P44",
 					"local_notes": "Only affects insubstantial world",
 					"disabled": true
 				},
@@ -20603,7 +20603,7 @@
 				{
 					"id": "msGBgiInj5_T0ts2k",
 					"name": "Fringe",
-					"reference": "P56",
+					"reference": "P57",
 					"cost_adj": "-10%",
 					"disabled": true
 				}
@@ -26619,7 +26619,7 @@
 				{
 					"id": "mxurske2S4FheXymo",
 					"name": "Meld",
-					"reference": "P66",
+					"reference": "P67",
 					"cost_adj": "150%",
 					"levels": 1,
 					"disabled": true
@@ -27096,7 +27096,7 @@
 				{
 					"id": "mtY4cUxi3mzNGr-88",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Basis: Carbon Based@",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -27104,7 +27104,7 @@
 				{
 					"id": "msdVo96-lwklhRGNH",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Planet of Origin: Terran@",
 					"cost_adj": "-20%",
 					"disabled": true
@@ -27112,7 +27112,7 @@
 				{
 					"id": "mOuLSb6bfqrMxCv34",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Kingdom: Animalia@",
 					"cost_adj": "-25%",
 					"disabled": true
@@ -27120,7 +27120,7 @@
 				{
 					"id": "moDInHVznBPytTLtw",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Class: Mammalia@",
 					"cost_adj": "-30%",
 					"disabled": true
@@ -27128,7 +27128,7 @@
 				{
 					"id": "mRmsWOCf-5wqAc3D1",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Species: Canis Lupus@",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -34520,7 +34520,7 @@
 				{
 					"id": "mCvipetVKbkkakoXk",
 					"name": "Active",
-					"reference": "P84",
+					"reference": "P83",
 					"cost_adj": "300%",
 					"disabled": true
 				}
