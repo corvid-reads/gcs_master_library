@@ -799,35 +799,40 @@
 			"name": "Cyclic - 1 day",
 			"reference": "B103",
 			"local_notes": "Halted by @description of what halts the cycle@",
-			"cost_adj": "10%"
+			"cost_adj": "10%",
+			"levels": 1
 		},
 		{
 			"id": "ma93LzTqJJkCIStl5",
 			"name": "Cyclic - 1 hour",
 			"reference": "B103",
 			"local_notes": "Halted by @description of what halts the cycle@",
-			"cost_adj": "20%"
+			"cost_adj": "20%",
+			"levels": 1
 		},
 		{
 			"id": "mT9LEsOYSepVpZqN-",
 			"name": "Cyclic - 1 minute",
 			"reference": "B103",
 			"local_notes": "Halted by @description of what halts the cycle@",
-			"cost_adj": "40%"
+			"cost_adj": "40%",
+			"levels": 1
 		},
 		{
 			"id": "mtM34CBT5ETDAJNf1",
 			"name": "Cyclic - 1 second",
 			"reference": "B103",
 			"local_notes": "Halted by @description of what halts the cycle@",
-			"cost_adj": "100%"
+			"cost_adj": "100%",
+			"levels": 1
 		},
 		{
 			"id": "moVGZ_gMyN4oggnMu",
 			"name": "Cyclic - 10 seconds",
 			"reference": "B103",
 			"local_notes": "Halted by @description of what halts the cycle@",
-			"cost_adj": "50%"
+			"cost_adj": "50%",
+			"levels": 1
 		},
 		{
 			"id": "mVCsuiLV54uJwPiRW",
