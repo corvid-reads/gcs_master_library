@@ -22142,6 +22142,31 @@
 					"disabled": true
 				},
 				{
+					"id": "m-jVJZbKSUZJN8IB9",
+					"name": "Dream Magic Only",
+					"reference": "MSTM8",
+					"local_notes": "Magery 0 as well. Can't learn other spells",
+					"cost_adj": "-30%",
+					"disabled": true
+				},
+				{
+					"id": "mviNuA065vlZ6GnE_",
+					"name": "Dream Magic Only",
+					"reference": "MSTM8",
+					"local_notes": "Not on Magery 0. No bonus to other spells",
+					"cost_adj": "-30%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m3vos1nT8UkKI3w7x",
+					"name": "Internal",
+					"reference": "MSTM6",
+					"local_notes": "Regular spells only on yourself and what you hold",
+					"cost_adj": "-40%",
+					"disabled": true
+				},
+				{
 					"id": "mJoCDS10Dkj6fKZT-",
 					"name": "Musical",
 					"cost_adj": "-50%",
@@ -22174,6 +22199,31 @@
 					"id": "m9blqDrTqxaidYCW2",
 					"name": "Song",
 					"cost_adj": "-40%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mU3JP-ruE_smf4uTx",
+					"name": "Speech-Focused",
+					"reference": "MSTM11",
+					"local_notes": "Any spells",
+					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "mHk1EgyM1EknUHSeu",
+					"name": "Speech-Focused",
+					"reference": "MSTM11",
+					"local_notes": "Spoken Word Magic only",
+					"cost_adj": "-30%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mQudFJM7bWYKZtm4G",
+					"name": "Theurgic Spells Only",
+					"reference": "MSTM15",
+					"cost_adj": "-30%",
 					"affects": "levels_only",
 					"disabled": true
 				}
