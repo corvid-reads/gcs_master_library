@@ -340,6 +340,22 @@
 			"levels": 1
 		},
 		{
+			"id": "mJ2BoxErB9B1cJa0s",
+			"name": "Costs Hit Points",
+			"reference": "PU8:12,P110,B330",
+			"local_notes": "Per FP cost converted to HP",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
+			"id": "mDvsNsIhjg7wnXhui",
+			"name": "Costs Hit Points",
+			"reference": "PU8:12,P110,B330",
+			"local_notes": "Per FP cost converted to HP, per second",
+			"cost_adj": "-10%",
+			"levels": 1
+		},
+		{
 			"id": "mW65pCldC4MvoiL8c",
 			"name": "Easily Resisted",
 			"reference": "PU8:13",
@@ -770,6 +786,27 @@
 			"cost_adj": "-5%"
 		},
 		{
+			"id": "moHWr9IbStPWEsU4M",
+			"name": "Requires (@Attribute DX, IQ, or HT@ vs. @Target Attribute@) Roll",
+			"reference": "PU8:17,B332",
+			"local_notes": "Quick Contest",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mh7lzgKi62A4VYxE0",
+			"name": "Requires (@Attribute Will or Per@ vs. @Target Attribute@) Roll",
+			"reference": "PU8:17,B332",
+			"local_notes": "Quick Contest",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mKPnpC8uFkln5aUXe",
+			"name": "Requires (@Attribute@ vs. @Target Attribute@) Roll",
+			"reference": "PU8:17,B332",
+			"local_notes": "Quick Contest in place of the usual attribute roll",
+			"cost_adj": "-10%"
+		},
+		{
 			"id": "mTiRWiS2RaGhWEfV9",
 			"name": "Requires Skill Roll (@Skill@)",
 			"reference": "PU8:17",
@@ -779,6 +816,12 @@
 			"id": "mcXt_Iwi0jANXo9f3",
 			"name": "Requires Skill Roll (@Easy Skill@)",
 			"reference": "PU8:17",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mfvi17v4R9_2_YogH",
+			"name": "Requires Skill Roll (@Will or Per-Based Skill@)",
+			"reference": "PU8:17,B332",
 			"cost_adj": "-5%"
 		},
 		{
@@ -894,10 +937,31 @@
 			"cost_adj": "-5%"
 		},
 		{
+			"id": "mnj2e4C5GXaxQFb8x",
+			"name": "Terminal Condition (@Condition@)",
+			"reference": "PU8:18,P112",
+			"local_notes": "Requires Research, difficult to arrange",
+			"cost_adj": "+0%"
+		},
+		{
 			"id": "mZNOPc-7ff3bpXteP",
 			"name": "Terminal Condition (@Condition@)",
 			"reference": "PU8:18",
 			"local_notes": "Requires Skill Roll",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "m2ZAplsZX6tvbji5I",
+			"name": "Terminal Condition (@Condition@)",
+			"reference": "PU8:18,P112",
+			"local_notes": "Requires Skill Roll, difficult to arrange",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mSLw0DRyhBDgali-g",
+			"name": "Terminal Condition (@Condition@)",
+			"reference": "PU8:18,P112",
+			"local_notes": "Common Knowledge, difficult to arrange",
 			"cost_adj": "-10%"
 		},
 		{
@@ -987,6 +1051,27 @@
 			"cost_adj": "-15%"
 		},
 		{
+			"id": "mFmyju9Nhfzc8dafy",
+			"name": "Uncontrollable Trigger (@Occasional@)",
+			"reference": "PU8:19,P107",
+			"local_notes": "Harmful or destructive",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "m_GPuCRa0k30C7s56",
+			"name": "Uncontrollable Trigger (@Common@)",
+			"reference": "PU8:19,P107",
+			"local_notes": "Harmful or destructive",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mu5vsddBAQSTkTP--",
+			"name": "Uncontrollable Trigger (@Very Common@)",
+			"reference": "PU8:19,P107",
+			"local_notes": "Harmful or destructive",
+			"cost_adj": "-45%"
+		},
+		{
 			"id": "ma-ZXeGiuAjy0CZtp",
 			"name": "Unsupported",
 			"reference": "PU8:19",
@@ -1044,6 +1129,14 @@
 			"name": "Weaponized, DR Affects",
 			"reference": "PU8:19",
 			"cost_adj": "-80%"
+		},
+		{
+			"id": "mJGk3kTY01edQoayF",
+			"name": "Weaponized, Penalty to Resist",
+			"reference": "PU8:19",
+			"local_notes": "-1 per level, up to -5",
+			"cost_adj": "+10%",
+			"levels": 1
 		}
 	]
 }
