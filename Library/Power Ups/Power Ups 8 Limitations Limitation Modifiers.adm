@@ -801,6 +801,47 @@
 			"cost_adj": "-20%"
 		},
 		{
+			"id": "M18vrFEKotXay4p8A",
+			"name": "Other Ways to Save",
+			"reference": "PU8:7",
+			"children": [
+				{
+					"id": "ms2yn1tISe0ROY-ZN",
+					"name": "Character Point-Powered",
+					"reference": "PU8:9,PU5:13",
+					"local_notes": "Each use costs character points",
+					"cost_adj": "x0.2"
+				},
+				{
+					"id": "mVMWvB5nsWa2a0koG",
+					"name": "Duplicated Advantage",
+					"reference": "PU8:8,P12",
+					"local_notes": "Another copy of an advantage you have, as a backup",
+					"cost_adj": "x0.2"
+				},
+				{
+					"id": "mhheLlfIOcSgNVfL2",
+					"name": "Internal",
+					"reference": "PU8:9",
+					"local_notes": "Arm, striker, sense, or weapon inside your body",
+					"cost_adj": "x0.2"
+				},
+				{
+					"id": "mL2sTK8dcxBuc2V4O",
+					"name": "Internal, Certain Areas Only",
+					"reference": "PU8:9",
+					"cost_adj": "-50%"
+				},
+				{
+					"id": "mw5eY5pLNleCmngiV",
+					"name": "Potential Advantage",
+					"reference": "PU8:8,B33",
+					"local_notes": "The other half is due when it matures",
+					"cost_adj": "x0.5"
+				}
+			]
+		},
+		{
 			"id": "m26jZ7QYbzCFSspyl",
 			"name": "Periodic Recharge",
 			"reference": "PU8:16",
