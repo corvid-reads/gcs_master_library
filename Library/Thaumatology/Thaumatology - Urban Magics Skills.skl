@@ -1,0 +1,311 @@
+{
+	"file_type": "skill_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "sXTk4SV-XlBSvvaLY",
+			"name": "Connoisseur",
+			"reference": "TUM17",
+			"local_notes": "Also Artist (Body Art)-3 where body art means high Status",
+			"tags": [
+				"Arts",
+				"Entertainment",
+				"Knowledge",
+				"Social"
+			],
+			"specialization": "Fashion",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Jeweler"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Professional Skill"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Hairdresser"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sewing"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sJfdC8m17TCbGBfFY",
+			"name": "Expert Skill",
+			"reference": "TUM17",
+			"tags": [
+				"Humanities",
+				"Knowledge",
+				"Scholarly",
+				"Social Sciences"
+			],
+			"specialization": "Urban Studies",
+			"difficulty": "iq/h",
+			"points": 1
+		},
+		{
+			"id": "sLvsf2qvzfZN_XhaN",
+			"name": "Fortune-Telling",
+			"reference": "TUM24",
+			"tags": [
+				"Social"
+			],
+			"specialization": "Demomancy",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Fast-Talk"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Occultism"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sMoCHIpAr1MQh6FMW",
+			"name": "Fortune-Telling",
+			"reference": "TUM24",
+			"tags": [
+				"Social"
+			],
+			"specialization": "Geomancy",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Fast-Talk"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Occultism"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "smKC7qAXJb6VrkVBg",
+			"name": "Mathematics",
+			"reference": "TUM24",
+			"tags": [
+				"Natural Science"
+			],
+			"specialization": "Numerology",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Accounting"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"modifier": -5
+				}
+			],
+			"tech_level": "",
+			"points": 1
+		},
+		{
+			"id": "s6DkiogRutAOh3RBs",
+			"name": "Path of Ratpiping",
+			"reference": "TUM21",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Instrument@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Musical Instrument"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Instrument@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Musical Instrument\", \"@Instrument@\") < self.level) ? \"Skill cannot exceed Musical Instrument (@Instrument@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sbvgIl62jAbcQVUKt",
+			"name": "Professional Skill",
+			"reference": "TUM23",
+			"local_notes": "For frames of iron or steel, it defaults to Engineer (Civil)",
+			"tags": [
+				"Knowledge"
+			],
+			"specialization": "Contractor",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Carpentry"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Masonry"
+					},
+					"modifier": -2
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "s4P7zMO8mHDoXgl66",
+			"name": "Symbol Drawing",
+			"reference": "TUM24",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"specialization": "Gematria",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mathematics"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Numerology"
+					},
+					"modifier": -5
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "svyr-dE2mqCtyWGZp",
+			"name": "Symbol Drawing",
+			"reference": "TUM18",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"specialization": "Gemcutting",
+			"difficulty": "iq/h",
+			"points": 1
+		},
+		{
+			"id": "spdcmtebD-Abb2Uls",
+			"name": "Symbol Drawing",
+			"reference": "TUM21",
+			"local_notes": "The default is for a building sacred to the same god",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"specialization": "Sacred Architecture",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Religious Ritual"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1
+		}
+	]
+}
