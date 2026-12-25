@@ -47,14 +47,6 @@
 					],
 					"cost_adj": "-10%",
 					"affects": "levels_only",
-					"features": [
-						{
-							"type": "attribute_bonus",
-							"attribute": "tm_calamity_bonus",
-							"amount": -1,
-							"per_level": true
-						}
-					],
 					"levels": 1,
 					"disabled": true
 				},
@@ -287,14 +279,6 @@
 				]
 			},
 			"points_per_level": 10,
-			"features": [
-				{
-					"type": "attribute_bonus",
-					"attribute": "tm_calamity_bonus",
-					"amount": 1,
-					"per_level": true
-				}
-			],
 			"can_level": true,
 			"levels": 1,
 			"calc": {

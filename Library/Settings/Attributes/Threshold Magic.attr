@@ -419,13 +419,13 @@
 				{
 					"id": "lns_wY5TrIN1XcOu8",
 					"state": "Balanced",
-					"value": "0",
+					"value": "$tm_threshold",
 					"explanation": "The Threshold Mage is in balance with the world and can cast normally."
 				},
 				{
 					"id": "lkQl9eKoW6bdZxKGL",
 					"state": "Dissonant",
-					"value": "$mana_threshold",
+					"value": "Math.max($tm_pt, $tm_threshold)",
 					"explanation": "The Threshold mage is in dissonance with the world. Further casting will lead to Calamity rolls."
 				}
 			]
@@ -449,7 +449,7 @@
 			"type": "integer",
 			"name": "Calamity Bonus",
 			"full_name": "Calamity Roll Bonus",
-			"base": "signedValue(Math.floor($tm_excess / iff(entity.traitLevel(\"Safer Magical Excess\") >= 1, Math.round(<error>), 5)))"
+			"base": "signedValue(Math.floor($tm_excess / iff(entity.traitLevel(\"Safer Magical Excess\") >= 1, 5 * Math.pow(2, entity.traitLevel(\"Safer Magical Excess\")), 5 - Math.max(0, ...entity.findTraits(\"Magery\").map(trait => trait.findActiveModifier(\"Seriously Calamity-Prone\")?.level ?? 0)))))"
 		}
 	]
 }
