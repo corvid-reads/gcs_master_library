@@ -622,7 +622,7 @@
 		{
 			"id": "t9fwzDbdQy1S9CHUx",
 			"name": "Affliction",
-			"reference": "B35,P39,PSI13",
+			"reference": "B35,P39,PSI13,MT22",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -1401,6 +1401,76 @@
 							"disabled": true
 						}
 					]
+				},
+				{
+					"id": "MkdpBp8NTEZiuwBWK",
+					"name": "Task Modifiers",
+					"reference": "MT22",
+					"children": [
+						{
+							"id": "mOkeLgxhHPZNHK-0S",
+							"name": "Task Modifier (@Broad Range of Rolls@)",
+							"reference": "MT22",
+							"local_notes": "Gives +1 to a broad range of rolls per level",
+							"cost_adj": "+200%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "m1L6kQ13IxHvQNTHB",
+							"name": "Task Modifier (@Moderate Range of Rolls@)",
+							"reference": "MT22",
+							"local_notes": "Gives +1 to a moderate range of rolls per level",
+							"cost_adj": "+100%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "m2wxL0KNOW4iZbMYh",
+							"name": "Task Modifier (@Skill@)",
+							"reference": "MT22",
+							"local_notes": "Gives +1 to a single skill per level",
+							"cost_adj": "+10%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "mAnslrGEf9r19xzHf",
+							"name": "Task Modifier (@Broad Range of Rolls@)",
+							"reference": "MT22",
+							"local_notes": "Gives -1 to a broad range of rolls per level",
+							"cost_adj": "+20%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "m3uLamlJC5v5itcOz",
+							"name": "Task Modifier (@Moderate Range of Rolls@)",
+							"reference": "MT22",
+							"local_notes": "Gives -1 to a moderate range of rolls per level",
+							"cost_adj": "+10%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "mSjqUtMOXjHeKfLbq",
+							"name": "Task Modifier (@Skill@)",
+							"reference": "MT22",
+							"local_notes": "Gives -1 to a single skill per level",
+							"cost_adj": "+1%",
+							"levels": 1,
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "mlDAWxEWH5rIL5q93",
+					"name": "Tertiary Effect (@Effect@)",
+					"reference": "MT22",
+					"local_notes": "1 level per 10% of the effect's full cost",
+					"cost_adj": "+1%",
+					"levels": 1,
+					"disabled": true
 				}
 			],
 			"points_per_level": 10,
@@ -1845,7 +1915,7 @@
 		{
 			"id": "tQcU6Xo1BzIIerEX3",
 			"name": "Altered Time Rate",
-			"reference": "B38,P41,MA42",
+			"reference": "B38,P41,MA42,MT22",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -1864,6 +1934,45 @@
 					"name": "Non-Combat Speed",
 					"reference": "P42",
 					"cost_adj": "-60%",
+					"disabled": true
+				},
+				{
+					"id": "mD9hJ2aKMqS-XS17F",
+					"name": "Defensive",
+					"reference": "MT22",
+					"local_notes": "One extra defense without penalty per level",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "miowd3y8jqRvtkhKG",
+					"name": "Warps Time",
+					"reference": "MT23",
+					"local_notes": "Affects all gear carried",
+					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "mny7vj62Hk4BiOn_L",
+					"name": "Warps Time",
+					"reference": "MT23",
+					"local_notes": "Affects chosen gear, Ready maneuver to change",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "mnjg7JFc4FcUWElXN",
+					"name": "Warps Time",
+					"reference": "MT23",
+					"local_notes": "Affects chosen gear, free action to change",
+					"cost_adj": "+60%",
+					"disabled": true
+				},
+				{
+					"id": "mCij5HZ0wHMYUf5y8",
+					"name": "Defensive Only",
+					"reference": "MT23",
+					"cost_adj": "-40%",
 					"disabled": true
 				}
 			],
@@ -3007,7 +3116,7 @@
 		{
 			"id": "tGge_qg7LR_teowyg",
 			"name": "Binding",
-			"reference": "B40,P42",
+			"reference": "B40,P42,MT23",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -3358,6 +3467,69 @@
 							"disabled": true
 						}
 					]
+				},
+				{
+					"id": "mTF1VDNwJq09zpJ1t",
+					"name": "Enhanced DR",
+					"reference": "MT23",
+					"local_notes": "DR is 1/2 of the Binding's level",
+					"cost_adj": "+10%",
+					"disabled": true
+				},
+				{
+					"id": "mKKuyRKH0SedLRQdo",
+					"name": "Enhanced DR",
+					"reference": "MT23",
+					"local_notes": "DR equals the Binding's level",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "mvib1e5SQOXofMy0x",
+					"name": "Enhanced DR",
+					"reference": "MT23",
+					"local_notes": "DR is twice the Binding's level",
+					"cost_adj": "+30%",
+					"disabled": true
+				},
+				{
+					"id": "mHC3OBEy0ZHpSidOL",
+					"name": "Enhanced Layering",
+					"reference": "MT23",
+					"local_notes": "Each layer adds 1/10 of the Binding's level to ST",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "mPtkMCfzUU0waznBE",
+					"name": "Enhanced Layering",
+					"reference": "MT23",
+					"local_notes": "Each layer adds 1/5 of the Binding's level to ST",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "mEb9citoJ-K5vuOL4",
+					"name": "Enhanced Layering",
+					"reference": "MT23",
+					"local_notes": "Each layer adds 1/3 of the Binding's level to ST",
+					"cost_adj": "+100%",
+					"disabled": true
+				},
+				{
+					"id": "moEuWfkNvs1KhiI1-",
+					"name": "Retractable",
+					"reference": "MT23",
+					"cost_adj": "+100%",
+					"disabled": true
+				},
+				{
+					"id": "mPc6SvotooaBOi_hl",
+					"name": "Retractable",
+					"reference": "MT23",
+					"local_notes": "Cannot release the subject",
+					"cost_adj": "+80%",
+					"disabled": true
 				}
 			],
 			"points_per_level": 2,
@@ -8787,7 +8959,7 @@
 		{
 			"id": "tAdgvQpc5XxYoM2Zu",
 			"name": "Enhanced Time Sense",
-			"reference": "B52,MA44",
+			"reference": "B52,MA44,MT24",
 			"local_notes": "You immediately act in combat before those without Enhanced Time Sense; Never freeze",
 			"tags": [
 				"Advantage",
@@ -8808,6 +8980,38 @@
 					}
 				]
 			},
+			"modifiers": [
+				{
+					"id": "mxf3cDzCGsLM8vx4_",
+					"name": "Combat Perceptions",
+					"reference": "MT24",
+					"local_notes": "Doesn't stack with similar benefits",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "m7rqKMhErTD89aF9z",
+					"name": "Combat Perceptions",
+					"reference": "MT24",
+					"local_notes": "Stacks with similar benefits",
+					"cost_adj": "+300%",
+					"disabled": true
+				},
+				{
+					"id": "mnA7Eu5d3IshjEvjX",
+					"name": "Imperceptible Perceptions",
+					"reference": "MT25",
+					"cost_adj": "+75%",
+					"disabled": true
+				},
+				{
+					"id": "mADYyF3sKVANFeHpr",
+					"name": "Universal Perceptions",
+					"reference": "MT25",
+					"cost_adj": "+300%",
+					"disabled": true
+				}
+			],
 			"base_points": 45,
 			"features": [
 				{
@@ -10420,7 +10624,7 @@
 		{
 			"id": "t5mke7RFjA2ZT0KRA",
 			"name": "Gadgeteer",
-			"reference": "B57",
+			"reference": "B57,MT25",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -10431,6 +10635,14 @@
 					"name": "Quick",
 					"reference": "B57",
 					"cost_adj": "25",
+					"disabled": true
+				},
+				{
+					"id": "mRCPNdATOZr1Yye4s",
+					"name": "Inspired",
+					"reference": "MT25",
+					"local_notes": "Spend a character point to be a Quick Gadgeteer for one invention",
+					"cost_adj": "+5",
 					"disabled": true
 				}
 			],
@@ -11068,7 +11280,7 @@
 		{
 			"id": "to1xtqqmTMVRyo0q3",
 			"name": "Healing",
-			"reference": "B59,P51,PSI14",
+			"reference": "B59,P51,PSI14,MT25",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -11243,6 +11455,117 @@
 						"Mad as Bones"
 					],
 					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "m8RnEYfbyO3HdvJo7",
+					"name": "Affects Dead",
+					"reference": "MT25",
+					"local_notes": "Dead and undead only",
+					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "meoWFmYCnwdlXi0pu",
+					"name": "Affects Dead",
+					"reference": "MT25",
+					"local_notes": "Dead, undead and living",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "mWkooTaLxmMk9jv0i",
+					"name": "Affects Dead",
+					"reference": "MT25",
+					"local_notes": "Can resurrect the dead",
+					"cost_adj": "+300%",
+					"disabled": true
+				},
+				{
+					"id": "mZDX4veSdfPPfCUNt",
+					"name": "Heals @Lingering or Unhealing@ Effects",
+					"reference": "MT25",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "m446JmruefbbjAikP",
+					"name": "Heals Lingering and Unhealing Effects",
+					"reference": "MT25",
+					"cost_adj": "+100%",
+					"disabled": true
+				},
+				{
+					"id": "m-XiRB5xfYCKd6mOA",
+					"name": "Heals Unliving",
+					"reference": "MT25",
+					"local_notes": "Instead of living, dead or undead",
+					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "m3c1FzpGNu2Lkz_--",
+					"name": "Heals Unliving",
+					"reference": "MT25",
+					"local_notes": "As well as living, dead or undead",
+					"cost_adj": "+100%",
+					"disabled": true
+				},
+				{
+					"id": "mzXB_e6O-9AhxxUGZ",
+					"name": "No Penalty",
+					"reference": "MT25",
+					"local_notes": "No penalty for repeated healing",
+					"cost_adj": "+100%",
+					"disabled": true
+				},
+				{
+					"id": "mNnRgnixol6XEb4-Q",
+					"name": "Restores Fatigue",
+					"reference": "MT25",
+					"local_notes": "FP only",
+					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "m5VZAhJgk9_y566tj",
+					"name": "Restores Fatigue",
+					"reference": "MT25",
+					"local_notes": "FP as well as other healing",
+					"cost_adj": "+100%",
+					"disabled": true
+				},
+				{
+					"id": "mLx4uqxWwrZOw3cix",
+					"name": "Uses Subject's Fatigue",
+					"reference": "MT25",
+					"local_notes": "Subject's FP only",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "mUB6v4VXtwklXhc9E",
+					"name": "Uses Subject's Fatigue",
+					"reference": "MT25",
+					"local_notes": "Subject's FP or your own",
+					"cost_adj": "+40%",
+					"disabled": true
+				},
+				{
+					"id": "mbPmQU0DxCpcLIL7B",
+					"name": "Uses Subject's Fatigue",
+					"reference": "MT25",
+					"local_notes": "In addition, subject can go down to -1xFP",
+					"cost_adj": "+10%",
+					"disabled": true
+				},
+				{
+					"id": "mc97Pw7-FHxk-AIEv",
+					"name": "Baneful Healing (@Condition@)",
+					"reference": "MT26",
+					"local_notes": "Half the value of Backlash",
+					"cost_adj": "-1%",
+					"levels": 1,
 					"disabled": true
 				}
 			],
@@ -25549,7 +25872,7 @@
 		{
 			"id": "tldTdgiYUOpNc0Hmq",
 			"name": "Obscure (@Sense@)",
-			"reference": "B72,P64,PSI16",
+			"reference": "B72,P64,PSI16,MT26",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -25611,8 +25934,31 @@
 				{
 					"id": "mma8Mv3An9apoGh4Z",
 					"name": "Anti-Targeting",
-					"reference": "PSI16",
+					"reference": "PSI16,MT26",
 					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "mv4nscJOg4M_E9tqn",
+					"name": "Cosmic",
+					"reference": "MT26",
+					"local_notes": "Massively Extended, @Senses@, 1 level per extension",
+					"cost_adj": "+300%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mfEafMHldVUj3VEE3",
+					"name": "Reversed",
+					"reference": "MT26",
+					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "mE0xPYyRAXF0kIAZC",
+					"name": "No Area Effect",
+					"reference": "MT26",
+					"cost_adj": "-50%",
 					"disabled": true
 				}
 			],
@@ -26220,8 +26566,8 @@
 		{
 			"id": "t7a13kFVl53ZfbkrK",
 			"name": "Payload",
-			"reference": "B74",
-			"local_notes": "<script>\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * entity.encumbrance.basicLift / 10,\n    entity.displayWeightUnits,\n  )\n} else {\n  \"Payload will be calculated when added to a character sheet\"\n}\n</script>",
+			"reference": "B74,MT26",
+			"local_notes": "<script>\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * (self.findActiveModifier(\"Static\") ? 2 : entity.encumbrance.basicLift / 10),\n    entity.displayWeightUnits,\n  )\n} else {\n  \"Payload will be calculated when added to a character sheet\"\n}\n</script>",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -26233,6 +26579,38 @@
 					"name": "Exposed",
 					"reference": "B74",
 					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mb6FFVGN8ZAK-PESq",
+					"name": "Static",
+					"reference": "MT26",
+					"local_notes": "Capacity doesn't depend on ST",
+					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "mWAd5yO7y5W5aTDLr",
+					"name": "Cosmic",
+					"reference": "MT27",
+					"local_notes": "Extradimensional",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "mpatSZ4lVpcJgCxkt",
+					"name": "Cosmic",
+					"reference": "MT27",
+					"local_notes": "Summonable, requires Extradimensional",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "mKBJtEpugFa7UeL-U",
+					"name": "Cosmic",
+					"reference": "MT27",
+					"local_notes": "Temporal Stasis",
+					"cost_adj": "+50%",
 					"disabled": true
 				}
 			],
@@ -27990,7 +28368,7 @@
 		{
 			"id": "tJTfFdHM7YI5IZR7I",
 			"name": "Resistant",
-			"reference": "B80,P71,MA47",
+			"reference": "B80,P71,MA47,MT27",
 			"tags": [
 				"Advantage",
 				"Physical"
@@ -28073,6 +28451,48 @@
 							"disabled": true
 						},
 						{
+							"id": "mciIcOwbiZ6SdElbG",
+							"name": "+14 to all HT rolls to resist",
+							"reference": "MT27",
+							"cost_adj": "x4/5",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all HT rolls to resist @Resistant To@",
+									"amount": 14
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mE780MeGgAGmQnB3i",
+							"name": "+12 to all HT rolls to resist",
+							"reference": "MT27",
+							"cost_adj": "x2/3",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all HT rolls to resist @Resistant To@",
+									"amount": 12
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mR_vx1fHGzX-danST",
+							"name": "+10 to all HT rolls to resist",
+							"reference": "MT27",
+							"cost_adj": "x3/5",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all HT rolls to resist @Resistant To@",
+									"amount": 10
+								}
+							],
+							"disabled": true
+						},
+						{
 							"id": "mrAskBA4fL3noeEyO",
 							"name": "+8 to all HT rolls to resist",
 							"reference": "B81",
@@ -28082,6 +28502,20 @@
 									"type": "conditional_modifier",
 									"situation": "to all HT rolls to resist @Resistant To@",
 									"amount": 8
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "m2I4SOs32p9cZS2aF",
+							"name": "+5 to all HT rolls to resist",
+							"reference": "MT27",
+							"cost_adj": "x2/5",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all HT rolls to resist @Resistant To@",
+									"amount": 5
 								}
 							],
 							"disabled": true
@@ -28099,8 +28533,29 @@
 								}
 							],
 							"disabled": true
+						},
+						{
+							"id": "mSZu9HOcjmQZHXGK_",
+							"name": "+1 to all HT rolls to resist",
+							"reference": "MT27",
+							"cost_adj": "x1/5",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all HT rolls to resist @Resistant To@",
+									"amount": 1
+								}
+							],
+							"disabled": true
 						}
 					]
+				},
+				{
+					"id": "m4kAQOpUKi9CgQHeI",
+					"name": "Meta-Game Effect",
+					"reference": "MT27",
+					"cost_adj": "x4",
+					"disabled": true
 				}
 			],
 			"features": [
@@ -31200,7 +31655,7 @@
 		{
 			"id": "t8HajX_K4BDKPuUop",
 			"name": "Striking ST",
-			"reference": "B88,P78",
+			"reference": "B88,P78,MT27",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -31223,7 +31678,7 @@
 				{
 					"id": "mWYxXWWmWe2yEUKR5",
 					"name": "Super Effort",
-					"reference": "SU24",
+					"reference": "SU24,MT27",
 					"cost_adj": "400%",
 					"disabled": true
 				},
@@ -31262,6 +31717,67 @@
 					"reference": "PY83:18",
 					"cost_adj": "-4",
 					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mfcP8-ZgWBVptZf3o",
+					"name": "Cosmic",
+					"reference": "MT27",
+					"local_notes": "Super Effort ignores a weapon's maximum ST",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "mvZnoKuNkBxVlGFRb",
+					"name": "Accessibility",
+					"reference": "MT28",
+					"local_notes": "All muscle-powered @melee or ranged@ attacks only",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "m7T2-HDGZlC1PGK6k",
+					"name": "Accessibility",
+					"reference": "MT28",
+					"local_notes": "@All unarmed attacks or a category of melee weapons@ only",
+					"cost_adj": "-40%",
+					"disabled": true
+				},
+				{
+					"id": "m8moHzQu1twLHNkUc",
+					"name": "Accessibility",
+					"reference": "MT28",
+					"local_notes": "@Skill@ attacks only",
+					"cost_adj": "-60%",
+					"use_level_from_trait": true,
+					"cost_ignores_level": true,
+					"features": [
+						{
+							"type": "attribute_bonus",
+							"limitation": "striking_only",
+							"attribute": "st",
+							"amount": -1,
+							"per_level": true
+						},
+						{
+							"type": "weapon_effective_st_bonus",
+							"selection_type": "weapons_with_required_skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "@Skill@"
+							},
+							"amount": 1,
+							"leveled": true
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "my2sVzAJZhNWfm1kj",
+					"name": "Accessibility",
+					"reference": "MT28",
+					"local_notes": "@One weapon or a similarly narrow use@ only",
+					"cost_adj": "-80%",
 					"disabled": true
 				}
 			],
@@ -35994,7 +36510,7 @@
 		{
 			"id": "tJQCmPgR0kwIxfELq",
 			"name": "Warp",
-			"reference": "B97,P88,PSI18",
+			"reference": "B97,P88,PSI18,MT28",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -36295,6 +36811,37 @@
 					"name": "Blink Only",
 					"reference": "PSI18",
 					"cost_adj": "-60%",
+					"disabled": true
+				},
+				{
+					"id": "me2zyPNbgAN4m30-I",
+					"name": "Preset",
+					"reference": "MT28",
+					"local_notes": "Up to 1, 9, 99, 999, etc. locations by level",
+					"cost_adj": "+5%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "m9kgDC-QL-GjCj-u-",
+					"name": "Tethered",
+					"reference": "MT28",
+					"local_notes": "@Location@",
+					"cost_adj": "+20%",
+					"disabled": true
+				},
+				{
+					"id": "muMD0a8p6igEJayeh",
+					"name": "Anomaly",
+					"reference": "MT28",
+					"cost_adj": "+0%",
+					"disabled": true
+				},
+				{
+					"id": "mFH9D9WXhYoWb9EQc",
+					"name": "Line of Sight Required",
+					"reference": "MT28",
+					"cost_adj": "-30%",
 					"disabled": true
 				}
 			],

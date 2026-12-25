@@ -924,7 +924,7 @@
 		{
 			"id": "t6LDnkZADo3plmfQk",
 			"name": "Create (@Item@)",
-			"reference": "P92",
+			"reference": "P92,MT24",
 			"tags": [
 				"Advantage",
 				"Physical"
@@ -1388,7 +1388,7 @@
 		{
 			"id": "trTYPvJ5UMzNNlDpd",
 			"name": "Energy Reserve (@Source@)",
-			"reference": "P119",
+			"reference": "P119,MT24",
 			"tags": [
 				"Advantage",
 				"Attribute",
@@ -1446,6 +1446,105 @@
 					"name": "Stunts Only",
 					"reference": "P119",
 					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "mnSJPEfPubAExXbYp",
+					"name": "Extended Source (@Sources@)",
+					"reference": "MT24",
+					"local_notes": "1 level per additional source",
+					"cost_adj": "+20%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mn6Mur5aaJIoUXyQW",
+					"name": "Extended Source",
+					"reference": "MT24",
+					"local_notes": "All sources",
+					"cost_adj": "+100%",
+					"disabled": true
+				},
+				{
+					"id": "m4tMpjr2iWqyWoQcT",
+					"name": "Extended Source",
+					"reference": "MT24",
+					"local_notes": "All sources, cannot be drained",
+					"cost_adj": "+300%",
+					"disabled": true
+				},
+				{
+					"id": "mGZek0FhB98Driiwl",
+					"name": "Fast Recharge",
+					"reference": "MT24",
+					"local_notes": "1 point per 5 min, 2 min, 1 min, 30 s, 10 s, 5 s, 2 s or 1 s by level",
+					"cost_adj": "+50%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mA0k5aEDn7wIIZUwr",
+					"name": "Energy Discharge",
+					"reference": "MT24",
+					"local_notes": "Loses 1 point per 10 minutes",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "mFUChzC3zcR0diBWe",
+					"name": "Energy Discharge",
+					"reference": "MT24",
+					"local_notes": "Loses 1 point per minute",
+					"cost_adj": "-40%",
+					"disabled": true
+				},
+				{
+					"id": "mfzpLCEUiVy2fBMQ5",
+					"name": "Energy Discharge",
+					"reference": "MT24",
+					"local_notes": "Loses 1 point per second",
+					"cost_adj": "-60%",
+					"disabled": true
+				},
+				{
+					"id": "mAeQj9UChE-278Kth",
+					"name": "Slow Recharge",
+					"reference": "MT24",
+					"local_notes": "1 point per 30 min, 1 h, 3 h, 6 h, 12 h, 1 day, 3 days, 1 week or 1 month by level",
+					"cost_adj": "-10%",
+					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "ms31kbs1A-BOJHHAp",
+					"name": "Triggered Recharge",
+					"reference": "MT24",
+					"local_notes": "@Very common condition@",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "mCQ4rUVmP-j7_GLDv",
+					"name": "Triggered Recharge",
+					"reference": "MT24",
+					"local_notes": "@Common condition@",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "mPdAYD12mh91rhMGw",
+					"name": "Triggered Recharge",
+					"reference": "MT24",
+					"local_notes": "@Occasional condition@",
+					"cost_adj": "-40%",
+					"disabled": true
+				},
+				{
+					"id": "miGGlKQOYNSapOZZr",
+					"name": "Triggered Recharge",
+					"reference": "MT24",
+					"local_notes": "@Rare condition@",
+					"cost_adj": "-80%",
 					"disabled": true
 				}
 			],
