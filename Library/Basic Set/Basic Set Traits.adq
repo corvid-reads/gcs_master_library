@@ -1849,7 +1849,7 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
-				"Physical"
+				"Mental"
 			],
 			"modifiers": [
 				{
@@ -2015,7 +2015,7 @@
 			"reference": "B123",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"base_points": -10,
 			"calc": {
@@ -2028,7 +2028,7 @@
 			"reference": "B123",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"base_points": -25,
 			"calc": {
@@ -5191,7 +5191,7 @@
 			"local_notes": "In a strange place, or when there’s a commotion going on, you must make a self-control roll",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"cr": 12,
 			"base_points": -10,
@@ -5778,7 +5778,7 @@
 			"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
 			"tags": [
 				"Advantage",
-				"Mental"
+				"Social"
 			],
 			"modifiers": [
 				{
@@ -7889,8 +7889,8 @@
 			"reference": "B50",
 			"tags": [
 				"Advantage",
-				"Exotic",
-				"Mental"
+				"Mental",
+				"Supernatural"
 			],
 			"base_points": 20,
 			"calc": {
@@ -9977,7 +9977,7 @@
 			"local_notes": "In any situation that the GM feels is stressful, he will roll 3d. On a 6 or less, you have a flashback. The GM will roll whenever you miss a Fright Check or make the roll exactly, and whenever you fail a self-control roll for another stress-related disadvantage.",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"modifiers": [
 				{
@@ -11362,7 +11362,9 @@
 			"reference": "B138,B154",
 			"tags": [
 				"Disadvantage",
-				"Mental"
+				"Exotic",
+				"Mental",
+				"Supernatural"
 			],
 			"base_points": -40,
 			"calc": {
@@ -11584,8 +11586,8 @@
 			"reference": "B59",
 			"tags": [
 				"Advantage",
-				"Exotic",
-				"Mental"
+				"Mental",
+				"Supernatural"
 			],
 			"points_per_level": 5,
 			"features": [
@@ -22026,7 +22028,7 @@
 			"reference": "B22",
 			"tags": [
 				"Disadvantage",
-				"Social"
+				"Mental"
 			],
 			"points_per_level": -5,
 			"can_level": true,
@@ -22096,7 +22098,7 @@
 			"local_notes": "During the full moon, you are extremely emotional and volatile, while on nights of the new moon you are very passive (you temporarily suffer from the Laziness disadvantage, B142). While the moon is waxing, you are focused and pleasant; while it is waning, you are apathetic and a little touchy.",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"base_points": -10,
 			"features": [
@@ -22212,7 +22214,7 @@
 			"reference": "B67",
 			"tags": [
 				"Advantage",
-				"Physical",
+				"Mental",
 				"Supernatural"
 			],
 			"modifiers": [
@@ -23511,7 +23513,8 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
-				"Mental"
+				"Mental",
+				"Physical"
 			],
 			"modifiers": [
 				{
@@ -23602,7 +23605,8 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
-				"Mental"
+				"Mental",
+				"Physical"
 			],
 			"modifiers": [
 				{
@@ -23693,6 +23697,7 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
+				"Mental",
 				"Physical"
 			],
 			"modifiers": [
@@ -23783,7 +23788,8 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
-				"Mental"
+				"Mental",
+				"Physical"
 			],
 			"modifiers": [
 				{
@@ -25688,7 +25694,7 @@
 			"local_notes": "@Habit@",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"points_per_level": -5,
 			"max_levels": "3",
@@ -26252,7 +26258,8 @@
 			"reference": "B74,P66",
 			"tags": [
 				"Advantage",
-				"Physical Exotic"
+				"Exotic",
+				"Physical"
 			],
 			"modifiers": [
 				{
@@ -26709,7 +26716,6 @@
 			"reference": "B22",
 			"tags": [
 				"Advantage",
-				"Physical",
 				"Social"
 			],
 			"base_points": 5,
@@ -29146,6 +29152,7 @@
 			"name": "Sexless",
 			"reference": "B165",
 			"tags": [
+				"Exotic",
 				"Physical",
 				"Quirk"
 			],
@@ -31021,7 +31028,7 @@
 			"reference": "B156",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"cr": 12,
 			"base_points": -10,
@@ -36696,7 +36703,7 @@
 			"reference": "B162",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"base_points": -5,
 			"calc": {
