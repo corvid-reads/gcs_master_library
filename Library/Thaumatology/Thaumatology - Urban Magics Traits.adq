@@ -6,7 +6,6 @@
 			"id": "tA62_4WwBUcp6IkdB",
 			"name": "Sacrificial Balance",
 			"reference": "TUM17",
-			"local_notes": "Credit with a sacrificial brokerage, 1 HP per level",
 			"tags": [
 				"Advantage",
 				"Social"
@@ -24,7 +23,6 @@
 			"id": "tkqrQjJ6JwuqwfD4j",
 			"name": "Skill Bonus - Fortune-Telling (@Specialty@)",
 			"reference": "TUM17",
-			"local_notes": "Up to 3 levels, always with Preparation Required",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -76,6 +74,7 @@
 				}
 			],
 			"points_per_level": 2,
+			"max_levels": "3",
 			"features": [
 				{
 					"type": "skill_bonus",

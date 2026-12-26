@@ -587,7 +587,6 @@
 			"id": "pLW5v394Zn7xrdZsp",
 			"name": "Minor Conduct Power",
 			"reference": "TUM26",
-			"local_notes": "Up to HT x 50 kW. High skill doesn't reduce the cost",
 			"tags": [
 				"Energy",
 				"Technological"
@@ -628,7 +627,7 @@
 			"id": "p0qqu9vsqu9ahbd5G",
 			"name": "Minor Draw Power",
 			"reference": "TUM26",
-			"local_notes": "1 energy/minute for each 6 kW. High skill doesn't reduce the cost",
+			"local_notes": "1 energy/minute for each 6 kW",
 			"tags": [
 				"Energy",
 				"Technological"
@@ -762,7 +761,6 @@
 			"id": "pHdeec_iXHdMds1JC",
 			"name": "Transfer Water",
 			"reference": "TUM34",
-			"local_notes": "HT x Magery squared x 20 gallons/minute. High skill doesn't reduce the cost",
 			"tags": [
 				"Water"
 			],
