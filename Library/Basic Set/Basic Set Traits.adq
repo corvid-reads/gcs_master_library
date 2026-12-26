@@ -1406,11 +1406,13 @@
 					"id": "MkdpBp8NTEZiuwBWK",
 					"name": "Task Modifiers",
 					"reference": "MT22",
+					"reference_highlight": "Task Modifier:",
 					"children": [
 						{
 							"id": "mOkeLgxhHPZNHK-0S",
 							"name": "Task Modifier (@Broad Range of Rolls@)",
 							"reference": "MT22",
+							"reference_highlight": "Task Modifier:",
 							"local_notes": "Gives +1 to a broad range of rolls per level",
 							"cost_adj": "+200%",
 							"levels": 1,
@@ -1420,6 +1422,7 @@
 							"id": "m1L6kQ13IxHvQNTHB",
 							"name": "Task Modifier (@Moderate Range of Rolls@)",
 							"reference": "MT22",
+							"reference_highlight": "Task Modifier:",
 							"local_notes": "Gives +1 to a moderate range of rolls per level",
 							"cost_adj": "+100%",
 							"levels": 1,
@@ -1429,6 +1432,7 @@
 							"id": "m2wxL0KNOW4iZbMYh",
 							"name": "Task Modifier (@Skill@)",
 							"reference": "MT22",
+							"reference_highlight": "Task Modifier:",
 							"local_notes": "Gives +1 to a single skill per level",
 							"cost_adj": "+10%",
 							"levels": 1,
@@ -1438,6 +1442,7 @@
 							"id": "mAnslrGEf9r19xzHf",
 							"name": "Task Modifier (@Broad Range of Rolls@)",
 							"reference": "MT22",
+							"reference_highlight": "Task Modifier:",
 							"local_notes": "Gives -1 to a broad range of rolls per level",
 							"cost_adj": "+20%",
 							"levels": 1,
@@ -1447,6 +1452,7 @@
 							"id": "m3uLamlJC5v5itcOz",
 							"name": "Task Modifier (@Moderate Range of Rolls@)",
 							"reference": "MT22",
+							"reference_highlight": "Task Modifier:",
 							"local_notes": "Gives -1 to a moderate range of rolls per level",
 							"cost_adj": "+10%",
 							"levels": 1,
@@ -1456,6 +1462,7 @@
 							"id": "mSjqUtMOXjHeKfLbq",
 							"name": "Task Modifier (@Skill@)",
 							"reference": "MT22",
+							"reference_highlight": "Task Modifier:",
 							"local_notes": "Gives -1 to a single skill per level",
 							"cost_adj": "+1%",
 							"levels": 1,
@@ -1467,6 +1474,7 @@
 					"id": "mlDAWxEWH5rIL5q93",
 					"name": "Tertiary Effect (@Effect@)",
 					"reference": "MT22",
+					"reference_highlight": "Tertiary Effect:",
 					"local_notes": "1 level per 10% of the effect's full cost",
 					"cost_adj": "+1%",
 					"levels": 1,
@@ -1940,6 +1948,7 @@
 					"id": "mD9hJ2aKMqS-XS17F",
 					"name": "Defensive",
 					"reference": "MT22",
+					"reference_highlight": "Defensive:",
 					"cost_adj": "+20%",
 					"disabled": true
 				},
@@ -11459,6 +11468,7 @@
 					"id": "m8RnEYfbyO3HdvJo7",
 					"name": "Affects Dead",
 					"reference": "MT25",
+					"reference_highlight": "Affects Dead:",
 					"local_notes": "Dead and undead only",
 					"cost_adj": "+0%",
 					"disabled": true
@@ -11467,6 +11477,7 @@
 					"id": "meoWFmYCnwdlXi0pu",
 					"name": "Affects Dead",
 					"reference": "MT25",
+					"reference_highlight": "Affects Dead:",
 					"local_notes": "Dead, undead and living",
 					"cost_adj": "+50%",
 					"disabled": true
@@ -11475,6 +11486,7 @@
 					"id": "mWkooTaLxmMk9jv0i",
 					"name": "Affects Dead",
 					"reference": "MT25",
+					"reference_highlight": "Affects Dead:",
 					"local_notes": "Can resurrect the dead",
 					"cost_adj": "+300%",
 					"disabled": true
@@ -11483,6 +11495,7 @@
 					"id": "mZDX4veSdfPPfCUNt",
 					"name": "Heals @Lingering or Unhealing@ Effects",
 					"reference": "MT25",
+					"reference_highlight": "Heals Lingering or Unhealing Effects",
 					"cost_adj": "+50%",
 					"disabled": true
 				},
@@ -11490,6 +11503,7 @@
 					"id": "m446JmruefbbjAikP",
 					"name": "Heals Lingering and Unhealing Effects",
 					"reference": "MT25",
+					"reference_highlight": "Heals Lingering or Unhealing Effects",
 					"cost_adj": "+100%",
 					"disabled": true
 				},
@@ -11536,6 +11550,7 @@
 					"id": "mLx4uqxWwrZOw3cix",
 					"name": "Uses Subject's Fatigue",
 					"reference": "MT25",
+					"reference_highlight": "Uses Subject’s Fatigue",
 					"local_notes": "Subject's FP only",
 					"cost_adj": "+20%",
 					"disabled": true
@@ -11544,6 +11559,7 @@
 					"id": "mUB6v4VXtwklXhc9E",
 					"name": "Uses Subject's Fatigue",
 					"reference": "MT25",
+					"reference_highlight": "Uses Subject’s Fatigue",
 					"local_notes": "Subject's FP or your own",
 					"cost_adj": "+40%",
 					"disabled": true
@@ -11552,6 +11568,7 @@
 					"id": "mbPmQU0DxCpcLIL7B",
 					"name": "Uses Subject's Fatigue",
 					"reference": "MT25",
+					"reference_highlight": "Uses Subject’s Fatigue",
 					"local_notes": "In addition, subject can go down to -1xFP",
 					"cost_adj": "+10%",
 					"disabled": true
@@ -11560,6 +11577,7 @@
 					"id": "mc97Pw7-FHxk-AIEv",
 					"name": "Baneful Healing (@Condition@)",
 					"reference": "MT26",
+					"reference_highlight": "Baneful Healing:",
 					"local_notes": "Half the value of Backlash",
 					"cost_adj": "-1%",
 					"levels": 1,
@@ -25870,6 +25888,7 @@
 			"id": "tldTdgiYUOpNc0Hmq",
 			"name": "Obscure (@Sense@)",
 			"reference": "B72,P64,PSI16,MT26",
+			"reference_highlight": "Obscure",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -25939,6 +25958,7 @@
 					"id": "mv4nscJOg4M_E9tqn",
 					"name": "Cosmic",
 					"reference": "MT26",
+					"reference_highlight": "Cosmic, Massively Extended:",
 					"local_notes": "Massively Extended, @Senses@, 1 level per extension",
 					"cost_adj": "+300%",
 					"levels": 1,
@@ -25948,6 +25968,7 @@
 					"id": "mfEafMHldVUj3VEE3",
 					"name": "Reversed",
 					"reference": "MT26",
+					"reference_highlight": "Reversed:",
 					"cost_adj": "+0%",
 					"disabled": true
 				},
@@ -26589,6 +26610,7 @@
 					"id": "mWAd5yO7y5W5aTDLr",
 					"name": "Cosmic",
 					"reference": "MT27",
+					"reference_highlight": "Cosmic, Extradimensional:",
 					"local_notes": "Extradimensional",
 					"cost_adj": "+50%",
 					"disabled": true
@@ -26597,6 +26619,7 @@
 					"id": "mpatSZ4lVpcJgCxkt",
 					"name": "Cosmic",
 					"reference": "MT27",
+					"reference_highlight": "Cosmic, Summonable",
 					"local_notes": "Summonable",
 					"cost_adj": "+50%",
 					"disabled": true
@@ -26605,6 +26628,7 @@
 					"id": "mKBJtEpugFa7UeL-U",
 					"name": "Cosmic",
 					"reference": "MT27",
+					"reference_highlight": "Cosmic, Temporal Stasis",
 					"local_notes": "Temporal Stasis",
 					"cost_adj": "+50%",
 					"disabled": true
@@ -28450,6 +28474,7 @@
 							"id": "mciIcOwbiZ6SdElbG",
 							"name": "+14 to all HT rolls to resist",
 							"reference": "MT27",
+							"reference_highlight": "Resistant Bonus Table",
 							"cost_adj": "x4/5",
 							"features": [
 								{
@@ -28464,6 +28489,7 @@
 							"id": "mE780MeGgAGmQnB3i",
 							"name": "+12 to all HT rolls to resist",
 							"reference": "MT27",
+							"reference_highlight": "Resistant Bonus Table",
 							"cost_adj": "x2/3",
 							"features": [
 								{
@@ -28478,6 +28504,7 @@
 							"id": "mR_vx1fHGzX-danST",
 							"name": "+10 to all HT rolls to resist",
 							"reference": "MT27",
+							"reference_highlight": "Resistant Bonus Table",
 							"cost_adj": "x3/5",
 							"features": [
 								{
@@ -28506,6 +28533,7 @@
 							"id": "m2I4SOs32p9cZS2aF",
 							"name": "+5 to all HT rolls to resist",
 							"reference": "MT27",
+							"reference_highlight": "Resistant Bonus Table",
 							"cost_adj": "x2/5",
 							"features": [
 								{
@@ -28534,6 +28562,7 @@
 							"id": "mSZu9HOcjmQZHXGK_",
 							"name": "+1 to all HT rolls to resist",
 							"reference": "MT27",
+							"reference_highlight": "Resistant Bonus Table",
 							"cost_adj": "x1/5",
 							"features": [
 								{
@@ -28550,6 +28579,7 @@
 					"id": "m4kAQOpUKi9CgQHeI",
 					"name": "Meta-Game Effect",
 					"reference": "MT27",
+					"reference_highlight": "Meta-Game Resistances",
 					"cost_adj": "x4",
 					"disabled": true
 				}
@@ -31675,6 +31705,7 @@
 					"id": "mWYxXWWmWe2yEUKR5",
 					"name": "Super Effort",
 					"reference": "SU24,MT27",
+					"reference_highlight": "Super-Effort",
 					"cost_adj": "400%",
 					"disabled": true
 				},
@@ -31719,6 +31750,7 @@
 					"id": "mfcP8-ZgWBVptZf3o",
 					"name": "Cosmic",
 					"reference": "MT27",
+					"reference_highlight": "Add Cosmic",
 					"local_notes": "Super Effort ignores a weapon's maximum ST",
 					"cost_adj": "+50%",
 					"disabled": true
@@ -36813,6 +36845,7 @@
 					"id": "me2zyPNbgAN4m30-I",
 					"name": "Preset",
 					"reference": "MT28",
+					"reference_highlight": "Preset:",
 					"cost_adj": "+5%",
 					"levels": 1,
 					"disabled": true
@@ -36821,6 +36854,7 @@
 					"id": "m9kgDC-QL-GjCj-u-",
 					"name": "Tethered",
 					"reference": "MT28",
+					"reference_highlight": "Tethered:",
 					"local_notes": "@Location@",
 					"cost_adj": "+20%",
 					"disabled": true

@@ -925,6 +925,7 @@
 			"id": "t6LDnkZADo3plmfQk",
 			"name": "Create (@Item@)",
 			"reference": "P92,MT24",
+			"reference_highlight": "Create",
 			"tags": [
 				"Advantage",
 				"Physical"
@@ -1389,6 +1390,7 @@
 			"id": "trTYPvJ5UMzNNlDpd",
 			"name": "Energy Reserve (@Source@)",
 			"reference": "P119,MT24",
+			"reference_highlight": "Energy Reserve",
 			"tags": [
 				"Advantage",
 				"Attribute",
@@ -1452,6 +1454,7 @@
 					"id": "mnSJPEfPubAExXbYp",
 					"name": "Extended Source (@Sources@)",
 					"reference": "MT24",
+					"reference_highlight": "Extended Source:",
 					"local_notes": "1 level per additional source",
 					"cost_adj": "+20%",
 					"levels": 1,
@@ -1477,6 +1480,7 @@
 					"id": "mGZek0FhB98Driiwl",
 					"name": "Fast Recharge",
 					"reference": "MT24",
+					"reference_highlight": "Fast Recharge:",
 					"cost_adj": "+50%",
 					"levels": 1,
 					"disabled": true
@@ -1509,6 +1513,7 @@
 					"id": "mAeQj9UChE-278Kth",
 					"name": "Slow Recharge",
 					"reference": "MT24",
+					"reference_highlight": "Slow Recharge:",
 					"local_notes": "1 point per 30 min, 1 hr, 3 hr, 6 hr, 12 hr, 1 day, 3 days, 1 week or 1 month by level",
 					"cost_adj": "-10%",
 					"levels": 1,

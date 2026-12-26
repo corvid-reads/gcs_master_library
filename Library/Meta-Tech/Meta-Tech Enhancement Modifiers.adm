@@ -6,6 +6,7 @@
 			"id": "mYnVFHwKILlmwNQCU",
 			"name": "Area Effect, Sphere",
 			"reference": "MT29",
+			"reference_highlight": "spheres instead",
 			"local_notes": "First level, 2 yd radius",
 			"cost_adj": "+40%"
 		},
@@ -13,6 +14,7 @@
 			"id": "mdkbwCzwqGHuRN248",
 			"name": "Area Effect, Sphere",
 			"reference": "MT29",
+			"reference_highlight": "spheres instead",
 			"local_notes": "In addition, each further level doubles the radius",
 			"cost_adj": "+75%",
 			"levels": 1
@@ -21,6 +23,7 @@
 			"id": "mcrvHPhUty8Jb9PSi",
 			"name": "Area Effect, Vertical",
 			"reference": "MT29",
+			"reference_highlight": "variant, Vertical",
 			"local_notes": "<script>self.attachedTo ? `${4 * 2**self.level} yd` : \"4 x 2^level yd\"</script> high",
 			"cost_adj": "+50%",
 			"levels": 1,
@@ -32,6 +35,7 @@
 			"id": "mx8GUW9NRa0MiKUG8",
 			"name": "Armor Divisor (100)",
 			"reference": "MT29",
+			"reference_highlight": "Armor Divisor (100) is available",
 			"cost_adj": "+300%",
 			"features": [
 				{
@@ -69,6 +73,7 @@
 			"id": "mGrudWRHPgyRTQEcB",
 			"name": "Cosmic",
 			"reference": "MT29",
+			"reference_highlight": "Cosmic, Erodes DR",
 			"local_notes": "Erodes DR",
 			"cost_adj": "+100%"
 		},
@@ -76,6 +81,7 @@
 			"id": "mpm28i4PucjlVIrt-",
 			"name": "Cosmic",
 			"reference": "MT29",
+			"reference_highlight": "Cosmic, Irresistible Assault",
 			"local_notes": "Irresistible assault",
 			"cost_adj": "+300%"
 		},
@@ -83,6 +89,7 @@
 			"id": "mk68cYmRPSh2F7D7H",
 			"name": "Cosmic",
 			"reference": "MT30",
+			"reference_highlight": "Cosmic, Rainbow Damage",
 			"local_notes": "Rainbow damage",
 			"cost_adj": "+300%"
 		},
@@ -90,6 +97,7 @@
 			"id": "m9joZmv7Lc5XtFreJ",
 			"name": "Cosmic",
 			"reference": "MT30",
+			"reference_highlight": "up to 15 levels requires Cosmic",
 			"local_notes": "Up to 15 levels of Reliable",
 			"cost_adj": "+50%"
 		},
@@ -97,6 +105,7 @@
 			"id": "mybg8UFLbZMoE670I",
 			"name": "Cosmic",
 			"reference": "MT30",
+			"reference_highlight": "up to 20 requires Cosmic",
 			"local_notes": "Up to 20 levels of Reliable",
 			"cost_adj": "+100%"
 		},
@@ -104,6 +113,7 @@
 			"id": "mDGY-JSokiof2R2hv",
 			"name": "Cosmic",
 			"reference": "MT30",
+			"reference_highlight": "up to 25 requires Cosmic",
 			"local_notes": "Up to 25 levels of Reliable",
 			"cost_adj": "+300%"
 		},
@@ -111,24 +121,28 @@
 			"id": "mrRkIlu7LNArGx00E",
 			"name": "Counts as (@Rare Type@)",
 			"reference": "MT30",
+			"reference_highlight": "Counts as (Type)",
 			"cost_adj": "+10%"
 		},
 		{
 			"id": "mDglmsf9tqi7jCDOE",
 			"name": "Counts as (@Occasional Type@)",
 			"reference": "MT30",
+			"reference_highlight": "Counts as (Type)",
 			"cost_adj": "+20%"
 		},
 		{
 			"id": "mNOUSA4RBJBAxpHP-",
 			"name": "Counts as (@Common Type@)",
 			"reference": "MT30",
+			"reference_highlight": "Counts as (Type)",
 			"cost_adj": "+30%"
 		},
 		{
 			"id": "m22Jz1Niy55UhQpbD",
 			"name": "Counts as (@Very Common Type@)",
 			"reference": "MT30",
+			"reference_highlight": "Counts as (Type)",
 			"cost_adj": "+50%"
 		},
 		{
@@ -141,6 +155,7 @@
 			"id": "mIHD8TmXbSMfQcOQ8",
 			"name": "Follow-Up, Universal",
 			"reference": "MT30",
+			"reference_highlight": "All melee attacks (armed or unarmed)",
 			"local_notes": "@All melee attacks, all ranged attacks or all weapon attacks@ only",
 			"cost_adj": "+40%"
 		},
@@ -148,6 +163,7 @@
 			"id": "mp0ory3dTZ69GwlET",
 			"name": "Follow-Up, Universal",
 			"reference": "MT30",
+			"reference_highlight": "All unarmed attacks (including",
 			"local_notes": "@All unarmed attacks or a category of melee weapons@ only",
 			"cost_adj": "+30%"
 		},
@@ -155,6 +171,7 @@
 			"id": "mi9Vt9023Ji2DzomC",
 			"name": "Follow-Up, Universal",
 			"reference": "MT30",
+			"reference_highlight": "All attacks with one specific skill",
 			"local_notes": "@Skill@ only",
 			"cost_adj": "+20%"
 		},
@@ -243,6 +260,7 @@
 			"id": "mz6XrO2QQrS73eFXI",
 			"name": "Melee Attack (Heavy)",
 			"reference": "MT33",
+			"reference_highlight": "Melee Attack (Heavy/Lighter)",
 			"cost_adj": "+5%",
 			"levels": 1
 		},
@@ -295,6 +313,7 @@
 			"id": "mrbU2ve6jmaMy6G1U",
 			"name": "Reduced Bulk",
 			"reference": "MT30",
+			"reference_highlight": "Reduced Bulk:",
 			"cost_adj": "+10%",
 			"levels": 1
 		},
@@ -302,6 +321,7 @@
 			"id": "m5CRJIO0OIKcNe6ii",
 			"name": "Reduced Recoil",
 			"reference": "MT30",
+			"reference_highlight": "Reduced Recoil:",
 			"cost_adj": "+20%",
 			"levels": 1
 		},
@@ -309,6 +329,7 @@
 			"id": "m3d7e-qCJvDZIj1bT",
 			"name": "Regulatable Limitation (@Limitation@)",
 			"reference": "MT34",
+			"reference_highlight": "Regulatable Limitation",
 			"local_notes": "Set level to 40, minus 1 per percentage point of the limitation, minus 5 if it takes a Ready maneuver, minimum 5",
 			"cost_adj": "+1%",
 			"levels": 40
@@ -340,6 +361,7 @@
 			"id": "me_k_d3tmWIKiAhWQ",
 			"name": "Selective Effect, Smart",
 			"reference": "MT34",
+			"reference_highlight": "you can have Selective Effect, Smart",
 			"cost_adj": "+50%"
 		},
 		{

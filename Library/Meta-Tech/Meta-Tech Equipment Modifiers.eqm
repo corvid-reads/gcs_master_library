@@ -131,6 +131,7 @@
 					"id": "fn6mWuVma5Z2aFLhq",
 					"name": "Energy Hog",
 					"reference": "MT14",
+					"reference_highlight": "Energy Hog:",
 					"local_notes": "1/2 operating time or shots",
 					"cost_type": "to_base_cost",
 					"cost": "-0.2 CF"
@@ -139,6 +140,7 @@
 					"id": "fiReIzU2rdk7qtvK9",
 					"name": "Energy Hog",
 					"reference": "MT14",
+					"reference_highlight": "Energy Hog:",
 					"local_notes": "1/4 operating time or shots",
 					"cost_type": "to_base_cost",
 					"cost": "-0.4 CF"
@@ -147,6 +149,7 @@
 					"id": "fpnCzlH_nJl6JoOah",
 					"name": "Energy Hog",
 					"reference": "MT14",
+					"reference_highlight": "Energy Hog:",
 					"local_notes": "1/8 operating time or shots",
 					"cost_type": "to_base_cost",
 					"cost": "-0.6 CF"
@@ -155,6 +158,7 @@
 					"id": "fsodudisu7qy_0AS0",
 					"name": "Energy Hog",
 					"reference": "MT14",
+					"reference_highlight": "Energy Hog:",
 					"local_notes": "1/16 operating time or shots",
 					"cost_type": "to_base_cost",
 					"cost": "-0.8 CF"
@@ -163,6 +167,7 @@
 					"id": "fv9v2sJopKvs1CtlS",
 					"name": "Energy Hog",
 					"reference": "MT14",
+					"reference_highlight": "Energy Hog:",
 					"local_notes": "Needs external power",
 					"cost_type": "to_base_cost",
 					"cost": "-1 CF"
@@ -203,6 +208,7 @@
 					"id": "f4E4ck5g28p1p-lu6",
 					"name": "Finicky",
 					"reference": "MT15",
+					"reference_highlight": "Finicky:",
 					"local_notes": "-1 to use",
 					"cost_type": "to_base_cost",
 					"cost": "-0.1 CF"
@@ -211,6 +217,7 @@
 					"id": "fdd7FPoaV1ab_A47x",
 					"name": "Finicky",
 					"reference": "MT15",
+					"reference_highlight": "Finicky:",
 					"local_notes": "-2 to use",
 					"cost_type": "to_base_cost",
 					"cost": "-0.2 CF"
@@ -219,6 +226,7 @@
 					"id": "f_trwfwZaLVNd9J0B",
 					"name": "Finicky",
 					"reference": "MT15",
+					"reference_highlight": "Finicky:",
 					"local_notes": "-3 to use",
 					"cost_type": "to_base_cost",
 					"cost": "-0.3 CF"
@@ -227,6 +235,7 @@
 					"id": "fZNrrTATnWMY_rbHF",
 					"name": "Finicky",
 					"reference": "MT15",
+					"reference_highlight": "Finicky:",
 					"local_notes": "-4 to use",
 					"cost_type": "to_base_cost",
 					"cost": "-0.4 CF"
@@ -235,6 +244,7 @@
 					"id": "fc7kn-6U0O58f9nZp",
 					"name": "Finicky",
 					"reference": "MT15",
+					"reference_highlight": "Finicky:",
 					"local_notes": "-5 to use",
 					"cost_type": "to_base_cost",
 					"cost": "-0.5 CF"
@@ -267,6 +277,7 @@
 					"id": "fi6NuqKNLSmEv8C_F",
 					"name": "Limited/Loyal",
 					"reference": "MT15",
+					"reference_highlight": "Limited/Loyal:",
 					"local_notes": "Only works for the authorized user, who can transfer it",
 					"cost_type": "to_base_cost",
 					"cost": "+1 CF"
@@ -275,6 +286,7 @@
 					"id": "f8ST-g3Waujz_88jX",
 					"name": "Limited/Loyal",
 					"reference": "MT15",
+					"reference_highlight": "Limited/Loyal:",
 					"local_notes": "Only works for @Nation, Religion or Race@",
 					"cost_type": "to_base_cost",
 					"cost": "-0.2 CF"
@@ -283,6 +295,7 @@
 					"id": "fe8FIIquXlyra0kzu",
 					"name": "Limited/Loyal",
 					"reference": "MT15",
+					"reference_highlight": "Limited/Loyal:",
 					"local_notes": "Only works for @Type of Creature or Folk of a City@",
 					"cost_type": "to_base_cost",
 					"cost": "-0.4 CF"
@@ -291,6 +304,7 @@
 					"id": "f0ZCRDOdWUUHmz-Tj",
 					"name": "Limited/Loyal",
 					"reference": "MT15",
+					"reference_highlight": "Limited/Loyal:",
 					"local_notes": "Only works for @One Family or the Worthy@",
 					"cost_type": "to_base_cost",
 					"cost": "-0.6 CF"
@@ -299,6 +313,7 @@
 					"id": "fPmtqGpFKVSeAtvmJ",
 					"name": "Limited/Loyal",
 					"reference": "MT15",
+					"reference_highlight": "Limited/Loyal:",
 					"local_notes": "Only works for @Person@",
 					"cost_type": "to_base_cost",
 					"cost": "-0.8 CF"
@@ -371,6 +386,7 @@
 					"id": "fmo30M328wU71d4Av",
 					"name": "Self-Powered",
 					"reference": "MT15",
+					"reference_highlight": "Self-Powered:",
 					"cost_type": "to_base_cost",
 					"cost": "+4 CF"
 				},
@@ -433,6 +449,7 @@
 					"id": "fH71fL49eK2Xipcpq",
 					"name": "Attachable Slot",
 					"reference": "MT10",
+					"reference_highlight": "attachable “slot,”",
 					"local_notes": "For @Type of Attachable@, 1 slot",
 					"cost_type": "to_base_cost",
 					"cost": "+0.1 CF"
@@ -441,6 +458,7 @@
 					"id": "fEzMF8B5wmzsyi0UT",
 					"name": "Dedicated Attachable",
 					"reference": "MT10",
+					"reference_highlight": "specifically designed to accommodate them",
 					"local_notes": "Only fits gear with a slot for it",
 					"cost_type": "to_base_cost",
 					"cost": "-0.1 CF"
@@ -499,6 +517,7 @@
 					"id": "fXHExa9foF04Raj2K",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "what bio-organic technology consumes",
 					"local_notes": "In addition, eats what humans do",
 					"cost": "+10%"
 				},
@@ -506,6 +525,7 @@
 					"id": "fDKt11lpEjWlZI6DE",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "what bio-organic technology consumes",
 					"local_notes": "In addition, eats only @Common Food@",
 					"cost": "-10%"
 				},
@@ -513,6 +533,7 @@
 					"id": "fDT01KuH45cxZH6Bv",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "what bio-organic technology consumes",
 					"local_notes": "In addition, eats only @Occasional Food@",
 					"cost": "-20%"
 				},
@@ -520,6 +541,7 @@
 					"id": "fg9_-QW6XSpT8_gSN",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "what bio-organic technology consumes",
 					"local_notes": "In addition, eats only @Rare Food@",
 					"cost": "-30%"
 				},
@@ -527,6 +549,7 @@
 					"id": "fIvr1MxN6DryMKmHH",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "as Dependency",
 					"local_notes": "In addition, Dependency on @Very Common Item@",
 					"cost": "+5%"
 				},
@@ -534,6 +557,7 @@
 					"id": "fR2GliPvNUlS3zTWw",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "as Dependency",
 					"local_notes": "In addition, Dependency on @Occasional Item@",
 					"cost": "-10%"
 				},
@@ -541,6 +565,7 @@
 					"id": "fDgW9vTV22oBKI3QM",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "as Dependency",
 					"local_notes": "In addition, Dependency on @Rare Item@",
 					"cost": "-20%"
 				},
@@ -548,6 +573,7 @@
 					"id": "ftpH-nAiDQnpWXabp",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "heal themselves",
 					"local_notes": "In addition, heals naturally",
 					"cost": "+30%"
 				},
@@ -555,6 +581,7 @@
 					"id": "fmrFCD-gKvxLHuMeg",
 					"name": "Bio-Organic Technology",
 					"reference": "MT17",
+					"reference_highlight": "die at 0 HP, add",
 					"local_notes": "In addition, dies at 0 HP",
 					"cost": "-50%"
 				},
@@ -596,6 +623,7 @@
 					"id": "fmO8EAVcgaO0mJcn9",
 					"name": "Cthulhutech",
 					"reference": "MT18",
+					"reference_highlight": "wish to use Power Corrupts",
 					"local_notes": "In addition, Power Corrupts",
 					"cost": "-20%"
 				},
@@ -823,12 +851,14 @@
 			"id": "F-E35pBinYt8G5qlz",
 			"name": "Pharmaceutical Forms",
 			"reference": "MT11",
+			"reference_highlight": "Pharmaceutical Form",
 			"local_notes": "Base cost modifiers, in addition to that of the origin",
 			"children": [
 				{
 					"id": "f1TK5dqjCAwFk8bHm",
 					"name": "Aerosol",
 					"reference": "MT11",
+					"reference_highlight": "Aerosol:",
 					"local_notes": "Immediate",
 					"cost": "+40%"
 				},
@@ -836,6 +866,7 @@
 					"id": "fEMUdH5P95l_zpUhR",
 					"name": "Drinkable",
 					"reference": "MT11",
+					"reference_highlight": "Drinkable:",
 					"local_notes": "Onset 1d minutes",
 					"cost": "-60%"
 				},
@@ -856,6 +887,7 @@
 					"id": "fWMWy0pY9PehLLSCR",
 					"name": "Ointment",
 					"reference": "MT11",
+					"reference_highlight": "Ointment:",
 					"local_notes": "Onset 1d minutes",
 					"cost": "-60%"
 				},
@@ -870,6 +902,7 @@
 					"id": "fPY0zJ0hJUDFz1_4r",
 					"name": "Patch",
 					"reference": "MT11",
+					"reference_highlight": "Patch:",
 					"local_notes": "Immediate",
 					"cost": "-30%"
 				},
@@ -877,6 +910,7 @@
 					"id": "fwKIVNdJbkrFFqFEY",
 					"name": "Pill",
 					"reference": "MT12",
+					"reference_highlight": "Pill:",
 					"local_notes": "Onset 1dx10 minutes",
 					"cost": "-55%"
 				},
@@ -884,6 +918,7 @@
 					"id": "ffnZ1x3b4KUzIThKB",
 					"name": "Powder",
 					"reference": "MT12",
+					"reference_highlight": "Powder:",
 					"local_notes": "Onset 1d minutes",
 					"cost": "-60%"
 				},
@@ -898,6 +933,7 @@
 					"id": "frEglvuLiy_Yw4xzl",
 					"name": "Skill Roll Needed",
 					"reference": "MT11",
+					"reference_highlight": "skill roll is needed",
 					"local_notes": "In addition to the form",
 					"cost": "-10%"
 				}
@@ -907,6 +943,7 @@
 			"id": "F_Y9X-aUAor3wsT_j",
 			"name": "Cost Multipliers",
 			"reference": "MT8",
+			"reference_highlight": "Scaling Costs for Item Ubiquity",
 			"children": [
 				{
 					"id": "flefsGKH9saG40MV3",
@@ -952,6 +989,7 @@
 					"id": "f-Fgxmmj75q16_qp0",
 					"name": "Cybernetics",
 					"reference": "MT10",
+					"reference_highlight": "Dollar Cost:",
 					"cost_type": "to_final_base_cost",
 					"cost": "x2"
 				},

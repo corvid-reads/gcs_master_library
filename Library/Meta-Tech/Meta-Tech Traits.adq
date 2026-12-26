@@ -6,6 +6,7 @@
 			"id": "tOaCa7tP12RBIlR3m",
 			"name": "Device Amplification (@Origin or Device@)",
 			"reference": "MT29",
+			"reference_highlight": "Device Amplification",
 			"tags": [
 				"Mental",
 				"Perk"
@@ -19,6 +20,7 @@
 			"id": "t9i7nNWWJtqx8BnJd",
 			"name": "Super Luck (Luck Bonus)",
 			"reference": "MT28",
+			"reference_highlight": "Luck Bonus:",
 			"tags": [
 				"Advantage",
 				"Mental",
