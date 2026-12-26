@@ -4,7 +4,7 @@
 	"rows": [
 		{
 			"id": "tN3V5Gxd2tSStztp6",
-			"name": "Academic or Guild Rank (@School)",
+			"name": "Academic or Guild Rank (@School@)",
 			"reference": "TMS21",
 			"tags": [
 				"Magic Perk",
@@ -244,7 +244,7 @@
 			"id": "tH09ap2ndFyLBMHfY",
 			"name": "Extra Option, Brute-Force Spell (@Spell@)",
 			"reference": "TMS24",
-			"local_notes": "Invoke Increased Effect Skill option (Thau 39) for one spell",
+			"local_notes": "Invoke Increased Effective Skill option (Thau 39) for one spell",
 			"tags": [
 				"Magic Perk",
 				"Supernatural"
@@ -620,7 +620,7 @@
 			"id": "tHpwhy9-wKHFmDb7k",
 			"name": "Intuitive Cantrip, Intuitive Illusionist",
 			"reference": "TMS26",
-			"local_notes": "+1 on mundane Will rolls to disbelieve magical illusions, illusion Fight Checks and on IQ + Magery to sense permanent illusions",
+			"local_notes": "+1 on mundane Will rolls to disbelieve magical illusions, illusion Fright Checks and on IQ + Magery to sense permanent illusions",
 			"tags": [
 				"Magic Perk",
 				"Supernatural"
@@ -836,7 +836,7 @@
 		},
 		{
 			"id": "t6ELenSOJDYRJw--a",
-			"name": "Magic School Familiarity (@School@)",
+			"name": "Magical School Familiarity (@School@)",
 			"reference": "TMS20",
 			"tags": [
 				"Perk",
@@ -1051,7 +1051,7 @@
 			"id": "t3j-s4st6caDGscWr",
 			"name": "Quick and Focused",
 			"reference": "TMS29",
-			"local_notes": "Ingore -1 penalty/level for using assistants or having non-assistants within 10 yds during Quick and Dirty enchantment (B481)",
+			"local_notes": "Ignore -1 penalty/level for using assistants or having non-assistants within 10 yds during Quick and Dirty enchantment (B481)",
 			"tags": [
 				"Magic Perk",
 				"Supernatural"
@@ -1131,7 +1131,7 @@
 		},
 		{
 			"id": "tXJely0aSKP_SI_zG",
-			"name": "Rules Exemption, Fearless Magic (@School or Spell@))",
+			"name": "Rules Exemption, Fearless Magic (@School or Spell@)",
 			"reference": "TMS29",
 			"local_notes": "Can ignore rules for Fearsome Magic (Thau 32) for a school or no Fright Check for spell when casting",
 			"tags": [
@@ -1193,7 +1193,7 @@
 			"id": "tMrX1gVEGfCyyeCjH",
 			"name": "Scroll-Reading (@Language@)",
 			"reference": "TMS30",
-			"local_notes": "Can read and speak magical words of seleted language",
+			"local_notes": "Can read and speak magical words of selected language",
 			"tags": [
 				"Magic Perk",
 				"Supernatural"
@@ -1361,7 +1361,7 @@
 		},
 		{
 			"id": "tTH4ThmFkzbO-G8Xl",
-			"name": "Special Exercises, (FP can exceed HT by 100%)",
+			"name": "Special Exercises (FP can exceed HT by 100%)",
 			"reference": "TMS31",
 			"local_notes": "Max FP limit is raised to 100% of HT",
 			"tags": [
@@ -1497,7 +1497,7 @@
 		},
 		{
 			"id": "tTTtkm9B4hYSfmDCx",
-			"name": "Standard Operating Procedure  (Magical Lawyer)",
+			"name": "Standard Operating Procedure (Magical Lawyer)",
 			"reference": "TMS32",
 			"reference_highlight": "Magical Lawyer",
 			"local_notes": "Always use airtight wording with spells that require it",
@@ -1542,7 +1542,7 @@
 		},
 		{
 			"id": "tIXkPs4skC5Fy8HsG",
-			"name": "Super-Sympathy (@Area of Inanimate Object@)",
+			"name": "Super-Sympathy (@Area or Inanimate Object@)",
 			"reference": "TMS33",
 			"local_notes": "May ignore up to -5 in total penalties for distance, being unable to see or touch subject and general unfamiliarity",
 			"tags": [
