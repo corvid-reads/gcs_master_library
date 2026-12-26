@@ -36,19 +36,6 @@
 							"compare": "at_least",
 							"qualifier": 1
 						}
-					},
-					{
-						"type": "spell_prereq",
-						"sub_type": "college",
-						"has": true,
-						"qualifier": {
-							"compare": "contains",
-							"qualifier": "Fungus"
-						},
-						"quantity": {
-							"compare": "at_least",
-							"qualifier": 7
-						}
 					}
 				]
 			},
@@ -65,7 +52,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "1 per 12\" of length",
 			"maintenance_cost": "Half",
@@ -179,7 +166,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
 			"casting_cost": "2",
 			"maintenance_cost": "Half",
@@ -270,6 +257,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "7",
 			"maintenance_cost": "3",
 			"casting_time": "5 sec",
@@ -344,8 +332,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "5",
 			"maintenance_cost": "2",
 			"casting_time": "4 Sec.",
@@ -387,7 +376,7 @@
 		{
 			"id": "p9vVLkf_Sf9QBkjmu",
 			"name": "Body of Slime",
-			"reference": "M165",
+			"reference": "MPS17",
 			"tags": [
 				"Fungus"
 			],
@@ -397,6 +386,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "6",
 			"maintenance_cost": "2",
 			"casting_time": "5 sec",
@@ -405,19 +395,6 @@
 				"type": "prereq_list",
 				"all": true,
 				"prereqs": [
-					{
-						"type": "spell_prereq",
-						"sub_type": "name",
-						"has": true,
-						"qualifier": {
-							"compare": "is",
-							"qualifier": "shape water"
-						},
-						"quantity": {
-							"compare": "at_least",
-							"qualifier": 1
-						}
-					},
 					{
 						"type": "spell_prereq",
 						"sub_type": "name",
@@ -485,11 +462,12 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "5/6",
-			"maintenance_cost": "4",
-			"casting_time": "1 Sek.",
+			"maintenance_cost": "2",
+			"casting_time": "1 sec",
 			"duration": "5 Min.",
 			"prereqs": {
 				"type": "prereq_list",
@@ -630,9 +608,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
-			"casting_cost": "0,5/1/2",
+			"casting_cost": "0.5/1/2",
 			"maintenance_cost": "Half",
 			"casting_time": "30 Sec.",
 			"duration": "1 Min.",
@@ -706,7 +684,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
 			"casting_cost": "1",
 			"maintenance_cost": "Half",
@@ -744,9 +722,10 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
-			"casting_cost": "min 4",
+			"resist": "Plant's IQ+5",
+			"casting_cost": "SMx2 (min 2), into another type SMx4 (min 4)",
 			"maintenance_cost": "Half",
 			"casting_time": "30 Sec.",
 			"duration": "1 hr",
@@ -824,6 +803,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "4",
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
@@ -915,10 +895,11 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "7",
-			"maintenance_cost": "6",
+			"maintenance_cost": "2",
 			"casting_time": "3 Sec.",
 			"duration": "5 Seconds",
 			"prereqs": {
@@ -967,7 +948,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "2/4/6",
 			"maintenance_cost": "-",
@@ -1081,7 +1062,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "Varies",
 			"maintenance_cost": "-",
@@ -1292,7 +1273,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "1-3 once per day",
 			"maintenance_cost": "-",
@@ -1430,8 +1411,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
+			"resist": "Plant's IQ+5",
 			"casting_cost": "2",
 			"maintenance_cost": "Half",
 			"casting_time": "30 Sec.",
@@ -1511,6 +1493,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Missile",
+			"resist": "HT",
 			"casting_cost": "1 or 2",
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
@@ -1641,12 +1624,12 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Blocking",
 			"casting_cost": "1-3",
 			"maintenance_cost": "-",
-			"casting_time": "1 Sek.",
-			"duration": "Sofort",
+			"casting_time": "1 sec",
+			"duration": "Instant",
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -1658,6 +1641,48 @@
 						"qualifier": {
 							"compare": "is",
 							"qualifier": "Animate Plant"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "ps6S5wdSdO7Cjon0K",
+			"name": "Foul Water",
+			"reference": "MPS17",
+			"tags": [
+				"Food",
+				"Fungus",
+				"Water"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Food",
+				"Fungus",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "3",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "decay"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -1681,6 +1706,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "Will",
 			"casting_cost": "3",
 			"maintenance_cost": "Half",
 			"casting_time": "1 sec",
@@ -1795,6 +1821,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Special",
+			"resist": "Will",
 			"casting_cost": "5",
 			"maintenance_cost": "2",
 			"casting_time": "30 sec",
@@ -1945,8 +1972,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "3",
 			"maintenance_cost": "2",
 			"casting_time": "3 Sec.",
@@ -2090,8 +2118,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "Plant's IQ+5",
 			"casting_cost": "2",
 			"maintenance_cost": "2",
 			"casting_time": "3 Sec.",
@@ -2166,8 +2195,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "6",
 			"maintenance_cost": "-",
 			"casting_time": "30 Sec.",
@@ -2255,7 +2285,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "1/SM (min 2)",
 			"maintenance_cost": "1",
@@ -2293,12 +2323,12 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
-			"casting_cost": "0,25",
+			"casting_cost": "0.25",
 			"maintenance_cost": "-",
-			"casting_time": "20 Sec.",
-			"duration": "Sofort",
+			"casting_time": "20 sec/yard radius",
+			"duration": "Instant",
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -2433,8 +2463,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
+			"resist": "IQ",
 			"casting_cost": "2",
 			"maintenance_cost": "Half",
 			"casting_time": "4 Sec.",
@@ -2560,7 +2591,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "1/ lb",
 			"maintenance_cost": "-",
@@ -2588,6 +2619,47 @@
 			"points": 1
 		},
 		{
+			"id": "pgNaZ6xcK6MgNgtVV",
+			"name": "Instant Neutralize Poison",
+			"reference": "MPS17",
+			"local_notes": "only negates fungal poisons",
+			"tags": [
+				"Fungus",
+				"Healing"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Fungus",
+				"Healing"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "8",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "neutralize poison"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
 			"id": "pi2FHgubzVZhMMg2d",
 			"name": "Invoke Fence",
 			"reference": "MPS15",
@@ -2598,7 +2670,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "3 / 10yards",
 			"maintenance_cost": "-",
@@ -2678,6 +2750,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "2",
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
@@ -2714,8 +2787,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "Plant's IQ+5",
 			"casting_cost": "3/4",
 			"maintenance_cost": "-",
 			"casting_time": "10 Sec.",
@@ -2742,6 +2816,46 @@
 			"points": 1
 		},
 		{
+			"id": "pFWBgulykRC3Gi4D_",
+			"name": "Mature",
+			"reference": "MPS17",
+			"tags": [
+				"Food",
+				"Fungus"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Food",
+				"Fungus"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1/lb",
+			"maintenance_cost": "-",
+			"casting_time": "10 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "decay"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
 			"id": "prL3JiCAx9DVbpFPt",
 			"name": "Miniaturize Plant",
 			"reference": "MPS16",
@@ -2752,9 +2866,10 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
-			"casting_cost": "1",
+			"resist": "Plant's SM+IQ",
+			"casting_cost": "1 per SM above -10",
 			"maintenance_cost": "1 / Min.",
 			"casting_time": "30 Sec.",
 			"duration": "1 Min.",
@@ -3018,8 +3133,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "Plant's IQ+6",
 			"casting_cost": "2 / 5lb",
 			"maintenance_cost": "-",
 			"casting_time": "Sec. = Cost",
@@ -3072,7 +3188,47 @@
 						"has": true,
 						"qualifier": {
 							"compare": "is",
-							"qualifier": "Shape Plants"
+							"qualifier": "Shape Plant"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p3yn7IALeXCgW0uMp",
+			"name": "Poison Food",
+			"reference": "MPS17",
+			"tags": [
+				"Food",
+				"Fungus"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Food",
+				"Fungus"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "3",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "decay"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -3085,7 +3241,7 @@
 		},
 		{
 			"id": "p85eynzPsH5A7JRaX",
-			"name": "Process Plant/TL",
+			"name": "Process Plant",
 			"reference": "MPS16",
 			"tags": [
 				"Plant"
@@ -3094,8 +3250,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "Plant's IQ+7",
 			"casting_cost": "3",
 			"maintenance_cost": "-",
 			"casting_time": "30 Sec.",
@@ -3170,6 +3327,7 @@
 					}
 				]
 			},
+			"tech_level": "",
 			"points": 1
 		},
 		{
@@ -3183,7 +3341,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
 			"casting_cost": "1",
 			"maintenance_cost": "Same",
@@ -3272,7 +3430,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
 			"casting_cost": "1",
 			"maintenance_cost": "Same",
@@ -3348,11 +3506,12 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "Plant's IQ",
 			"casting_cost": "2",
 			"maintenance_cost": "2",
-			"casting_time": "1 Sek.",
+			"casting_time": "1 sec",
 			"duration": "30 Sec.",
 			"prereqs": {
 				"type": "prereq_list",
@@ -3428,6 +3587,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Melee",
+			"resist": "HT",
 			"casting_cost": "3",
 			"maintenance_cost": "2",
 			"casting_time": "1 sec",
@@ -3658,11 +3818,12 @@
 				"Movement",
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "2",
 			"maintenance_cost": "2",
-			"casting_time": "1 Sek.",
+			"casting_time": "1 sec",
 			"duration": "1 Min.",
 			"prereqs": {
 				"type": "prereq_list",
@@ -3709,7 +3870,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Information",
 			"casting_cost": "2",
 			"maintenance_cost": "1",
@@ -3786,7 +3947,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Area",
 			"casting_cost": "5",
 			"maintenance_cost": "Half",
@@ -3824,11 +3985,11 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
-			"spell_class": "Area",
+			"power_source": "Arcane",
+			"spell_class": "Area/Info",
 			"casting_cost": "1",
 			"maintenance_cost": "Same",
-			"casting_time": "1 Sek.",
+			"casting_time": "1 sec",
 			"duration": "30 Sec.",
 			"points": 1
 		},
@@ -3900,12 +4061,12 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "1/3",
 			"maintenance_cost": "-",
-			"casting_time": "1 Sek.",
-			"duration": "Sofort",
+			"casting_time": "1 sec",
+			"duration": "Instant",
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -3963,6 +4124,117 @@
 					}
 				]
 			},
+			"weapons": [
+				{
+					"id": "WkCcUiUxrRSDL9yqL",
+					"sv": 1,
+					"damage": {
+						"type": "cut",
+						"base": "1d"
+					},
+					"usage": "Cutting",
+					"usage_notes": "+2 damage for 3 energy",
+					"accuracy": "1",
+					"range": "20/40",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d cut"
+					}
+				},
+				{
+					"id": "WhlBuvGkYJZ8ABu2c",
+					"sv": 1,
+					"damage": {
+						"type": "imp",
+						"base": "1d-1"
+					},
+					"usage": "Impaling",
+					"usage_notes": "+2 damage for 3 energy",
+					"accuracy": "1",
+					"range": "20/40",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d-1 imp"
+					}
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "pbw2_zpDzqbm3QB7m",
+			"name": "Sickness",
+			"reference": "MPS17",
+			"tags": [
+				"Body Control",
+				"Fungus",
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Body Control",
+				"Fungus",
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "3",
+			"maintenance_cost": "3",
+			"casting_time": "4 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "itch"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
 			"points": 1
 		},
 		{
@@ -3976,8 +4248,9 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "Will",
 			"casting_cost": "5",
 			"maintenance_cost": "4",
 			"casting_time": "3 Sec.",
@@ -4029,6 +4302,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Area",
+			"resist": "HT",
 			"casting_cost": "1",
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
@@ -4078,7 +4352,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "3",
 			"maintenance_cost": "1/2",
@@ -4224,10 +4498,11 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "7",
-			"maintenance_cost": "6",
+			"maintenance_cost": "2",
 			"casting_time": "3 Sec.",
 			"duration": "5 Seconds",
 			"prereqs": {
@@ -4262,7 +4537,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "1/3/5/8",
 			"maintenance_cost": "Half",
@@ -4353,7 +4628,7 @@
 				"Light & Darkness",
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "3",
 			"maintenance_cost": "1",
@@ -4404,7 +4679,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "4",
 			"maintenance_cost": "3",
@@ -4485,7 +4760,7 @@
 		{
 			"id": "pFaO_AHG1AWTjQGgX",
 			"name": "Treetop Blink",
-			"reference": "MPS21",
+			"reference": "MPS20",
 			"tags": [
 				"Plant"
 			],
@@ -4493,12 +4768,12 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Blocking",
 			"casting_cost": "3",
 			"maintenance_cost": "-",
-			"casting_time": "1 Sek.",
-			"duration": "Sofort",
+			"casting_time": "1 sec",
+			"duration": "Instant",
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -4582,7 +4857,7 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "3",
 			"maintenance_cost": "Half",
@@ -4704,6 +4979,45 @@
 			"points": 1
 		},
 		{
+			"id": "pjkHTVUQKHGlmKZpa",
+			"name": "Wither Plant",
+			"reference": "MPS17",
+			"tags": [
+				"Fungus"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Fungus"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "HT",
+			"casting_cost": "2",
+			"maintenance_cost": "-",
+			"casting_time": "10 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "blight"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
 			"id": "pQx00Q5mmSrztDp6f",
 			"name": "Wood Golem",
 			"reference": "MPS13",
@@ -4781,11 +5095,12 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT",
 			"casting_cost": "3/4",
 			"maintenance_cost": "2",
-			"casting_time": "1 Sek.",
+			"casting_time": "1 sec",
 			"duration": "5 Min.",
 			"prereqs": {
 				"type": "prereq_list",
@@ -4857,11 +5172,11 @@
 			"college": [
 				"Plant"
 			],
-			"power_source": "Arkan",
+			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "2/ pound (max. 10)",
 			"maintenance_cost": "Same",
-			"casting_time": "1 Sek.",
+			"casting_time": "1 sec",
 			"duration": "10 Sec.",
 			"prereqs": {
 				"type": "prereq_list",

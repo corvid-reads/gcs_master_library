@@ -26874,7 +26874,7 @@
 				{
 					"id": "m4sm_dvxU43NntUOy",
 					"name": "Specialized",
-					"reference": "P77",
+					"reference": "P77,MPS8",
 					"local_notes": "All terrestrial plants",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -26882,7 +26882,7 @@
 				{
 					"id": "mSugr4MFaytLymB1i",
 					"name": "Specialized",
-					"reference": "P77",
+					"reference": "P77,MPS8",
 					"local_notes": "All aquatic plants",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -26890,7 +26890,7 @@
 				{
 					"id": "mc5I--zNxvxpMF72m",
 					"name": "Specialized",
-					"reference": "P77",
+					"reference": "P77,MPS8",
 					"local_notes": "@Large Subset: Herbs, Trees@",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -26898,9 +26898,33 @@
 				{
 					"id": "mirzqtzRf11pTbHFv",
 					"name": "Specialized",
-					"reference": "P77",
+					"reference": "P77,MPS8",
 					"local_notes": "@Small Subset: Evergreens, Medicinals@",
 					"cost_adj": "-60%",
+					"disabled": true
+				},
+				{
+					"id": "mTBNkajGEJRlU0Lmb",
+					"name": "Acquire Green Mind",
+					"reference": "MPS8",
+					"local_notes": "Will roll after each use or 5 minutes, or a level of Green Mind for 2d hours",
+					"cost_adj": "-30%",
+					"disabled": true
+				},
+				{
+					"id": "mxBnZXCD0Z4qCJy3P",
+					"name": "Nuisance Effect",
+					"reference": "MPS7",
+					"local_notes": "Sentient plants nearby notice you",
+					"cost_adj": "-5%",
+					"disabled": true
+				},
+				{
+					"id": "me5RdIOE2AH9CY6uM",
+					"name": "Visible",
+					"reference": "MPS7",
+					"local_notes": "Sentient plants nearby notice you",
+					"cost_adj": "-10%",
 					"disabled": true
 				}
 			],
@@ -31046,6 +31070,30 @@
 					"name": "Sapience",
 					"reference": "P77",
 					"cost_adj": "40%",
+					"disabled": true
+				},
+				{
+					"id": "mn5xF5yYWQ8ObU4pP",
+					"name": "Acquire Green Mind",
+					"reference": "MPS8",
+					"local_notes": "Will roll after each use or 5 minutes, or a level of Green Mind for 2d hours",
+					"cost_adj": "-30%",
+					"disabled": true
+				},
+				{
+					"id": "mny8h4B7d6zqI_Xow",
+					"name": "Nuisance Effect",
+					"reference": "MPS8",
+					"local_notes": "Your voice can be heard",
+					"cost_adj": "-5%",
+					"disabled": true
+				},
+				{
+					"id": "moNYSmCI-ly0ILWSP",
+					"name": "Nuisance Effect",
+					"reference": "MPS8",
+					"local_notes": "Your voice and that of the plants can be heard",
+					"cost_adj": "-10%",
 					"disabled": true
 				}
 			],
