@@ -40243,7 +40243,7 @@
 			"id": "eqaI7Em5DtLEnin_1",
 			"description": "Statue, Stone, per cubic foot",
 			"reference": "LTC1:15",
-			"reference_highlight": "Stone",
+			"reference_highlight": "Stone $350",
 			"tech_level": "1",
 			"tags": [
 				"Luxuries"
