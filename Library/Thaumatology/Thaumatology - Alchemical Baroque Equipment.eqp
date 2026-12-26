@@ -1,0 +1,260 @@
+{
+	"file_type": "equipment_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "eKD_sup97hCFpzH5_",
+			"description": "Formulary",
+			"reference": "TAB12",
+			"local_notes": "Price per formula. For each -10% of the price, -1 to skill with its formulas, to -70%",
+			"tech_level": "4",
+			"tags": [
+				"Tools"
+			],
+			"base_value": "200",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 200,
+				"extended_value": 200,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "ezPO0g99dsPRJkid3",
+			"description": "Herbal",
+			"reference": "TAB12",
+			"local_notes": "Price per formula. For each -10% of the price, -1 to skill with its formulas, to -70%",
+			"tech_level": "4",
+			"tags": [
+				"Tools"
+			],
+			"base_value": "200",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 200,
+				"extended_value": 200,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eB07r-eMsZCXb7ZYD",
+			"description": "Laboratory, Home (Herb Lore)",
+			"reference": "TAB12,T104",
+			"tech_level": "4",
+			"tags": [
+				"Tools"
+			],
+			"base_value": "500",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 500,
+				"extended_value": 500,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eYmLCCGGxntp9lHnc",
+			"description": "Levitational Salts",
+			"reference": "TAB13",
+			"local_notes": "1 dose treats 25 sq. ft. of porous material and lifts 5 lb per sq. ft., only while the sun is down",
+			"tech_level": "4",
+			"tags": [
+				"Potion"
+			],
+			"base_value": "3700",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 3700,
+				"extended_value": 3700,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "efXcejR8tVaTD4GeE",
+			"description": "Socket Bayonet",
+			"reference": "TAB21",
+			"local_notes": "Fixed: -1 to hit with the gun, +10% to its loading time. 4 seconds to fix or detach",
+			"tech_level": "4",
+			"tags": [
+				"Firearm Accessories",
+				"Melee Weapon"
+			],
+			"base_value": "2",
+			"base_weight": "1 lb",
+			"weapons": [
+				{
+					"id": "wP5vgZXjQ2GpeRyDQ",
+					"sv": 1,
+					"damage": {
+						"type": "imp",
+						"st": "thr"
+					},
+					"strength": "6",
+					"usage": "Thrust",
+					"usage_notes": "Detached",
+					"reach": "C",
+					"parry": "-1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knife"
+							},
+							"modifier": -1
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Main-Gauche"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shortsword"
+							},
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Sword!"
+							},
+							"modifier": -1
+						}
+					],
+					"calc": {
+						"damage": "thr imp"
+					}
+				},
+				{
+					"id": "wIm4rmmmVvPC2Pix2",
+					"sv": 1,
+					"damage": {
+						"type": "imp",
+						"st": "thr",
+						"base": "3"
+					},
+					"strength": "9†",
+					"usage": "Thrust",
+					"usage_notes": "Fixed to a musket",
+					"reach": "1-2*",
+					"parry": "0",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -6
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Spear"
+							},
+							"modifier": -1
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Polearm"
+							},
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Staff"
+							},
+							"modifier": -3
+						}
+					],
+					"calc": {
+						"damage": "thr+3 imp"
+					}
+				},
+				{
+					"id": "wzJ5hEJC1ONYSBty8",
+					"sv": 1,
+					"damage": {
+						"type": "imp",
+						"st": "thr",
+						"base": "3"
+					},
+					"strength": "9†",
+					"usage": "Thrust",
+					"usage_notes": "Fixed to a blunderbuss",
+					"reach": "1",
+					"parry": "0",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -6
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Spear"
+							},
+							"modifier": -1
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Polearm"
+							},
+							"modifier": -5
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Staff"
+							},
+							"modifier": -3
+						}
+					],
+					"calc": {
+						"damage": "thr+3 imp"
+					}
+				}
+			],
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 2,
+				"extended_value": 2,
+				"weight": "1 lb",
+				"extended_weight": "1 lb"
+			}
+		}
+	]
+}
