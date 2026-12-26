@@ -116,6 +116,7 @@
 					"id": "tuOokJsB7LkZWen2p",
 					"name": "Magical Style Familiarity: The Onyx Path",
 					"reference": "TMS20",
+					"reference_highlight": "MAGICAL SCHOOL FAMILIARITY",
 					"base_points": 1,
 					"calc": {
 						"points": 1
@@ -504,6 +505,7 @@
 							"id": "tmhcUq9Fz4aeH1v8p",
 							"name": "Scroll-Reading (@Language@)",
 							"reference": "TMS30",
+							"reference_highlight": "Scroll-Reading (Language)†",
 							"local_notes": "Can read and speak magical words of selected language",
 							"tags": [
 								"Magic Perk",
@@ -7807,6 +7809,7 @@
 					"id": "psUKb3z5ASuLOVXi_",
 					"name": "Glimpse of Hell (Onyx Path 5)",
 					"reference": "TMS36",
+					"reference_highlight": "Secret Spell: Glimpse of Hell",
 					"local_notes": "Secret Spell. Fright Check -5 (no helping advantages!) upon non-resistance.",
 					"tags": [
 						"Necromancy",
@@ -9420,6 +9423,7 @@
 					"id": "pEpslG9MVVUhLtigE",
 					"name": "Annihilation (Onyx Path 6)",
 					"reference": "TMS36",
+					"reference_highlight": "Secret Spell: Annihilation (VH)",
 					"local_notes": "Secret spell. Causes 1-4 d6 of damage, ignoring DR. If damage ≥ HT or HP, subject disintegrates completely.",
 					"tags": [
 						"Making & Breaking",
@@ -9926,6 +9930,7 @@
 					"id": "pIcWNvgqjLFgtpMP3",
 					"name": "Rift to Hell (Onyx Path 6)",
 					"reference": "TMS36",
+					"reference_highlight": "Secret Spell: Rift to Hell (VH)",
 					"local_notes": "Secret Spell. Drags subject to hell.",
 					"tags": [
 						"Necromancy",

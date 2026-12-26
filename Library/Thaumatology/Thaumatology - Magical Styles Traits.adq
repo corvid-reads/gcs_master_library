@@ -6,6 +6,7 @@
 			"id": "tN3V5Gxd2tSStztp6",
 			"name": "Academic or Guild Rank (@School@)",
 			"reference": "TMS21",
+			"reference_highlight": "Academic or Guild Rank†‡",
 			"tags": [
 				"Magic Perk",
 				"Social"
@@ -244,6 +245,7 @@
 			"id": "tH09ap2ndFyLBMHfY",
 			"name": "Extra Option, Brute-Force Spell (@Spell@)",
 			"reference": "TMS24",
+			"reference_highlight": "Brute-Force Spell",
 			"local_notes": "Invoke Increased Effective Skill option (Thau 39) for one spell",
 			"tags": [
 				"Magic Perk",
@@ -620,6 +622,7 @@
 			"id": "tHpwhy9-wKHFmDb7k",
 			"name": "Intuitive Cantrip, Intuitive Illusionist",
 			"reference": "TMS26",
+			"reference_highlight": "Intuitive Illusionist",
 			"local_notes": "+1 on mundane Will rolls to disbelieve magical illusions, illusion Fright Checks and on IQ + Magery to sense permanent illusions",
 			"tags": [
 				"Magic Perk",
@@ -774,6 +777,7 @@
 			"id": "tVSj_E18tUaU-cSoM",
 			"name": "Lapsed Practitioner (@School@)",
 			"reference": "TMS20",
+			"reference_highlight": "Lapsed Practitioner†",
 			"local_notes": "In place of Magical School Familiarity. Keeps its counter-magic, spells and most perks, but no hospitality, further teaching, Rank, License or Permit",
 			"tags": [
 				"Perk",
@@ -838,6 +842,7 @@
 			"id": "t6ELenSOJDYRJw--a",
 			"name": "Magical School Familiarity (@School@)",
 			"reference": "TMS20",
+			"reference_highlight": "Magical School Familiarity",
 			"tags": [
 				"Perk",
 				"Social"
@@ -1133,6 +1138,7 @@
 			"id": "tXJely0aSKP_SI_zG",
 			"name": "Rules Exemption, Fearless Magic (@School or Spell@)",
 			"reference": "TMS29",
+			"reference_highlight": "Fearless Magic",
 			"local_notes": "Can ignore rules for Fearsome Magic (Thau 32) for a school or no Fright Check for spell when casting",
 			"tags": [
 				"Magic Perk",
@@ -1147,6 +1153,7 @@
 			"id": "tA5GRErRxsoNlR-av",
 			"name": "Rules Exemption, No Magic Ingredients (@Spell@)",
 			"reference": "TMS29",
+			"reference_highlight": "No Magic Ingredients",
 			"local_notes": "Can cast this spell without ingredients where the GM uses Magic Ingredients (M8)",
 			"tags": [
 				"Magic Perk",
@@ -1193,6 +1200,7 @@
 			"id": "tMrX1gVEGfCyyeCjH",
 			"name": "Scroll-Reading (@Language@)",
 			"reference": "TMS30",
+			"reference_highlight": "Scroll-Reading (Language)†",
 			"local_notes": "Can read and speak magical words of selected language",
 			"tags": [
 				"Magic Perk",
@@ -1221,6 +1229,7 @@
 			"id": "txqjPHCxHm1LzwQgL",
 			"name": "Secret Recipe (@Elixir@)",
 			"reference": "TMS30",
+			"reference_highlight": "Secret Recipe perks",
 			"local_notes": "As Secret Spell, for an elixir",
 			"tags": [
 				"Magic Perk",
@@ -1544,6 +1553,7 @@
 			"id": "tIXkPs4skC5Fy8HsG",
 			"name": "Super-Sympathy (@Area or Inanimate Object@)",
 			"reference": "TMS33",
+			"reference_highlight": "Super-Sympathy†",
 			"local_notes": "May ignore up to -5 in total penalties for distance, being unable to see or touch subject and general unfamiliarity",
 			"tags": [
 				"Magic Perk",
