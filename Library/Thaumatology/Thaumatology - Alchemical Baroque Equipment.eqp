@@ -25,6 +25,7 @@
 			"id": "ezPO0g99dsPRJkid3",
 			"description": "Herbal",
 			"reference": "TAB12",
+			"reference_highlight": "$200 per formula",
 			"local_notes": "Price per formula",
 			"tech_level": "4",
 			"tags": [
