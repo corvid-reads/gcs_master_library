@@ -28624,6 +28624,7 @@
 					"id": "mAwEdm0udiWLDjANi",
 					"name": "Acid-Resistant and Waterproof Only",
 					"reference": "SPWS9",
+					"reference_highlight": "Sealed (Acid-Resistant Only)",
 					"cost_adj": "-50%",
 					"disabled": true
 				},
