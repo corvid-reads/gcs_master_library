@@ -1110,6 +1110,24 @@
 							"cost_adj": "1%",
 							"levels": 1,
 							"disabled": true
+						},
+						{
+							"id": "mUIQcwX5_q5D9pVXZ",
+							"name": "Negates @Disadvantage@",
+							"reference": "P41",
+							"local_notes": "1 point per level",
+							"cost_adj": "+10%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "mcUTsjCMO5s9pd0dn",
+							"name": "Secondary Negates @Disadvantage@",
+							"reference": "P41",
+							"local_notes": "1 point per level",
+							"cost_adj": "+2%",
+							"levels": 1,
+							"disabled": true
 						}
 					]
 				},
@@ -3189,6 +3207,20 @@
 					"disabled": true
 				},
 				{
+					"id": "mMdqf3e8fzoyvEEF6",
+					"name": "Constricting",
+					"reference": "P43",
+					"cost_adj": "+75%",
+					"disabled": true
+				},
+				{
+					"id": "mAu6UluYkODXXPGgB",
+					"name": "Suffocating",
+					"reference": "P43",
+					"cost_adj": "+75%",
+					"disabled": true
+				},
+				{
 					"id": "mAFsctQj5uA2ZO-os",
 					"name": "Super-Binding",
 					"reference": "SU25",
@@ -4490,7 +4522,7 @@
 				{
 					"id": "mr-9_2waSNaDYg1x2",
 					"name": "Projection",
-					"reference": "P43",
+					"reference": "P44",
 					"local_notes": "Only affects insubstantial world",
 					"disabled": true
 				},
@@ -13217,6 +13249,30 @@
 					"local_notes": "Altered wound modifiers: imp & pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
 					"cost_adj": "20",
 					"disabled": true
+				},
+				{
+					"id": "mKZ1UP_ktI_7yVh9l",
+					"name": "Infiltration",
+					"reference": "P53",
+					"local_notes": "Diffuse only",
+					"cost_adj": "+40%",
+					"disabled": true
+				},
+				{
+					"id": "m-PctE-Ki7Ic5jfWa",
+					"name": "Swarm",
+					"reference": "P53",
+					"local_notes": "Diffuse only, can't affect the material world while scattered",
+					"cost_adj": "+80%",
+					"disabled": true
+				},
+				{
+					"id": "mXM2uCwvXoY-zVj9o",
+					"name": "Swarm",
+					"reference": "P53",
+					"local_notes": "Diffuse only, can affect the material world while scattered",
+					"cost_adj": "+160%",
+					"disabled": true
 				}
 			],
 			"calc": {
@@ -20964,7 +21020,7 @@
 				{
 					"id": "msGBgiInj5_T0ts2k",
 					"name": "Fringe",
-					"reference": "P56",
+					"reference": "P57",
 					"cost_adj": "-10%",
 					"disabled": true
 				}
@@ -24474,6 +24530,33 @@
 					"disabled": true
 				},
 				{
+					"id": "mAV_UumSQYhwEh1m0",
+					"name": "Needs Sample",
+					"reference": "P75",
+					"local_notes": "Touch",
+					"cost_adj": "-5%",
+					"affects": "base_only",
+					"disabled": true
+				},
+				{
+					"id": "mLueXSEpAd_2oVYCo",
+					"name": "Needs Sample",
+					"reference": "P75",
+					"local_notes": "Blood, hair, etc.",
+					"cost_adj": "-15%",
+					"affects": "base_only",
+					"disabled": true
+				},
+				{
+					"id": "m4dukFmJ12zAWiQq8",
+					"name": "Needs Sample",
+					"reference": "P75",
+					"local_notes": "Must eat the target",
+					"cost_adj": "-50%",
+					"affects": "base_only",
+					"disabled": true
+				},
+				{
 					"id": "mIiWyukY3LvT_KPhR",
 					"name": "Unliving Forms Only",
 					"reference": "P75",
@@ -27035,6 +27118,13 @@
 			],
 			"modifiers": [
 				{
+					"id": "mI77imiqVCY_VfDyL",
+					"name": "Everything",
+					"reference": "P66",
+					"cost_adj": "+80",
+					"disabled": true
+				},
+				{
 					"id": "mt9Y3edU35a_e_HvF",
 					"name": "@Very Common Substance: Earth, Metal, Stone, Wood, etc.@",
 					"reference": "B75",
@@ -27112,9 +27202,48 @@
 				{
 					"id": "mxurske2S4FheXymo",
 					"name": "Meld",
-					"reference": "P66",
+					"reference": "P67",
 					"cost_adj": "150%",
 					"levels": 1,
+					"disabled": true
+				},
+				{
+					"id": "mFtr6FV5xDs4g9KfU",
+					"name": "Meld 2",
+					"reference": "P67",
+					"cost_adj": "+300%",
+					"disabled": true
+				},
+				{
+					"id": "mcUUvh2LdajFGwHmG",
+					"name": "Finite Thickness",
+					"reference": "P67",
+					"local_notes": "Thin membrane",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mx5s7bz7pNQbt1U78",
+					"name": "Finite Thickness",
+					"reference": "P67",
+					"local_notes": "1 inch",
+					"cost_adj": "-30%",
+					"disabled": true
+				},
+				{
+					"id": "meOSvTFxdZYIA5vxF",
+					"name": "Finite Thickness",
+					"reference": "P67",
+					"local_notes": "1 foot",
+					"cost_adj": "-15%",
+					"disabled": true
+				},
+				{
+					"id": "mkstuAUPGLzPLscgY",
+					"name": "Finite Thickness",
+					"reference": "P67",
+					"local_notes": "As far as you can sprint in a second",
+					"cost_adj": "-5%",
 					"disabled": true
 				}
 			],
@@ -27580,7 +27709,7 @@
 				{
 					"id": "mtY4cUxi3mzNGr-88",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Basis: Carbon Based@",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -27588,7 +27717,7 @@
 				{
 					"id": "msdVo96-lwklhRGNH",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Planet of Origin: Terran@",
 					"cost_adj": "-20%",
 					"disabled": true
@@ -27596,7 +27725,7 @@
 				{
 					"id": "mOuLSb6bfqrMxCv34",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Kingdom: Animalia@",
 					"cost_adj": "-25%",
 					"disabled": true
@@ -27604,7 +27733,7 @@
 				{
 					"id": "moDInHVznBPytTLtw",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Class: Mammalia@",
 					"cost_adj": "-30%",
 					"disabled": true
@@ -27612,7 +27741,7 @@
 				{
 					"id": "mRmsWOCf-5wqAc3D1",
 					"name": "Specialized",
-					"reference": "P67",
+					"reference": "P68",
 					"local_notes": "@Species: Canis Lupus@",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -32334,6 +32463,8 @@
 					"name": "Requires Low Gravity",
 					"reference": "P79",
 					"local_notes": "@Threshold@",
+					"cost_adj": "-5%",
+					"levels": 1,
 					"disabled": true
 				}
 			],
@@ -35196,7 +35327,7 @@
 				{
 					"id": "mCvipetVKbkkakoXk",
 					"name": "Active",
-					"reference": "P84",
+					"reference": "P83",
 					"cost_adj": "300%",
 					"disabled": true
 				}
@@ -36748,6 +36879,13 @@
 					"reference": "P87",
 					"local_notes": "5 ft",
 					"cost_adj": "-25%",
+					"disabled": true
+				},
+				{
+					"id": "mfV15T0nDEnyqeSGb",
+					"name": "Planetary",
+					"reference": "P87",
+					"cost_adj": "-5%",
 					"disabled": true
 				},
 				{

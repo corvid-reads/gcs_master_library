@@ -84,6 +84,13 @@
 			"name": "Switchable",
 			"reference": "P109",
 			"cost_adj": "10%"
+		},
+		{
+			"id": "m65bH5iOVvNJn6c5T",
+			"name": "Always On",
+			"reference": "P99",
+			"local_notes": "Crippling",
+			"cost_adj": "-50%"
 		}
 	]
 }
