@@ -25,6 +25,17 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "weapons_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "@Specific Weapon@"
+					},
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -296,6 +307,13 @@
 				"Social"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from a specialized group of people",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -369,6 +387,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to skill rolls for this move, exactly as written",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13526,6 +13551,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist seasickness and other motion sickness",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13568,6 +13600,18 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from others in close confines",
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to attempts to track you by scent",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13676,6 +13720,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist effects that overload this sense",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13783,6 +13834,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist @Specific Poison@",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13905,6 +13963,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to avoid Arm Lock, Leg Grapple and the like after a parry",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13918,6 +13983,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to avoid Arm Lock, Leg Grapple and the like after a parry",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13931,6 +14003,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to avoid Arm Lock, Leg Grapple and the like after a parry",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13973,6 +14052,13 @@
 				"Supernatural"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to success, damage and reaction rolls for @Purpose@",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -14303,6 +14389,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "where a pleasant smell matters",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -14344,6 +14437,18 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Hearing rolls to make you out over noise",
+					"amount": 3
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Intimidation if you surprise someone by yelling (GM's option)",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -14858,6 +14963,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to hit a standing foe whose head, neck or torso you have grappled",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15168,6 +15280,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "when you wear your own service uniform on duty",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15222,6 +15341,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Camouflage and Stealth while still and unclad against @Environment@",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15398,6 +15524,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to find a job",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15412,6 +15545,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to ST and HT to resist injury from chokes, strangles and Neck Snap",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15426,6 +15566,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to ST and HT to resist injury from Leg Lock, Wrench Leg and the like",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15469,6 +15616,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to ST and HT to resist injury from Arm Lock, Wrench Arm and the like",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15965,6 +16119,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to @Skill@ in @Specialty@",
+					"amount": 5
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16056,6 +16217,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to trained Acting to seem innocent",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16162,6 +16330,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to find a hireling",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16245,6 +16420,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to grappling contests while you and your foe lie or crawl",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16285,6 +16467,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Detect Lies and Psychology with @Social Group@",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16409,6 +16598,13 @@
 				"Social"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from your friend, to requests for aid",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16484,6 +16680,18 @@
 				]
 			},
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' rolls to recognize or remember you",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16568,6 +16776,18 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to @Task@",
+					"amount": 3
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to everything else during @Task@",
+					"amount": -5
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -17425,6 +17645,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to dirty tricks and other improvised deceptions in combat",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -17871,6 +18098,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Escape to fit through a narrow space",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -18099,6 +18333,13 @@
 				"Supernatural"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist @Chi-based Effect@",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -18505,6 +18746,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to contact spirits and the like in your trance",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -18559,6 +18807,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to clear malfunctions",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -19776,6 +20031,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT rolls related to drinking",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -19950,6 +20212,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist high acceleration",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
