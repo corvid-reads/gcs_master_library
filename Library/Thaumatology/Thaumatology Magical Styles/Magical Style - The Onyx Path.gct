@@ -115,6 +115,7 @@
 				{
 					"id": "tuOokJsB7LkZWen2p",
 					"name": "Magical Style Familiarity: The Onyx Path",
+					"reference": "TMS20",
 					"base_points": 1,
 					"calc": {
 						"points": 1
@@ -328,7 +329,7 @@
 								"path": "Thaumatology/Thaumatology - Magical Styles Traits.adq",
 								"id": "tTTtkm9B4hYSfmDCx"
 							},
-							"name": "Standard Operating Procedure  (Magical Lawyer)",
+							"name": "Standard Operating Procedure (Magical Lawyer)",
 							"reference": "TMS32",
 							"reference_highlight": "Magical Lawyer",
 							"local_notes": "Always use airtight wording with spells that require it",
@@ -503,7 +504,7 @@
 							"id": "tmhcUq9Fz4aeH1v8p",
 							"name": "Scroll-Reading (@Language@)",
 							"reference": "TMS30",
-							"local_notes": "Can read and speak magical words of seleted language",
+							"local_notes": "Can read and speak magical words of selected language",
 							"tags": [
 								"Magic Perk",
 								"Supernatural"
@@ -7805,6 +7806,7 @@
 				{
 					"id": "psUKb3z5ASuLOVXi_",
 					"name": "Glimpse of Hell (Onyx Path 5)",
+					"reference": "TMS36",
 					"local_notes": "Secret Spell. Fright Check -5 (no helping advantages!) upon non-resistance.",
 					"tags": [
 						"Necromancy",
@@ -7814,7 +7816,7 @@
 					"college": [
 						"Necromancy"
 					],
-					"power_source": "Arkan",
+					"power_source": "Arcane",
 					"spell_class": "Regular",
 					"resist": "Will-2",
 					"casting_cost": "4",
@@ -7830,10 +7832,6 @@
 								"name": {
 									"compare": "is",
 									"qualifier": "Secret Spell (Glimpse of Hell)"
-								},
-								"level": {
-									"compare": "at_least",
-									"qualifier": 1
 								}
 							},
 							{
@@ -9421,20 +9419,20 @@
 				{
 					"id": "pEpslG9MVVUhLtigE",
 					"name": "Annihilation (Onyx Path 6)",
-					"reference": "ThMS:36",
+					"reference": "TMS36",
 					"local_notes": "Secret spell. Causes 1-4 d6 of damage, ignoring DR. If damage ≥ HT or HP, subject disintegrates completely.",
 					"tags": [
 						"Making & Breaking",
 						"Necromancy",
 						"Onyx Path 6"
 					],
-					"difficulty": "iq/h",
+					"difficulty": "iq/vh",
 					"college": [
 						"Making & Breaking",
 						"Necromancy"
 					],
-					"power_source": "Arkan",
-					"spell_class": "Durchschnittlich",
+					"power_source": "Arcane",
+					"spell_class": "Regular",
 					"resist": "HT",
 					"casting_cost": "6 + 2/die (max. 4)",
 					"casting_time": "3 sec",
@@ -9454,6 +9452,30 @@
 								"quantity": {
 									"compare": "at_least",
 									"qualifier": 8
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "Secret Spell (Annihilation)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
 								}
 							}
 						]
@@ -9903,22 +9925,65 @@
 				{
 					"id": "pIcWNvgqjLFgtpMP3",
 					"name": "Rift to Hell (Onyx Path 6)",
-					"reference": "ThMS:36",
+					"reference": "TMS36",
 					"local_notes": "Secret Spell. Drags subject to hell.",
 					"tags": [
 						"Necromancy",
 						"Onyx Path 6"
 					],
-					"difficulty": "iq/h",
+					"difficulty": "iq/vh",
 					"college": [
 						"Necromancy"
 					],
-					"power_source": "Arkan",
+					"power_source": "Arcane",
 					"spell_class": "Regular",
 					"resist": "Will",
 					"casting_cost": "12",
 					"casting_time": "3 sec",
 					"duration": "Permanent",
+					"prereqs": {
+						"type": "prereq_list",
+						"all": true,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "Secret Spell (Rift to Hell)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "tag",
+								"has": true,
+								"qualifier": {
+									"compare": "contains",
+									"qualifier": "Onyx Path 5"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 8
+								}
+							}
+						]
+					},
 					"points": 1
 				},
 				{
