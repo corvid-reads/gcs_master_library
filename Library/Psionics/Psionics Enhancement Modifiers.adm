@@ -47,6 +47,13 @@
 			"reference": "PSI21",
 			"cost_adj": "50%",
 			"levels": 1
+		},
+		{
+			"id": "m9jzQFNa_Kl8-L6GS",
+			"name": "Decreased Immunity 0",
+			"reference": "PSI21",
+			"local_notes": "Other effects of the same level: @New Effects@",
+			"cost_adj": "+20%"
 		}
 	]
 }

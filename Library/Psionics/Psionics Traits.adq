@@ -577,6 +577,18 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Intimidation against someone with psionic abilities",
+									"amount": 2
+								},
+								{
+									"type": "conditional_modifier",
+									"situation": "to Interrogation against someone with psionic abilities",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -603,7 +615,7 @@
 									"id": "mQ22dV1-Jv4TlYdJq",
 									"name": "Interruption_2",
 									"local_notes": "Any brief touch will suffice.",
-									"cost_adj": "35",
+									"cost_adj": "+25",
 									"disabled": true
 								},
 								{
@@ -611,7 +623,7 @@
 									"name": "Interruption_3",
 									"reference": "BX550",
 									"local_notes": "You can interrupt a connection at a distance.  Use range penalties p. B550",
-									"cost_adj": "50",
+									"cost_adj": "+45",
 									"disabled": true
 								},
 								{
@@ -630,7 +642,7 @@
 						{
 							"id": "t8fglgoSL-CIymflH",
 							"name": "Interruption (Have Cancellation)",
-							"reference": "PSI24",
+							"reference": "PSI23",
 							"local_notes": "Anti-Psi ability. Interrupt a connection between a psi and his target.",
 							"tags": [
 								"Anti-Psi",
@@ -806,6 +818,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to others' psionic Danger Sense or Precognition rolls about you",
+									"amount": -1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -821,6 +840,7 @@
 								"Psionics"
 							],
 							"points_per_level": 5,
+							"max_levels": "10",
 							"features": [
 								{
 									"type": "conditional_modifier",
@@ -848,6 +868,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to mundane rolls for Detecting Psi",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -875,7 +902,7 @@
 						{
 							"id": "tWkIdDnHrE-ZUDhyg",
 							"name": "Psionic Overload",
-							"reference": "PSI23",
+							"reference": "PSI24",
 							"local_notes": "Anti-Psi ability. Overload a psi's abilities, causing them to manifest uncontrollably.",
 							"tags": [
 								"Anti-Psi",
@@ -1082,6 +1109,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to the psionic skills of any psi within 2 yards while you watch them",
+									"amount": -1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -1111,7 +1145,7 @@
 						{
 							"id": "tEDsCu_y_vpXEl2bt",
 							"name": "True Sight (Anti-Psi)",
-							"reference": "PSI23",
+							"reference": "PSI25",
 							"local_notes": "Anti-Psi ability. Can see through psionic illusions.",
 							"tags": [
 								"Anti-Psi",
@@ -1120,6 +1154,7 @@
 							],
 							"base_points": 11,
 							"points_per_level": 5,
+							"max_levels": "2",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -1558,9 +1593,9 @@
 									"cost_adj": "-10%"
 								}
 							],
-							"base_points": 10,
+							"base_points": 20,
 							"calc": {
-								"points": 8
+								"points": 16
 							}
 						},
 						{
@@ -1642,7 +1677,7 @@
 						}
 					],
 					"calc": {
-						"points": 49
+						"points": 57
 					}
 				},
 				{
@@ -1695,6 +1730,7 @@
 							],
 							"base_points": 30,
 							"points_per_level": 2,
+							"max_levels": "8",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -2406,6 +2442,7 @@
 						{
 							"id": "tGg2X3mbY68hUg9Q-",
 							"name": "Dream Control Talent",
+							"reference": "PSI73",
 							"tags": [
 								"Dream Control",
 								"Mental",
@@ -2514,6 +2551,7 @@
 								{
 									"id": "my8m490F_PtfETy5d",
 									"name": "Reshape Dream_1",
+									"cost_adj": "+7",
 									"disabled": true
 								},
 								{
@@ -2696,7 +2734,7 @@
 								{
 									"id": "tCysIXbu7MWSrHE-a",
 									"name": "Netrunning",
-									"reference": "PSI30",
+									"reference": "PSI31",
 									"local_notes": "Cyberpsi ability. You can project into and take over computer systems.  ",
 									"tags": [
 										"Cyberpsi",
@@ -2813,7 +2851,7 @@
 											"name": "Remote Control_4",
 											"reference": "B241",
 											"local_notes": "Data access at range using long-distance modifiers on p. B241",
-											"cost_adj": "40",
+											"cost_adj": "+45",
 											"disabled": true
 										}
 									],
@@ -2962,6 +3000,7 @@
 									],
 									"base_points": 4,
 									"points_per_level": 4,
+									"max_levels": "2",
 									"can_level": true,
 									"levels": 1,
 									"calc": {
@@ -2990,6 +3029,7 @@
 								{
 									"id": "tNo2MsSZ1oFuqUOeU",
 									"name": "Static Control",
+									"reference": "PSI35",
 									"local_notes": "Manipulate static electricity within <script>if(entity.exists) {$will} else {\"will-based\"}</script> ft",
 									"base_points": 1,
 									"calc": {
@@ -3014,7 +3054,7 @@
 											"id": "Wu9q1bhLJpk4K9FTT",
 											"sv": 1,
 											"damage": {
-												"type": "",
+												"type": "burn",
 												"base_leveled": "1d"
 											},
 											"usage": "Lightning",
@@ -3023,8 +3063,8 @@
 											"rate_of_fire": "1",
 											"defaults": [
 												{
-													"type": "dx",
-													"modifier": -4
+													"type": "iq",
+													"modifier": -6
 												},
 												{
 													"type": "skill",
@@ -3035,7 +3075,7 @@
 												}
 											],
 											"calc": {
-												"damage": "1d per level"
+												"damage": "1d per level  burn"
 											}
 										}
 									],
@@ -3634,6 +3674,13 @@
 								"Remote Senses"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Gambling in card games",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -3767,6 +3814,13 @@
 										"Psionics"
 									],
 									"base_points": 1,
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to Driving, Running or Fast-Draw when it's about who starts first",
+											"amount": 1
+										}
+									],
 									"calc": {
 										"points": 1
 									}
@@ -3784,6 +3838,7 @@
 									],
 									"base_points": 13,
 									"points_per_level": 5,
+									"max_levels": "13",
 									"can_level": true,
 									"levels": 1,
 									"calc": {
@@ -4655,6 +4710,7 @@
 							],
 							"base_points": -10,
 							"points_per_level": 25,
+							"max_levels": "2",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -4860,7 +4916,7 @@
 								},
 								{
 									"id": "mzCOocuUd3pqsoXfp",
-									"name": "Psychic Hunches_4",
+									"name": "Spirit Communication_4",
 									"local_notes": "Others can see the spirits you're speaking with.",
 									"cost_adj": "28",
 									"disabled": true
@@ -4882,6 +4938,7 @@
 							],
 							"base_points": 11,
 							"points_per_level": 4,
+							"max_levels": "2",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -4916,6 +4973,7 @@
 							],
 							"base_points": 6,
 							"points_per_level": 4,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -4994,6 +5052,7 @@
 							],
 							"base_points": 20,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -5013,6 +5072,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from long-time neighbors and coworkers (over six months)",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -5043,6 +5109,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Gambling in games of pure chance",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -5274,7 +5347,7 @@
 							"modifiers": [
 								{
 									"id": "m60396mQ1c5TRHGYh",
-									"name": "Astral Projection",
+									"name": "Probability Alteration",
 									"cost_adj": "-10%"
 								}
 							],
@@ -5294,6 +5367,7 @@
 								"Psionics"
 							],
 							"points_per_level": 12,
+							"max_levels": "4",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -5313,6 +5387,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to notice poor merchandise",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -5533,6 +5614,7 @@
 							],
 							"base_points": 13,
 							"points_per_level": 2,
+							"max_levels": "8",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -5735,9 +5817,9 @@
 									"cost_adj": "-10%"
 								}
 							],
-							"base_points": 3,
+							"base_points": 5,
 							"calc": {
-								"points": 3
+								"points": 5
 							}
 						},
 						{
@@ -5958,9 +6040,9 @@
 									"cost_adj": "-10%"
 								}
 							],
-							"base_points": 15,
+							"base_points": 5,
 							"calc": {
-								"points": 14
+								"points": 5
 							}
 						},
 						{
@@ -6163,6 +6245,27 @@
 							}
 						},
 						{
+							"id": "tlNgXx8U7sPKdvt5I",
+							"name": "Recovery",
+							"reference": "PSI49",
+							"tags": [
+								"Mental",
+								"Psionics",
+								"Psychic Healing"
+							],
+							"modifiers": [
+								{
+									"id": "mLrmWru1wTWkq4Yx2",
+									"name": "Psychic Healing",
+									"cost_adj": "-10%"
+								}
+							],
+							"base_points": 10,
+							"calc": {
+								"points": 9
+							}
+						},
+						{
 							"id": "tbLgjWpcY8U3stwAG",
 							"name": "Regeneration",
 							"reference": "PSI49",
@@ -6277,13 +6380,20 @@
 								"Psychic Healing"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to self-control rolls and to recover from stun for someone you're touching",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
 						}
 					],
 					"calc": {
-						"points": 225
+						"points": 227
 					}
 				},
 				{
@@ -6358,6 +6468,7 @@
 							],
 							"base_points": 22,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6370,20 +6481,45 @@
 							"id": "t70Lv8Adpe0ZT-gXi",
 							"name": "Drain Emotion",
 							"reference": "PSI50",
-							"local_notes": "Psychic vampirism ability. Reduce someone's HT.",
+							"local_notes": "Psychic vampirism ability. Rob someone of their emotions.",
 							"tags": [
 								"Mental",
 								"Psionics",
 								"Psychic Vampirism"
 							],
-							"base_points": 5,
-							"points_per_level": 5,
-							"can_level": true,
-							"levels": 1,
+							"modifiers": [
+								{
+									"id": "mhUvder267kdT3Dl5",
+									"name": "Drain Emotion_1",
+									"local_notes": "Skin-to-skin contact",
+									"cost_adj": "+10",
+									"disabled": true
+								},
+								{
+									"id": "mNHcF88Jmzu_d7fCC",
+									"name": "Drain Emotion_2",
+									"local_notes": "Any touch will suffice",
+									"cost_adj": "+15",
+									"disabled": true
+								},
+								{
+									"id": "m1eNKTy4Ed6tXA_1u",
+									"name": "Drain Emotion_3",
+									"local_notes": "Drain emotion at range; -1 penalty/yard distance",
+									"cost_adj": "+25",
+									"disabled": true
+								},
+								{
+									"id": "m4jTAZ4-H6_qX9ZaN",
+									"name": "Drain Emotion_4",
+									"reference": "BX550",
+									"local_notes": "Use range penalties p. B550",
+									"cost_adj": "+30",
+									"disabled": true
+								}
+							],
 							"calc": {
-								"points": 10,
-								"level": 1,
-								"current_level": 1
+								"points": 0
 							}
 						},
 						{
@@ -6398,6 +6534,7 @@
 							],
 							"base_points": 22,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6418,6 +6555,7 @@
 							],
 							"base_points": 22,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6438,6 +6576,7 @@
 							],
 							"base_points": 22,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6457,6 +6596,13 @@
 								"Psychic Vampirism"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to HT rolls when somebody else uses psi within 2 yards",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -6784,6 +6930,7 @@
 									"name": "Steal Dreams_4",
 									"reference": "BX550",
 									"local_notes": "Use range penalties p. B550",
+									"cost_adj": "+48",
 									"disabled": true
 								},
 								{
@@ -6834,13 +6981,14 @@
 								{
 									"id": "mhgZqF09mZrNNsUcp",
 									"name": "Steal Energy_4",
+									"local_notes": "4 seconds",
 									"cost_adj": "39",
 									"disabled": true
 								},
 								{
 									"id": "mHPxoUgu12MBFs58E",
 									"name": "Steal Energy_5",
-									"local_notes": "4 seconds",
+									"local_notes": "2 seconds",
 									"cost_adj": "42",
 									"disabled": true
 								},
@@ -6930,6 +7078,7 @@
 							],
 							"base_points": 45,
 							"points_per_level": 10,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6940,7 +7089,7 @@
 						}
 					],
 					"calc": {
-						"points": 230
+						"points": 220
 					}
 				},
 				{
@@ -6963,6 +7112,13 @@
 								"Psychokinesis"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to resist gas attacks you see coming",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -7052,6 +7208,13 @@
 								"Psychokinesis"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Climbing and ST rolls against falling",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -7554,6 +7717,13 @@
 								"Psychokinesis"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to HT rolls against breakage for a melee weapon in your hands",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -7576,14 +7746,6 @@
 								}
 							],
 							"points_per_level": 10,
-							"features": [
-								{
-									"type": "attribute_bonus",
-									"attribute": "st",
-									"amount": 1,
-									"per_level": true
-								}
-							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -7800,10 +7962,6 @@
 													"name": {
 														"compare": "is",
 														"qualifier": "Flat Edge"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "TK Bullet"
 													}
 												}
 											],
@@ -7837,11 +7995,7 @@
 													"type": "skill",
 													"name": {
 														"compare": "is",
-														"qualifier": "Flat Edge"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "TK Bullet"
+														"qualifier": "Sharp Edge"
 													}
 												}
 											],
@@ -7875,10 +8029,6 @@
 													"name": {
 														"compare": "is",
 														"qualifier": "Rapid Fire"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "TK Bullet"
 													}
 												}
 											],
@@ -7912,10 +8062,6 @@
 													"name": {
 														"compare": "is",
 														"qualifier": "Silencer"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "TK Bullet"
 													}
 												}
 											],
@@ -7949,7 +8095,7 @@
 											"id": "W2biOmXLwGbRM3S7z",
 											"sv": 1,
 											"damage": {
-												"type": "pi/level",
+												"type": "cr",
 												"base_leveled": "1"
 											},
 											"usage": "Gaze",
@@ -7957,31 +8103,19 @@
 											"recoil": "1",
 											"defaults": [
 												{
-													"type": "dx",
-													"modifier": -4
+													"type": "iq",
+													"modifier": -6
 												},
 												{
 													"type": "skill",
 													"name": {
 														"compare": "is",
-														"qualifier": "Innate Attack"
-													},
-													"modifier": -2
-												},
-												{
-													"type": "skill",
-													"name": {
-														"compare": "is",
-														"qualifier": "Innate Attack"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "Gaze"
+														"qualifier": "TK Crush"
 													}
 												}
 											],
 											"calc": {
-												"damage": "1 per level  pi/level"
+												"damage": "1 per level  cr"
 											}
 										}
 									],
@@ -8140,14 +8274,6 @@
 								}
 							],
 							"points_per_level": 1,
-							"features": [
-								{
-									"type": "attribute_bonus",
-									"attribute": "st",
-									"amount": 1,
-									"per_level": true
-								}
-							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -8205,14 +8331,6 @@
 								}
 							],
 							"base_points": 20,
-							"features": [
-								{
-									"type": "attribute_bonus",
-									"attribute": "st",
-									"amount": 1,
-									"per_level": true
-								}
-							],
 							"calc": {
 								"points": 18
 							}
@@ -8235,14 +8353,6 @@
 								}
 							],
 							"base_points": 15,
-							"features": [
-								{
-									"type": "attribute_bonus",
-									"attribute": "st",
-									"amount": 1,
-									"per_level": true
-								}
-							],
 							"calc": {
 								"points": 14
 							}
@@ -8339,6 +8449,7 @@
 						{
 							"id": "tDASF3HeYnJJc_iUH",
 							"name": "Psychometabolism Talent",
+							"reference": "PSI75",
 							"tags": [
 								"Mental",
 								"Power",
@@ -8600,7 +8711,7 @@
 									"id": "t6KaDenNI5G5lLm_U",
 									"name": "Telesend",
 									"reference": "PSI60",
-									"local_notes": "Communication ability. You can read project your thoughts into another's mind. ",
+									"local_notes": "Communication ability. You can project your thoughts into another's mind.",
 									"tags": [
 										"Communication",
 										"Mental",
@@ -9215,8 +9326,8 @@
 										{
 											"id": "mL2Y-wGx-Xj8UU8Rc",
 											"name": "Suggestion_5",
-											"reference": "B241",
-											"local_notes": "Use long-distance modifiers p. B241",
+											"reference": "BX550",
+											"local_notes": "Use range penalties p. B550",
 											"cost_adj": "50",
 											"disabled": true
 										},
@@ -9253,6 +9364,7 @@
 									],
 									"base_points": 15,
 									"points_per_level": 15,
+									"max_levels": "5",
 									"can_level": true,
 									"levels": 1,
 									"calc": {
@@ -9294,6 +9406,13 @@
 								"Telepathy"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to understand Broken languages or be understood in them, and to Gesture defaults",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -9576,7 +9695,7 @@
 										{
 											"id": "m5vmV4tDqjHlYX8VL",
 											"name": "Mental Stab_3",
-											"local_notes": "Mental Blow at range; -1 penalty/yard distance",
+											"local_notes": "Mental Stab at range; -1 penalty/yard distance",
 											"cost_adj": "52",
 											"disabled": true
 										},
@@ -9692,8 +9811,9 @@
 									"cost_adj": "-10%"
 								}
 							],
+							"base_points": 5,
 							"calc": {
-								"points": 0
+								"points": 5
 							}
 						},
 						{
@@ -9723,7 +9843,8 @@
 										{
 											"type": "conditional_modifier",
 											"situation": "to Stealth against subject who fails to resist Mind Clouding, double if standing still",
-											"amount": 2
+											"amount": 2,
+											"per_level": true
 										}
 									],
 									"can_level": true,
@@ -9911,6 +10032,13 @@
 								"Telepathy"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to defend against a foe you're using Telereceive on",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -10159,7 +10287,7 @@
 						}
 					],
 					"calc": {
-						"points": 86
+						"points": 91
 					}
 				},
 				{
@@ -10312,6 +10440,13 @@
 								"Teleportation"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Filch, Pickpocket or Sleight of Hand with one small object",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -10443,6 +10578,13 @@
 								"Teleportation"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to resist being teleported",
+									"amount": 3
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -10529,7 +10671,7 @@
 								{
 									"id": "mBYnIb4VGpkZ_gxsW",
 									"name": "Portersense_4",
-									"local_notes": "Passively know the direction and distance to the teleportation activity. ",
+									"local_notes": "You know the direction, distance and ability of the teleportation activity.",
 									"cost_adj": "16",
 									"disabled": true
 								}
@@ -10805,6 +10947,13 @@
 								"Teleportation"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to catch something",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -10816,7 +10965,7 @@
 				}
 			],
 			"calc": {
-				"points": 1615
+				"points": 1620
 			}
 		},
 		{

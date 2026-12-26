@@ -21,6 +21,12 @@
 						"Psionics"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -51,6 +57,12 @@
 						"Psionics"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -454,7 +466,7 @@
 				{
 					"id": "snb6_SmAjlIxUyn5e",
 					"name": "Psionic Resistance",
-					"reference": "PSI23",
+					"reference": "PSI26",
 					"tags": [
 						"Anti-Psi",
 						"PsionicSkill:Anti-Psi",
@@ -780,10 +792,10 @@
 						"PsionicSkill:Astral Projection",
 						"Psionics"
 					],
-					"difficulty": "will/h",
+					"difficulty": "dx/h",
 					"defaults": [
 						{
-							"type": "will",
+							"type": "dx",
 							"modifier": -6
 						}
 					],
@@ -1158,6 +1170,12 @@
 						"Psionics"
 					],
 					"difficulty": "will/h",
+					"defaults": [
+						{
+							"type": "will",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -1230,6 +1248,12 @@
 						"Psionics"
 					],
 					"difficulty": "will/h",
+					"defaults": [
+						{
+							"type": "will",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -1266,6 +1290,12 @@
 						"Psionics"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -1275,7 +1305,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "Dream Control"
+									"qualifier": "Dream Projection"
 								},
 								"notes": {
 									"compare": "contains",
@@ -1338,6 +1368,12 @@
 						"Psionics"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -1586,7 +1622,7 @@
 						{
 							"id": "ske6DZ4vcbaU6rT3x",
 							"name": "Remote Control",
-							"reference": "PSI31",
+							"reference": "PSI32",
 							"tags": [
 								"Cyberpsi",
 								"Ergokinesis",
@@ -1956,7 +1992,7 @@
 									"compare": "is",
 									"qualifier": "Radar Sense"
 								},
-								"modifier": -5
+								"modifier": -8
 							},
 							"limit": 0,
 							"points": 2
@@ -2467,7 +2503,7 @@
 						{
 							"id": "qw8yamP6MO4PwvyHI",
 							"name": "Reactive Use",
-							"reference": "PSI36",
+							"reference": "PSI37",
 							"tags": [
 								"Ergokinesis",
 								"Photokinesis",
@@ -2917,7 +2953,7 @@
 						{
 							"id": "sXJs-z3dp02PfeZ1j",
 							"name": "Visions",
-							"reference": "PSI37",
+							"reference": "PSI39",
 							"tags": [
 								"Divination",
 								"ESP",
@@ -3030,12 +3066,12 @@
 						},
 						"modifier": -5
 					},
-					"limit": -2,
+					"limit": 0,
 					"points": 2
 				},
 				{
 					"id": "sh2FvdF3A7mWNMpAF",
-					"name": "Illuminated",
+					"name": "Illumination",
 					"reference": "PSI43",
 					"tags": [
 						"Divination",
@@ -3108,9 +3144,10 @@
 						"name": {
 							"compare": "is",
 							"qualifier": "Psi Sense"
-						}
+						},
+						"modifier": -5
 					},
-					"limit": -5,
+					"limit": 0,
 					"points": 2
 				},
 				{
@@ -3786,7 +3823,7 @@
 		{
 			"id": "q5xw97IZnOJUgYN0x",
 			"name": "Lethal Attack",
-			"reference": "PSI31",
+			"reference": "PSI76",
 			"tags": [
 				"Cinematic",
 				"Psionics",
@@ -3807,7 +3844,7 @@
 		{
 			"id": "qSGYzLM10TTI5S4EA",
 			"name": "Omnicast",
-			"reference": "PSI31",
+			"reference": "PSI76",
 			"tags": [
 				"Cinematic",
 				"Psionics",
@@ -3828,7 +3865,7 @@
 		{
 			"id": "q5f1m3l0PSnWxHfRo",
 			"name": "Permanent Effect",
-			"reference": "PSI31",
+			"reference": "PSI76",
 			"tags": [
 				"Cinematic",
 				"Psionics",
@@ -3909,6 +3946,7 @@
 						},
 						"modifier": -10
 					},
+					"limit": 0,
 					"points": 2
 				},
 				{
@@ -4380,7 +4418,7 @@
 				{
 					"id": "q9OUpW0ELamU-ebcU",
 					"name": "Delayed Effect",
-					"reference": "PSI47",
+					"reference": "PSI48",
 					"tags": [
 						"Psionics",
 						"Psychic Healing",
@@ -4494,7 +4532,7 @@
 				{
 					"id": "svLxY--EpVISWEVlO",
 					"name": "Life Extension",
-					"reference": "PSI46",
+					"reference": "PSI48",
 					"tags": [
 						"PsionicSkill:Psychic Healing",
 						"Psionics",
@@ -4557,10 +4595,10 @@
 						"Psionics",
 						"Psychic Healing"
 					],
-					"difficulty": "iq/h",
+					"difficulty": "ht/h",
 					"defaults": [
 						{
-							"type": "iq",
+							"type": "ht",
 							"modifier": -6
 						}
 					],
@@ -4965,9 +5003,9 @@
 									"compare": "is",
 									"qualifier": "Drain Emotion"
 								},
-								"level": {
-									"compare": "at_least",
-									"qualifier": 1
+								"notes": {
+									"compare": "contains",
+									"qualifier": "_"
 								}
 							}
 						]
@@ -5169,7 +5207,7 @@
 				{
 					"id": "qGkYcXA5QIyNL6RqT",
 					"name": "Far Theft",
-					"reference": "PSI50",
+					"reference": "PSI51",
 					"tags": [
 						"Psionics",
 						"Psychic Vampirism",
@@ -5927,7 +5965,7 @@
 						{
 							"id": "q3gwQnBeQ6ZsBvsv0",
 							"name": "Silencer",
-							"reference": "PSI53",
+							"reference": "PSI54",
 							"tags": [
 								"Psionics",
 								"Psychokinesis",
@@ -6159,6 +6197,12 @@
 						"Psychometabolism"
 					],
 					"difficulty": "ht/h",
+					"defaults": [
+						{
+							"type": "ht",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -6210,6 +6254,12 @@
 						"Psychometabolism"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -6244,7 +6294,7 @@
 						"type": "skill",
 						"name": {
 							"compare": "is",
-							"qualifier": "Projected Sense"
+							"qualifier": "Projected Senses"
 						},
 						"modifier": -4
 					},
@@ -6438,7 +6488,7 @@
 						},
 						{
 							"id": "qeuR3ta-nr3Rj7Uq0",
-							"name": "Full Communication",
+							"name": "Full Communion",
 							"reference": "PSI60",
 							"tags": [
 								"Communication",
@@ -7121,7 +7171,7 @@
 						},
 						{
 							"id": "qeWillZNu_FOMea6v",
-							"name": "Psychosmatic",
+							"name": "Psychosomatic",
 							"reference": "PSI63",
 							"tags": [
 								"Control",
@@ -7656,7 +7706,7 @@
 						{
 							"id": "sKHznryi7EAmn9StU",
 							"name": "Sleep",
-							"reference": "PSI65",
+							"reference": "PSI66",
 							"tags": [
 								"Offense",
 								"PsionicSkill:Offense",
@@ -7749,6 +7799,28 @@
 							"points": 2
 						},
 						{
+							"id": "qV4l3P-6z7LrzFHt_",
+							"name": "Exclusion",
+							"reference": "PSI41",
+							"tags": [
+								"Psionics",
+								"Sense and Defense",
+								"Technique",
+								"Telepathy"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Telepathy Sense"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
 							"id": "qe__sLjihwUcMBHNZ",
 							"name": "Expansion",
 							"reference": "PSI67",
@@ -7766,6 +7838,28 @@
 									"qualifier": "Mind Shield"
 								},
 								"modifier": -6
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
+							"id": "qVIPrCGfh4Lh_jXuC",
+							"name": "Increased Range",
+							"reference": "PSI41",
+							"tags": [
+								"Psionics",
+								"Sense and Defense",
+								"Technique",
+								"Telepathy"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Telepathy Sense"
+								},
+								"modifier": -5
 							},
 							"limit": 0,
 							"points": 2
@@ -7845,6 +7939,28 @@
 								]
 							},
 							"points": 1
+						},
+						{
+							"id": "q_Iv29DIWA75xxOdX",
+							"name": "Mind Trap",
+							"reference": "PSI67",
+							"tags": [
+								"Psionics",
+								"Sense and Defense",
+								"Technique",
+								"Telepathy"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Mind Shield"
+								},
+								"modifier": -5
+							},
+							"limit": 0,
+							"points": 2
 						},
 						{
 							"id": "qYB8L5oqBrxnOaZJA",
@@ -8178,7 +8294,7 @@
 						"Psionics",
 						"Teleportation"
 					],
-					"difficulty": "iq/h",
+					"difficulty": "will/h",
 					"defaults": [
 						{
 							"type": "will",
