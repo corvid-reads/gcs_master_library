@@ -43,6 +43,26 @@
 			"points": 2
 		},
 		{
+			"id": "qmSV5CxAyvkxtSyLy",
+			"name": "Alkahest",
+			"reference": "M220",
+			"local_notes": "$250; 4 Weeks",
+			"tags": [
+				"Alchemy: Exotic Preparations"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Alchemy"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
 			"id": "qvKaTQCbU457_xlqC",
 			"name": "Attractiveness",
 			"reference": "M216",
@@ -978,6 +998,26 @@
 					"qualifier": "Alchemy"
 				},
 				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q2YFTeQ8nZ6uBtjsG",
+			"name": "Philosophers' Stone",
+			"reference": "M221",
+			"local_notes": "$9,000; 52 Weeks",
+			"tags": [
+				"Alchemy: Exotic Preparations"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Alchemy"
+				},
+				"modifier": -8
 			},
 			"limit": 0,
 			"points": 2
