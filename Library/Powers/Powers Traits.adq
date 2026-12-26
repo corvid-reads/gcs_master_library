@@ -2095,6 +2095,7 @@
 					"id": "mNWbHJnclMLUvV6Ne",
 					"name": "Power Modifier",
 					"reference": "P28",
+					"reference_highlight": "Spirit -25%",
 					"local_notes": "Spirit",
 					"cost_adj": "-25%",
 					"disabled": true
@@ -3731,6 +3732,7 @@
 					"id": "myyoz8DsvjSbXp6ea",
 					"name": "Power Modifier",
 					"reference": "P28",
+					"reference_highlight": "Psionic -10%",
 					"local_notes": "Psionic",
 					"cost_adj": "-10%",
 					"disabled": true
