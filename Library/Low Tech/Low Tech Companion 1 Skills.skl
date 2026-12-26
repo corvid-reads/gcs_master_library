@@ -1,0 +1,2756 @@
+{
+	"file_type": "skill_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "skV-EpzaEmwNOY0d1",
+			"name": "Expert Skill",
+			"reference": "LTC1:29",
+			"local_notes": "Facts learned in verse. Can replace Research to find a simple one",
+			"tags": [
+				"Knowledge",
+				"Scholarly"
+			],
+			"specialization": "Bardic Lore",
+			"difficulty": "iq/h",
+			"points": 1
+		},
+		{
+			"id": "s-2LUhZvYejUJxVDj",
+			"name": "Hobby Skill",
+			"reference": "LTC1:17",
+			"local_notes": "Also defaults to HT-based Musical Instrument (Horn, Recorder, Serpent, or Trombone)-3",
+			"tags": [
+				"Knowledge"
+			],
+			"specialization": "Whistling",
+			"difficulty": "ht/e",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Singing"
+					},
+					"modifier": -5
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sJ_4IQqnUwFM1w5t7",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Bagpipe",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Double Reed"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Flute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Recorder"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Serpent"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Single Reed"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "s8Wl4h2LzalAZU_A0",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "A set of large bells",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Bell",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Large Concussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Percussion"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "s0tVJYbj-d-amCrdu",
+			"name": "Musical Instrument",
+			"reference": "LTC1:19",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Bullroarer",
+			"difficulty": "iq/a",
+			"points": 1
+		},
+		{
+			"id": "sJuLlZ9tenVCPChq3",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Didgeridoo",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Horn"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Serpent"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Trombone"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "swOrzNRjYaMqvSXeV",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"local_notes": "Bassoon, oboe, shawm",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Double Reed",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Recorder"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Single Reed"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bagpipe"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Flute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Serpent"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sPBPFLM7QU4_yINE0",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Dulcimer",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tuned Percussion"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Keyboard"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fiddle"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Guitar"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rebab"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "suZ9NWmnMCYV3Jt0D",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Viol, violin, both bowed",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Fiddle",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rebab"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Guitar"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sq3dGOOwwIWBSQEqN",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"local_notes": "Fife, flute, shakuhachi",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Flute",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Panpipes"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bagpipe"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Double Reed"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Recorder"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Serpent"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Single Reed"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sC0pB5R_57rOg4iSM",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Balalaika, banjo, guitar, shamisen, plucked violin or double bass",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Guitar",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fiddle"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lute"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rebab"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sxbj1q1IGLp21U-E0",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Harp, kora",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Harp",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Keyboard"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fiddle"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Guitar"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rebab"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "s4yGXbKztuQLrNPJ5",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"local_notes": "Bugle, conch, hunting horn, trumpet",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Horn",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Serpent"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Trombone"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Didgeridoo"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "s4KiDgTc0Bwox4qdT",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Hurdy-Gurdy",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Keyboard"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "si62GA5DZnH0PYxJ0",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Jew's Harp",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Singing"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "s_JyeyhQJrPsMqTS_",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Clavichord, harpsichord, organ, virginal",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Keyboard",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -5
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "swEsILKylbZjOW9SB",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Cymbals. Also defaults to IQ-based Small Concussion-3",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Large Concussion",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bell"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rattle"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Scraper"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Drum"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "siz73F7Dia_Bro80S",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Kora, lute, mandolin, oud, sitar",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Lute",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Guitar"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fiddle"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rebab"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "slYC4XThSNyDY7m5c",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Lyre",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fiddle"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Guitar"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rebab"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sfH2443MIrTcu1Yne",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Kalimba, mbira",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Mbira",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Keyboard"
+					},
+					"modifier": -5
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sCeUyRcpKx1TNraep",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Panpipes",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Flute"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "s2SSTuz0x0oLUyg_Q",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Crwth",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Psaltery",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fiddle"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Keyboard"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rebab"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Guitar"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sdT5a8UoJ-RgXYM-E",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Hand bell, maracas, sistrum, shaken tambourine. Also defaults to IQ-based Small Concussion-3",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Rattle",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Large Concussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Scraper"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Drum"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sMBePCFdgoCE6l9sr",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Rebab, viola da gamba, violoncello, double bass, all bowed",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Rebab",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fiddle"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Guitar"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Zither"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sTDhke3wv97jVvpoC",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Recorder",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Double Reed"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Single Reed"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bagpipe"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Flute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Serpent"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sAwPvNuYOBKaffELJ",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"local_notes": "All untuned drums and idiophones, if the GM allows it as one specialty",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Rhythm Instruments",
+			"difficulty": "iq/h",
+			"points": 1
+		},
+		{
+			"id": "s2mL2Eqqcm_G7UFfC",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Washboard. Also defaults to IQ-based Small Concussion-4",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Scraper",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Large Concussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rattle"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Drum"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sVOMMH1nUan4cV_Uz",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"local_notes": "Ophicleide, serpent",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Serpent",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Horn"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Trombone"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bagpipe"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Didgeridoo"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Double Reed"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Flute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Recorder"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Single Reed"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "supLX3cAbHbRmfh7Z",
+			"name": "Musical Instrument",
+			"reference": "LTC1:17",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Sheng",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Panpipes"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bagpipe"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sC9DXHVCjuu-gL4Md",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Clarinet, hornpipe",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Single Reed",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Double Reed"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Recorder"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bagpipe"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Flute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Serpent"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sNjeHX9LXAdCHiuIP",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Castanets, zils. Also defaults to DX-based Large Concussion-3, Rattle-3, Scraper-4, Untuned Drum-4 and Untuned Percussion-4",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Small Concussion",
+			"difficulty": "dx/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Dancing"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sk5TLsQf1ZPpfJict",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Sackbut, trombone",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Trombone",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Horn"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Serpent"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Didgeridoo"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "smpCYUD7NqdOUjOAc",
+			"name": "Musical Instrument",
+			"reference": "LTC1:19",
+			"local_notes": "Bongos, tabla, timpani",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Tuned Drum",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Drum"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Percussion"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sG_JKXIsvkieHV_MU",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Bell lyre, chimes, xylophone",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Tuned Percussion",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bell"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Keyboard"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Mbira"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sxAIlYLdU0Q52KaAA",
+			"name": "Musical Instrument",
+			"reference": "LTC1:19",
+			"local_notes": "Bass drum, snare drum, struck tambourine. Also defaults to IQ-based Small Concussion-4",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Untuned Drum",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tuned Drum"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Large Concussion"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rattle"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Scraper"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sFDvzXut9j4RflDAB",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Gong, triangle, wood block. Also defaults to IQ-based Small Concussion-4",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Untuned Percussion",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Bell"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Large Concussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rattle"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Scraper"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tuned Drum"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Tuned Percussion"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Untuned Drum"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "ssM2ohGk-vwcF0vuM",
+			"name": "Musical Instrument",
+			"reference": "LTC1:18",
+			"local_notes": "Koto, zither",
+			"tags": [
+				"Arts",
+				"Entertainment"
+			],
+			"specialization": "Zither",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Harp"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lyre"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Dulcimer"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Psaltery"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Keyboard"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Fiddle"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Guitar"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Lute"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Musical Instrument"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Rebab"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "sTujCCKsxxsjVERUl",
+			"name": "Professional Skill",
+			"reference": "LTC1:34",
+			"local_notes": "If the GM allows it",
+			"tags": [
+				"Knowledge"
+			],
+			"specialization": "Scribe",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Artist"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Calligraphy"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "qiYAS3xesLJqMUqGz",
+			"name": "Sight-Reading (@Instrument@)",
+			"reference": "LTC1:19",
+			"tags": [
+				"Arts",
+				"Entertainment",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Musical Instrument"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "@Instrument@"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "ends_with",
+							"qualifier": "Read Music"
+						}
+					},
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Musical Instrument"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Instrument@"
+						}
+					}
+				]
+			},
+			"points": 2
+		},
+		{
+			"id": "qa2EqvxNlZRriutaf",
+			"name": "Sight-Reading (Singing)",
+			"reference": "LTC1:19",
+			"tags": [
+				"Arts",
+				"Entertainment",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Singing"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "ends_with",
+							"qualifier": "Read Music"
+						}
+					},
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Singing"
+						}
+					}
+				]
+			},
+			"points": 2
+		}
+	]
+}
