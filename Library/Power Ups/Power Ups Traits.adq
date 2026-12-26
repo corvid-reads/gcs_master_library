@@ -20,6 +20,7 @@
 			"id": "tEZdqelJmsl7LDkOF",
 			"name": "Weapon Bond (@Specific Weapon@)",
 			"reference": "PU2:9",
+			"reference_highlight": "Weapon Bond",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -302,6 +303,7 @@
 			"id": "terEVAN7UDAZ3C1SV",
 			"name": "Trivial Reputation (@Description@)",
 			"reference": "PU2:18",
+			"reference_highlight": "Trivial Reputation†",
 			"tags": [
 				"Perk",
 				"Social"
@@ -519,6 +521,7 @@
 			"id": "twcmw0FOzhuUK1MHr",
 			"name": "Template Adaptation (@Template@)",
 			"reference": "PU2:20",
+			"reference_highlight": "School, Style, or Template Adaptation†",
 			"tags": [
 				"Perk"
 			],
@@ -12840,6 +12843,7 @@
 			"id": "tXKuqri4GoUupaXGE",
 			"name": "Style Adaptation (@Style@)",
 			"reference": "PU2:20",
+			"reference_highlight": "School, Style, or Template Adaptation†",
 			"tags": [
 				"Perk"
 			],
@@ -13526,6 +13530,7 @@
 			"id": "tH2vAfaK_s-6yB6oV",
 			"name": "Secret Styles (@Move Name@)",
 			"reference": "PU2:7",
+			"reference_highlight": "Secret Styles",
 			"tags": [
 				"Cinematic",
 				"Perk",
@@ -13590,6 +13595,7 @@
 			"id": "tGxf6UGVebB_JeI8u",
 			"name": "School Adaptation (@School@)",
 			"reference": "PU2:20",
+			"reference_highlight": "School, Style, or Template Adaptation†",
 			"tags": [
 				"Perk"
 			],
@@ -13693,6 +13699,7 @@
 			"id": "tQTayt_ADEqAdN2-s",
 			"name": "Rule of 17 (@Skill@)",
 			"reference": "PU2:20",
+			"reference_highlight": "Rule of 17 (Skill)†‡",
 			"tags": [
 				"Perk",
 				"Supernatural"
@@ -13751,6 +13758,7 @@
 			"id": "tCZxZZAMet8dNIhNS",
 			"name": "Robust (@Sense@)",
 			"reference": "PU2:14",
+			"reference_highlight": "Robust Hearing:",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -13864,6 +13872,7 @@
 			"id": "tHCxNp51lRlY8AGDq",
 			"name": "Resistant to @Specific Poison@",
 			"reference": "PU2:14",
+			"reference_highlight": "Resistant to (Specific Poison)†",
 			"local_notes": "+3 to resist",
 			"tags": [
 				"Perk",
@@ -14082,6 +14091,7 @@
 			"id": "t7mFCcJpZBDTf1YIO",
 			"name": "Purpose (@Purpose@)",
 			"reference": "PU2:19",
+			"reference_highlight": "Purpose",
 			"tags": [
 				"Cinematic",
 				"Perk",
@@ -14994,6 +15004,7 @@
 			"id": "tF34v8-3f4uuRTJhN",
 			"name": "Neck Control (@Unarmed Striking Skill@)",
 			"reference": "PU2:6",
+			"reference_highlight": "Neck Control",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -15242,6 +15253,7 @@
 			"id": "tRw_RdzTPMnTD6fDU",
 			"name": "Magical School Familiarity (@School@)",
 			"reference": "PU2:19",
+			"reference_highlight": "Magical School Familiarity",
 			"tags": [
 				"Mental",
 				"Perk",
@@ -15371,6 +15383,7 @@
 			"id": "tTghMwO98dqct8Ckq",
 			"name": "Limited Camouflage (@Environment@)",
 			"reference": "PU2:11",
+			"reference_highlight": "Limited Camouflage†",
 			"tags": [
 				"Exotic",
 				"Perk",
@@ -15575,6 +15588,7 @@
 			"id": "t9-_7XggA4_dOC3-D",
 			"name": "Iron Body Parts (Iron Neck)",
 			"reference": "PU2:6",
+			"reference_highlight": "Iron Neck",
 			"tags": [
 				"Cinematic",
 				"Perk",
@@ -15596,6 +15610,7 @@
 			"id": "tXOkCpNAG_e5ltrJb",
 			"name": "Iron Body Parts (Iron Legs)",
 			"reference": "PU2:6",
+			"reference_highlight": "Iron Legs",
 			"tags": [
 				"Cinematic",
 				"Perk",
@@ -15617,6 +15632,7 @@
 			"id": "tqNcX0Ha_g2X60Xgj",
 			"name": "Iron Body Parts (Iron Hands)",
 			"reference": "PU2:6",
+			"reference_highlight": "Iron Hands",
 			"tags": [
 				"Cinematic",
 				"Perk",
@@ -15646,6 +15662,7 @@
 			"id": "t3mvRBsifMI2-hdL-",
 			"name": "Iron Body Parts (Iron Arms)",
 			"reference": "PU2:6",
+			"reference_highlight": "Iron Arms",
 			"tags": [
 				"Cinematic",
 				"Perk",
@@ -16148,6 +16165,7 @@
 			"id": "t5T0IyFmlYzr2o29G",
 			"name": "Hyper-Specialization (@Skill@; @Specialty@)",
 			"reference": "PU2:16",
+			"reference_highlight": "Hyper-Specialization†",
 			"local_notes": "+5 to specialty",
 			"tags": [
 				"Mental",
@@ -16451,6 +16469,7 @@
 			"id": "t-YYkw6L0fR9t_Cse",
 			"name": "Hands-Free (@Skill@)",
 			"reference": "PU2:16",
+			"reference_highlight": "Hands-Free†",
 			"tags": [
 				"Mental",
 				"Perk",
@@ -16526,6 +16545,7 @@
 			"id": "tLdoK4ipfLF46kB0x",
 			"name": "Good with @Social Group@",
 			"reference": "PU2:13",
+			"reference_highlight": "Good with (Social Group)†",
 			"tags": [
 				"Mental",
 				"Perk"
@@ -16835,6 +16855,7 @@
 			"id": "tNHLl2LiI4Gk_oMBH",
 			"name": "Focused (@Task@)",
 			"reference": "PU2:13",
+			"reference_highlight": "Focused (Task)†",
 			"tags": [
 				"Mental",
 				"Perk"
@@ -17899,6 +17920,7 @@
 			"id": "tEJygppnvGO8X84Hc",
 			"name": "Cutting-Edge Training (@Skill@)",
 			"reference": "PU2:16",
+			"reference_highlight": "Cutting-Edge Training†‡",
 			"tags": [
 				"Mental",
 				"Perk",
@@ -18391,6 +18413,7 @@
 			"id": "t9PO8-hSRQKQ1bxwX",
 			"name": "Chi Resistance (@Chi-based Effect@)",
 			"reference": "PU2:19",
+			"reference_highlight": "Chi Resistance",
 			"tags": [
 				"Cinematic",
 				"Perk",
@@ -18866,6 +18889,7 @@
 			"id": "tK3vqILU3cXoQk-0n",
 			"name": "Armorer’s Gift (@Weapon Skill@)",
 			"reference": "PU2:5",
+			"reference_highlight": "Armorer’s Gift",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -20231,6 +20255,7 @@
 			"id": "tme84Bzt4uiMhIwHp",
 			"name": "Accent (@Language@; @Region@)",
 			"reference": "PU2:12",
+			"reference_highlight": "Accent†",
 			"tags": [
 				"Mental",
 				"Perk"
