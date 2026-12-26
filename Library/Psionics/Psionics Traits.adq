@@ -3015,7 +3015,7 @@
 											"id": "Wu9q1bhLJpk4K9FTT",
 											"sv": 1,
 											"damage": {
-												"type": "",
+												"type": "burn",
 												"base_leveled": "1d"
 											},
 											"usage": "Lightning",
@@ -3024,8 +3024,8 @@
 											"rate_of_fire": "1",
 											"defaults": [
 												{
-													"type": "dx",
-													"modifier": -4
+													"type": "iq",
+													"modifier": -6
 												},
 												{
 													"type": "skill",
@@ -3036,7 +3036,7 @@
 												}
 											],
 											"calc": {
-												"damage": "1d per level"
+												"damage": "1d per level  burn"
 											}
 										}
 									],
@@ -7624,14 +7624,6 @@
 								}
 							],
 							"points_per_level": 10,
-							"features": [
-								{
-									"type": "attribute_bonus",
-									"attribute": "st",
-									"amount": 1,
-									"per_level": true
-								}
-							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -7848,10 +7840,6 @@
 													"name": {
 														"compare": "is",
 														"qualifier": "Flat Edge"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "TK Bullet"
 													}
 												}
 											],
@@ -7885,11 +7873,7 @@
 													"type": "skill",
 													"name": {
 														"compare": "is",
-														"qualifier": "Flat Edge"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "TK Bullet"
+														"qualifier": "Sharp Edge"
 													}
 												}
 											],
@@ -7923,10 +7907,6 @@
 													"name": {
 														"compare": "is",
 														"qualifier": "Rapid Fire"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "TK Bullet"
 													}
 												}
 											],
@@ -7960,10 +7940,6 @@
 													"name": {
 														"compare": "is",
 														"qualifier": "Silencer"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "TK Bullet"
 													}
 												}
 											],
@@ -7997,7 +7973,7 @@
 											"id": "W2biOmXLwGbRM3S7z",
 											"sv": 1,
 											"damage": {
-												"type": "pi/level",
+												"type": "cr",
 												"base_leveled": "1"
 											},
 											"usage": "Gaze",
@@ -8005,31 +7981,19 @@
 											"recoil": "1",
 											"defaults": [
 												{
-													"type": "dx",
-													"modifier": -4
+													"type": "iq",
+													"modifier": -6
 												},
 												{
 													"type": "skill",
 													"name": {
 														"compare": "is",
-														"qualifier": "Innate Attack"
-													},
-													"modifier": -2
-												},
-												{
-													"type": "skill",
-													"name": {
-														"compare": "is",
-														"qualifier": "Innate Attack"
-													},
-													"specialization": {
-														"compare": "is",
-														"qualifier": "Gaze"
+														"qualifier": "TK Crush"
 													}
 												}
 											],
 											"calc": {
-												"damage": "1 per level  pi/level"
+												"damage": "1 per level  cr"
 											}
 										}
 									],
@@ -8188,14 +8152,6 @@
 								}
 							],
 							"points_per_level": 1,
-							"features": [
-								{
-									"type": "attribute_bonus",
-									"attribute": "st",
-									"amount": 1,
-									"per_level": true
-								}
-							],
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -8253,14 +8209,6 @@
 								}
 							],
 							"base_points": 20,
-							"features": [
-								{
-									"type": "attribute_bonus",
-									"attribute": "st",
-									"amount": 1,
-									"per_level": true
-								}
-							],
 							"calc": {
 								"points": 18
 							}
@@ -8283,14 +8231,6 @@
 								}
 							],
 							"base_points": 15,
-							"features": [
-								{
-									"type": "attribute_bonus",
-									"attribute": "st",
-									"amount": 1,
-									"per_level": true
-								}
-							],
 							"calc": {
 								"points": 14
 							}
@@ -9772,7 +9712,8 @@
 										{
 											"type": "conditional_modifier",
 											"situation": "to Stealth against subject who fails to resist Mind Clouding, double if standing still",
-											"amount": 2
+											"amount": 2,
+											"per_level": true
 										}
 									],
 									"can_level": true,
