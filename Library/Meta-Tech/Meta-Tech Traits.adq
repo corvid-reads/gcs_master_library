@@ -6,7 +6,6 @@
 			"id": "tOaCa7tP12RBIlR3m",
 			"name": "Device Amplification (@Origin or Device@)",
 			"reference": "MT29",
-			"local_notes": "Extra effort with meta-tech gives +10% per -2 for one origin, or +20% per -2 for one device",
 			"tags": [
 				"Mental",
 				"Perk"
@@ -20,7 +19,6 @@
 			"id": "t9i7nNWWJtqx8BnJd",
 			"name": "Super Luck (Luck Bonus)",
 			"reference": "MT28",
-			"local_notes": "+1 per level to all rolls made by or for you, except self-control rolls",
 			"tags": [
 				"Advantage",
 				"Mental",

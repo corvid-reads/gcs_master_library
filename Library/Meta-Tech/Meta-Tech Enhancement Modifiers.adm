@@ -49,7 +49,6 @@
 			"id": "mHILunmwSpM39jkFL",
 			"name": "Bodkin Points",
 			"reference": "MT29",
-			"local_notes": "Impaling attack can become piercing with its armor divisor a step better",
 			"cost_adj": "+20%"
 		},
 		{
@@ -163,35 +162,35 @@
 			"id": "mcq7o7KaBKpleznlN",
 			"name": "Hotshotable",
 			"reference": "MT31",
-			"local_notes": "Malf. 16",
+			"local_notes": "Malf 16",
 			"cost_adj": "+20%"
 		},
 		{
 			"id": "mzo_hQgJ0mpvfUCV6",
 			"name": "Hotshotable",
 			"reference": "MT31",
-			"local_notes": "Malf. 15",
+			"local_notes": "Malf 15",
 			"cost_adj": "+15%"
 		},
 		{
 			"id": "mgfDyCAAF2QuqUKmW",
 			"name": "Hotshotable",
 			"reference": "MT31",
-			"local_notes": "Malf. 14",
+			"local_notes": "Malf 14",
 			"cost_adj": "+10%"
 		},
 		{
 			"id": "m_11VUbVP2vBJKacB",
 			"name": "Hotshotable",
 			"reference": "MT31",
-			"local_notes": "Malf. 13",
+			"local_notes": "Malf 13",
 			"cost_adj": "+5%"
 		},
 		{
 			"id": "m-NzTjoLcSz1VuRp6",
 			"name": "Independent",
 			"reference": "MT32",
-			"local_notes": "Weapon, 1 attack per turn per level, limited by your maneuver",
+			"local_notes": "Limited by your maneuver",
 			"cost_adj": "+100%",
 			"levels": 1
 		},
@@ -199,7 +198,7 @@
 			"id": "mgmpBc2wnywLoR0bE",
 			"name": "Independent",
 			"reference": "MT32",
-			"local_notes": "Weapon, 1 attack per turn per level, not limited by your maneuver",
+			"local_notes": "Not limited by your maneuver",
 			"cost_adj": "+300%",
 			"levels": 1
 		},
@@ -207,7 +206,7 @@
 			"id": "mPgElDhUDX_uP-whT",
 			"name": "Melee Attack",
 			"reference": "MT32",
-			"local_notes": "Usable in one or two hands, +1 damage with two",
+			"local_notes": "Usable in one or two hands",
 			"cost_adj": "+0%"
 		},
 		{
@@ -228,7 +227,6 @@
 			"id": "m-NWgmRsBpmOhai7a",
 			"name": "Melee Attack (Flexible)",
 			"reference": "MT33",
-			"local_notes": "-2 to Parry",
 			"cost_adj": "+10%",
 			"features": [
 				{
@@ -245,7 +243,6 @@
 			"id": "mz6XrO2QQrS73eFXI",
 			"name": "Melee Attack (Heavy)",
 			"reference": "MT33",
-			"local_notes": "+10% weight per level when parrying",
 			"cost_adj": "+5%",
 			"levels": 1
 		},
@@ -286,21 +283,18 @@
 			"id": "m3by9i9lZ8HlX-Zlq",
 			"name": "Muscle-Powered Range",
 			"reference": "MT33",
-			"local_notes": "Range is x1/x10 of ST",
 			"cost_adj": "+0%"
 		},
 		{
 			"id": "mE-VsOxwFm9tqfIpJ",
 			"name": "Real Time",
 			"reference": "MT33",
-			"local_notes": "Uses per game day become uses per hour of play, uses per game week become uses per session",
 			"cost_adj": "+0%"
 		},
 		{
 			"id": "mrbU2ve6jmaMy6G1U",
 			"name": "Reduced Bulk",
 			"reference": "MT30",
-			"local_notes": "Bulk is 1 better per level, 0 at best",
 			"cost_adj": "+10%",
 			"levels": 1
 		},
@@ -308,7 +302,6 @@
 			"id": "m5CRJIO0OIKcNe6ii",
 			"name": "Reduced Recoil",
 			"reference": "MT30",
-			"local_notes": "Rcl is 1 lower per level, 0 at best",
 			"cost_adj": "+20%",
 			"levels": 1
 		},

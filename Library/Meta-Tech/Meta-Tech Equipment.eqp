@@ -27,7 +27,7 @@
 			"id": "egI-_lRwYGIBbeD13",
 			"description": "Amulet Arcane",
 			"reference": "MT36",
-			"local_notes": "No sense or device can detect the wearer. Operated with Occultism or Stealth, based on Will.",
+			"local_notes": "No sense or device can detect the wearer.",
 			"tech_level": "6^",
 			"legality_class": "3",
 			"tags": [
@@ -48,7 +48,7 @@
 			"id": "eFqjg4d-28GxvUSTL",
 			"description": "Bounding Boots",
 			"reference": "MT36",
-			"local_notes": "Warps the wearer up to 100 yards to a place in sight. Operated with Expert Skill (Pneumatology), Hidden Lore (Spirit Lore) or Occultism-3, based on Will.",
+			"local_notes": "Warps the wearer up to 100 yards to a place in sight.",
 			"tech_level": "8^",
 			"legality_class": "4",
 			"tags": [
@@ -70,7 +70,7 @@
 			"id": "eORC8f6pqukP12hKT",
 			"description": "Enchanted Radio-Thermal Generator",
 			"reference": "MT37",
-			"local_notes": "Powers up to 250 lb of electrical equipment, or gives 300 FP to Draw Power. 0.1 rad per hour within 1 yard. Operated with Electronics Operation or Thaumatology.",
+			"local_notes": "Powers up to 250 lb of electrical equipment, or gives 300 FP to Draw Power. 0.1 rad per hour within 1 yard.",
 			"tech_level": "5+2",
 			"legality_class": "3",
 			"tags": [
@@ -253,7 +253,7 @@
 			"id": "epsPhU-3RxcWKnbxL",
 			"description": "Healing Sarcophagus",
 			"reference": "MT38",
-			"local_notes": "Heals up to 80 HP, disease, affliction and lost limbs. Operated with Hidden Lore, Religious Ritual or Theology.",
+			"local_notes": "Heals up to 80 HP, disease, affliction and lost limbs.",
 			"tech_level": "2^",
 			"legality_class": "2",
 			"tags": [
@@ -274,7 +274,7 @@
 			"id": "eNTQM8wqZUdl3QWOn",
 			"description": "Hither-Thither Trunks",
 			"reference": "MT38",
-			"local_notes": "Two trunks that share an extra space for 400 lb, across any distance, time or world. Operated with Weird Science.",
+			"local_notes": "Two trunks that share an extra space for 400 lb, across any distance, time or world.",
 			"tech_level": "5^",
 			"legality_class": "0",
 			"tags": [
@@ -316,7 +316,7 @@
 			"id": "eSaXwuv2qYu_9Y7t9",
 			"description": "Morpheus Nanomites",
 			"reference": "MT39",
-			"local_notes": "No need to sleep, immunity to unconsciousness, 1 FP per minute of rest. Operated with Electronics Operation, based on HT.",
+			"local_notes": "No need to sleep, immunity to unconsciousness, 1 FP per minute of rest.",
 			"tech_level": "11^",
 			"legality_class": "3",
 			"tags": [
@@ -337,7 +337,7 @@
 			"id": "eHe7MAVa-FJm60o3d",
 			"description": "Mule-Frame Exoskeleton",
 			"reference": "MT39",
-			"local_notes": "Enhanced Move 1 (Ground), Super Climbing 6, Super Jump 3. 3xS/24 hr or 2xC/32 hr. Operated with Battlesuit.",
+			"local_notes": "Enhanced Move 1 (Ground), Super Climbing 6, Super Jump 3. 3xS/24 hr or 2xC/32 hr.",
 			"tech_level": "9",
 			"legality_class": "3",
 			"tags": [
@@ -381,7 +381,7 @@
 			"id": "eUEdpnVbVpXAnl1f5",
 			"description": "Personal Chronowarp",
 			"reference": "MT40",
-			"local_notes": "Altered Time Rate 3 and Enhanced Time Sense. T/22.5 min or 2xA/30 min. Operated with Electronics Operation (Parachronic).",
+			"local_notes": "Altered Time Rate 3 and Enhanced Time Sense. T/22.5 min or 2xA/30 min.",
 			"tech_level": "12^",
 			"legality_class": "2",
 			"tags": [

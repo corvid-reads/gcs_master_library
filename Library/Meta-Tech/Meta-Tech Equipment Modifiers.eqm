@@ -459,7 +459,7 @@
 			"id": "FUPZbLlMQp_z8hkoT",
 			"name": "Origins",
 			"reference": "MT16",
-			"local_notes": "Base cost modifiers; pick one origin, and what is said to be in addition",
+			"local_notes": "Base cost modifiers: pick one origin, plus any of its \"In addition\" entries",
 			"children": [
 				{
 					"id": "fQotuV57xVxooeHiO",
@@ -727,7 +727,7 @@
 					"id": "fMr3WdP1f09QCBJX-",
 					"name": "Nanotech",
 					"reference": "MT19",
-					"local_notes": "SM -19, 1 FP per use, must be Self-Powered",
+					"local_notes": "SM -19, 1 FP per use",
 					"cost": "-5%"
 				},
 				{
@@ -768,7 +768,7 @@
 					"id": "fs17sQ3K61EmLL2zX",
 					"name": "Ontological Remnant",
 					"reference": "MT20",
-					"local_notes": "Aura of weirdness",
+					"local_notes": "Aura of weirdness: as Weirdness Magnet on 12 or less each hour of play",
 					"cost": "-20%"
 				},
 				{
