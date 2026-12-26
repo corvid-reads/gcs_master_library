@@ -5286,6 +5286,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mKOJmE2IBLzKhs6hn",
+					"name": "Limited, Sorcery",
+					"reference": "TSOR8",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mKWPWQqXrCLx7SR4r",
 					"name": "Mental Separation Only",
 					"reference": "PSI13",
@@ -35831,6 +35838,22 @@
 					"name": "Restraint Only",
 					"reference": "MATG28",
 					"cost_adj": "-45%",
+					"disabled": true
+				},
+				{
+					"id": "mOWqSjW3_XGcR488S",
+					"name": "One Task",
+					"reference": "TSOR14",
+					"local_notes": "@Useful Task@",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "mHdAOKmYJ9zB2sno0",
+					"name": "One Task",
+					"reference": "TSOR14",
+					"local_notes": "@Task of Little Use@",
+					"cost_adj": "-60%",
 					"disabled": true
 				}
 			],
