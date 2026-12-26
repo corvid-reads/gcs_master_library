@@ -516,6 +516,18 @@
 			}
 		},
 		{
+			"id": "twcmw0FOzhuUK1MHr",
+			"name": "Template Adaptation (@Template@)",
+			"reference": "PU2:20",
+			"tags": [
+				"Perk"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "tOa5LEdTdelc7ZbPQ",
 			"name": "Technique Mastery (@Technique@)",
 			"reference": "PU2:17",
@@ -12825,6 +12837,18 @@
 			}
 		},
 		{
+			"id": "tXKuqri4GoUupaXGE",
+			"name": "Style Adaptation (@Style@)",
+			"reference": "PU2:20",
+			"tags": [
+				"Perk"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "tNwVb4V-A7nm7-uoH",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -13558,6 +13582,18 @@
 					"amount": 3
 				}
 			],
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tGxf6UGVebB_JeI8u",
+			"name": "School Adaptation (@School@)",
+			"reference": "PU2:20",
+			"tags": [
+				"Perk"
+			],
+			"base_points": 1,
 			"calc": {
 				"points": 1
 			}
@@ -16253,6 +16289,34 @@
 			"base_points": -1,
 			"calc": {
 				"points": -1
+			}
+		},
+		{
+			"id": "tYbXEvS5RRJYqsxxW",
+			"name": "High-Heeled Hurt",
+			"reference": "PU2:7",
+			"tags": [
+				"Cinematic",
+				"Perk",
+				"Physical"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "High-Heeled Heroine"
+						}
+					}
+				]
+			},
+			"base_points": 1,
+			"calc": {
+				"points": 1
 			}
 		},
 		{
@@ -20109,6 +20173,19 @@
 			"base_points": -1,
 			"calc": {
 				"points": -1
+			}
+		},
+		{
+			"id": "tVooi4mSyYMQV4TBw",
+			"name": "Acrobatic Kicks",
+			"reference": "PU2:5",
+			"tags": [
+				"Perk",
+				"Physical"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
 			}
 		},
 		{
