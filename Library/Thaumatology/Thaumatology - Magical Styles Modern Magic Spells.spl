@@ -6,7 +6,7 @@
 			"id": "p0aiU4e-lpkoQv0bM",
 			"name": "Catalog",
 			"reference": "MSMM7",
-			"local_notes": "The Librarian's Art. Takes 1 second per item",
+			"local_notes": "The Librarian's Art",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Info",
@@ -50,7 +50,7 @@
 			"id": "p1e8EVYJBEARasuvK",
 			"name": "Divination: Bibliomancy",
 			"reference": "MSMM8,M108",
-			"local_notes": "The Librarian's Art. -3 to +3 for the number of books, -5 to +2 for how well they fit the question",
+			"local_notes": "The Librarian's Art",
 			"tags": [
 				"Knowledge"
 			],
@@ -102,7 +102,7 @@
 			"id": "ps1tj6pQnXlEsLmkh",
 			"name": "Demagogue Enchantment",
 			"reference": "MSMM11,M56",
-			"local_notes": "Magical Demagoguery. As Enchant, but only for certain spells of the style",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Enchantment"
 			],
@@ -195,7 +195,7 @@
 			"id": "p1kNQFX-mt_p_ii4o",
 			"name": "Mass Charm",
 			"reference": "MSMM12,M139",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -243,7 +243,7 @@
 			"id": "p6UAc4j2o8h0fimA0",
 			"name": "Mass Compel Lie",
 			"reference": "MSMM12,M137",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Communication & Empathy",
 				"Mind Control"
@@ -293,7 +293,7 @@
 			"id": "p1rKx5I8le1KqPGRu",
 			"name": "Mass Enslave",
 			"reference": "MSMM12,M141",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -341,7 +341,7 @@
 			"id": "pXY-UZkULmTdYDICh",
 			"name": "Mass False Memory",
 			"reference": "MSMM12,M139",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -389,7 +389,7 @@
 			"id": "p71dLMT_EojRq7veC",
 			"name": "Mass Foolishness",
 			"reference": "MSMM12,M134",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -437,7 +437,7 @@
 			"id": "pjaoJ8yTSvNGodAVH",
 			"name": "Mass Forgetfulness",
 			"reference": "MSMM12,M135",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -485,7 +485,7 @@
 			"id": "pQD-KWGd-CLN81PVG",
 			"name": "Mass Lesser Geas",
 			"reference": "MSMM12,M140",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -533,7 +533,7 @@
 			"id": "pnzUc_f8x8kDbPfji",
 			"name": "Mass Loyalty",
 			"reference": "MSMM12,M136",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards. Cost doubles for strangers, triples for foes",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -581,7 +581,7 @@
 			"id": "pEWclXTFoFzwxzelx",
 			"name": "Mass Madness",
 			"reference": "MSMM12,M136",
-			"local_notes": "Magical Demagoguery, Rock and Roll Magic. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery, Rock and Roll Magic",
 			"tags": [
 				"Mind Control"
 			],
@@ -629,7 +629,7 @@
 			"id": "pgW3d3fuSe1dJJL8G",
 			"name": "Mass Mental Stun",
 			"reference": "MSMM12,M135",
-			"local_notes": "Magical Demagoguery, Rock and Roll Magic. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery, Rock and Roll Magic",
 			"tags": [
 				"Mind Control"
 			],
@@ -677,7 +677,7 @@
 			"id": "piiW7Y0BibxKLoLCS",
 			"name": "Mass Oath",
 			"reference": "MSMM12,M138",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -725,7 +725,7 @@
 			"id": "pRYBb4wP27Zcl0h93",
 			"name": "Mass Persuasion",
 			"reference": "MSMM12,M45",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards. Bonus at most 5",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Communication & Empathy"
 			],
@@ -773,7 +773,7 @@
 			"id": "pYagIuLtlMU2SR1az",
 			"name": "Mass Strengthen Will",
 			"reference": "MSMM12,M136",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards. At most 5 points",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -820,7 +820,7 @@
 			"id": "pkxgjnenyPKQz8mKp",
 			"name": "Mass Weaken Will",
 			"reference": "MSMM12,M136",
-			"local_notes": "Magical Demagoguery. Minimum radius 2 yards. At most 5 points",
+			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
 			],
@@ -868,7 +868,7 @@
 			"id": "p8WEaf-4DD2Nwm5s4",
 			"name": "Aggravation",
 			"reference": "MSMM15",
-			"local_notes": "Punk Magic, Trenchcoat Magic. Minimum radius 2 yards",
+			"local_notes": "Punk Magic, Trenchcoat Magic",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Area",
@@ -965,7 +965,7 @@
 			"id": "pv_2WiBb-GdGJZXWc",
 			"name": "Chaos Blast",
 			"reference": "MSMM16",
-			"local_notes": "Punk Magic. Cone. Range at least 4 yards, width from half the range to all of it",
+			"local_notes": "Punk Magic",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Special",
@@ -1018,7 +1018,7 @@
 			"id": "pEC0CK8Wk8SMs-ut5",
 			"name": "Summon Anarchy",
 			"reference": "MSMM16",
-			"local_notes": "Punk Magic. Minimum radius 6 yards",
+			"local_notes": "Punk Magic",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Special",
@@ -1071,7 +1071,7 @@
 			"id": "pmkV2b3Q71e2QpcKx",
 			"name": "Lightshow",
 			"reference": "MSMM19",
-			"local_notes": "Rock and Roll Magic. Up to 5 hexes, at -1 per 3 yards of distance. HT-3 or blinded",
+			"local_notes": "Rock and Roll Magic",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Special",
@@ -1100,7 +1100,7 @@
 			"id": "paUipCdGINLf1naqH",
 			"name": "Mosh",
 			"reference": "MSMM20",
-			"local_notes": "Rock and Roll Magic. Every 30 seconds costs a subject 1 FP + encumbrance level",
+			"local_notes": "Rock and Roll Magic",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Area",
@@ -1155,7 +1155,7 @@
 			"id": "pCc2jChFHfEL0DgV5",
 			"name": "The Scream",
 			"reference": "MSMM20",
-			"local_notes": "Rock and Roll Magic. Cone of 40 yards, 20 yards wide. Deafens and stuns",
+			"local_notes": "Rock and Roll Magic",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -1197,7 +1197,7 @@
 			"id": "prZZWLJ9g7oSoUAw9",
 			"name": "See Clues",
 			"reference": "MSMM24",
-			"local_notes": "Trenchcoat Magic. For one mystery, defined at the time of casting",
+			"local_notes": "Trenchcoat Magic",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -1241,7 +1241,7 @@
 			"id": "prqKLAIcvz34HM0kS",
 			"name": "Walk Secret Paths",
 			"reference": "MSMM24",
-			"local_notes": "Trenchcoat Magic. Up to 3 companions. 6 per traveler from 100 miles, 7 over 1,000",
+			"local_notes": "Trenchcoat Magic",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Special",
