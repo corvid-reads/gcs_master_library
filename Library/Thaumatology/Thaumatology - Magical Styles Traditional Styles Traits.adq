@@ -6,7 +6,7 @@
 			"id": "tlz6MoBf2im7lUqxC",
 			"name": "Rules Exemption, No Magic Ingredients (@Spell@)",
 			"reference": "MSTM15,TMS29",
-			"local_notes": "Casts this spell without ingredients where Magic Ingredients (M8) are in use",
+			"local_notes": "Can cast this spell without ingredients where the GM uses Magic Ingredients (M8)",
 			"tags": [
 				"Magic Perk",
 				"Supernatural"

@@ -22826,7 +22826,7 @@
 					"id": "m-jVJZbKSUZJN8IB9",
 					"name": "Dream Magic Only",
 					"reference": "MSTM8",
-					"local_notes": "Magery 0 as well. Can't learn other spells",
+					"local_notes": "Magery 0 as well; can't learn other spells",
 					"cost_adj": "-30%",
 					"disabled": true
 				},
@@ -22834,7 +22834,7 @@
 					"id": "mviNuA065vlZ6GnE_",
 					"name": "Dream Magic Only",
 					"reference": "MSTM8",
-					"local_notes": "Not on Magery 0. No bonus to other spells",
+					"local_notes": "Not on Magery 0; no bonus to other spells",
 					"cost_adj": "-30%",
 					"affects": "levels_only",
 					"disabled": true
