@@ -7799,6 +7799,28 @@
 							"points": 2
 						},
 						{
+							"id": "qV4l3P-6z7LrzFHt_",
+							"name": "Exclusion",
+							"reference": "PSI41",
+							"tags": [
+								"Psionics",
+								"Sense and Defense",
+								"Technique",
+								"Telepathy"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Telepathy Sense"
+								},
+								"modifier": -2
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
 							"id": "qe__sLjihwUcMBHNZ",
 							"name": "Expansion",
 							"reference": "PSI67",
@@ -7816,6 +7838,28 @@
 									"qualifier": "Mind Shield"
 								},
 								"modifier": -6
+							},
+							"limit": 0,
+							"points": 2
+						},
+						{
+							"id": "qVIPrCGfh4Lh_jXuC",
+							"name": "Increased Range",
+							"reference": "PSI41",
+							"tags": [
+								"Psionics",
+								"Sense and Defense",
+								"Technique",
+								"Telepathy"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Telepathy Sense"
+								},
+								"modifier": -5
 							},
 							"limit": 0,
 							"points": 2
@@ -7895,6 +7939,28 @@
 								]
 							},
 							"points": 1
+						},
+						{
+							"id": "q_Iv29DIWA75xxOdX",
+							"name": "Mind Trap",
+							"reference": "PSI67",
+							"tags": [
+								"Psionics",
+								"Sense and Defense",
+								"Technique",
+								"Telepathy"
+							],
+							"difficulty": "h",
+							"default": {
+								"type": "skill",
+								"name": {
+									"compare": "is",
+									"qualifier": "Mind Shield"
+								},
+								"modifier": -5
+							},
+							"limit": 0,
+							"points": 2
 						},
 						{
 							"id": "qYB8L5oqBrxnOaZJA",
