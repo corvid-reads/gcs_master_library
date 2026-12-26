@@ -5,7 +5,7 @@
 		{
 			"id": "qU8qAxzftMtqQAx-t",
 			"name": "Acrobatic Stand",
-			"reference": "MA65",
+			"reference": "MA65,B333",
 			"tags": [
 				"Technique"
 			],
@@ -111,7 +111,7 @@
 		{
 			"id": "qcLWf520rmMiVCM35",
 			"name": "Armed Grapple",
-			"reference": "MA67",
+			"reference": "MA67,B333",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -469,7 +469,7 @@
 		{
 			"id": "qHgRlTejK8kg_4j_m",
 			"name": "Close Combat",
-			"reference": "MA69",
+			"reference": "MA69,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -491,7 +491,7 @@
 		{
 			"id": "q1uiIv2ZQE7SnMnX4",
 			"name": "Close Combat",
-			"reference": "MA69",
+			"reference": "MA69,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -513,7 +513,7 @@
 		{
 			"id": "qC5lrizDJmJCFL0mu",
 			"name": "Close Combat",
-			"reference": "MA69",
+			"reference": "MA69,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -951,7 +951,7 @@
 		{
 			"id": "qzgTuuqAJK80lqN6d",
 			"name": "Evade",
-			"reference": "MA71",
+			"reference": "MA71,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -972,7 +972,7 @@
 		{
 			"id": "qD8fFC0wCYSif0jFb",
 			"name": "Evade",
-			"reference": "MA71",
+			"reference": "MA71,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -1830,7 +1830,7 @@
 		{
 			"id": "q9IKM2D3bGfVPx3tt",
 			"name": "Head Butt",
-			"reference": "MA74",
+			"reference": "MA74,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -1893,7 +1893,7 @@
 		{
 			"id": "qdextp3yPBLwJkPuE",
 			"name": "Head Butt",
-			"reference": "MA74",
+			"reference": "MA74,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -3642,7 +3642,7 @@
 		{
 			"id": "qNcZiovY9VWTdfJhE",
 			"name": "Stamp Kick",
-			"reference": "MA80",
+			"reference": "MA80,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -3664,7 +3664,7 @@
 		{
 			"id": "qsHi3BIRkLp4JskOW",
 			"name": "Stamp Kick",
-			"reference": "MA80",
+			"reference": "MA80,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -4516,7 +4516,7 @@
 		{
 			"id": "qpfDO2rBZdkFCrPW4",
 			"name": "Wrench @Limb@",
-			"reference": "MA82",
+			"reference": "MA82,B334",
 			"tags": [
 				"Combat",
 				"Melee Combat",

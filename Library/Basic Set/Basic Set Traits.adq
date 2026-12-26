@@ -1849,7 +1849,7 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
-				"Physical"
+				"Mental"
 			],
 			"modifiers": [
 				{
@@ -2015,7 +2015,7 @@
 			"reference": "B123",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"base_points": -10,
 			"calc": {
@@ -2028,7 +2028,7 @@
 			"reference": "B123",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"base_points": -25,
 			"calc": {
@@ -3054,6 +3054,22 @@
 					"name": "Unbreakable",
 					"reference": "B40",
 					"cost_adj": "40%",
+					"disabled": true
+				},
+				{
+					"id": "mMU8_aE9STxIgSKkX",
+					"name": "Environmental (@Environment@)",
+					"reference": "B40",
+					"local_notes": "Easy to come by, such as the ground",
+					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "meJOdUenk7liqbVGE",
+					"name": "Environmental (@Environment@)",
+					"reference": "B40",
+					"local_notes": "Hard to come by, such as dense vegetation",
+					"cost_adj": "-40%",
 					"disabled": true
 				},
 				{
@@ -4286,6 +4302,13 @@
 					"disabled": true
 				},
 				{
+					"id": "m9FpPmYGtptv8NI8g",
+					"name": "ESP",
+					"reference": "B42",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "m73BfbVTZrJAHsb2c",
 					"name": "Aware",
 					"reference": "P44",
@@ -5191,7 +5214,7 @@
 			"local_notes": "In a strange place, or when there’s a commotion going on, you must make a self-control roll",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"cr": 12,
 			"base_points": -10,
@@ -5778,7 +5801,7 @@
 			"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
 			"tags": [
 				"Advantage",
-				"Mental"
+				"Social"
 			],
 			"modifiers": [
 				{
@@ -6474,6 +6497,13 @@
 				"Mental"
 			],
 			"modifiers": [
+				{
+					"id": "mqGJ-nl1aJ-9AfgsU",
+					"name": "ESP",
+					"reference": "B47",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
 				{
 					"id": "mJ5GG1A-ydx8LO5y-",
 					"name": "Hypersensory",
@@ -7228,7 +7258,7 @@
 		{
 			"id": "tL8SmaiHeI7AHymFs",
 			"name": "Destiny (@Advantage@)",
-			"reference": "B132",
+			"reference": "B48",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -7238,21 +7268,21 @@
 				{
 					"id": "mjGMDpih8D-uLkRKb",
 					"name": "Minor",
-					"reference": "B132",
+					"reference": "B48",
 					"cost_adj": "5",
 					"disabled": true
 				},
 				{
 					"id": "mVSDIe4nQ1BW7hN0_",
 					"name": "Major",
-					"reference": "B132",
+					"reference": "B48",
 					"cost_adj": "10",
 					"disabled": true
 				},
 				{
 					"id": "mg8raH4MgiuO7Xj92",
 					"name": "Great",
-					"reference": "B132",
+					"reference": "B48",
 					"cost_adj": "15",
 					"disabled": true
 				}
@@ -7264,7 +7294,7 @@
 		{
 			"id": "t_gTxjGXAEkv9wZ45",
 			"name": "Destiny (@Disadvantage@)",
-			"reference": "B132",
+			"reference": "B131",
 			"tags": [
 				"Disadvantage",
 				"Mental",
@@ -7274,7 +7304,7 @@
 				{
 					"id": "mXdNdLHeEL3icBrc0",
 					"name": "Minor",
-					"reference": "B132",
+					"reference": "B131",
 					"cost_adj": "-5",
 					"disabled": true
 				},
@@ -7399,7 +7429,7 @@
 		{
 			"id": "t1bq3ymXf8j46txqd",
 			"name": "Digital Mind",
-			"reference": "B49",
+			"reference": "B48",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -7889,8 +7919,8 @@
 			"reference": "B50",
 			"tags": [
 				"Advantage",
-				"Exotic",
-				"Mental"
+				"Mental",
+				"Supernatural"
 			],
 			"base_points": 20,
 			"calc": {
@@ -8201,12 +8231,8 @@
 					"amount": -2
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -2
 				},
 				{
@@ -9674,12 +9700,8 @@
 					"amount": -2
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -2
 				},
 				{
@@ -9977,7 +9999,7 @@
 			"local_notes": "In any situation that the GM feels is stressful, he will roll 3d. On a 6 or less, you have a flashback. The GM will roll whenever you miss a Fright Check or make the roll exactly, and whenever you fail a self-control roll for another stress-related disadvantage.",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"modifiers": [
 				{
@@ -10100,6 +10122,19 @@
 			],
 			"calc": {
 				"points": 15
+			}
+		},
+		{
+			"id": "tyADT41shzXQcmrhX",
+			"name": "Flat-Cost Signature Gear (@Item@)",
+			"reference": "B342",
+			"tags": [
+				"Perk",
+				"Social"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
 			}
 		},
 		{
@@ -10260,6 +10295,42 @@
 			"base_points": 40,
 			"calc": {
 				"points": 40
+			}
+		},
+		{
+			"id": "teAq0a5EV_KsbRl5A",
+			"name": "Foresight",
+			"reference": "B326",
+			"local_notes": "One retroactive action per level in each game session",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 10,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t0Slje9kHsZNRoac3",
+			"name": "Foresight (@Type of Action or Situation@)",
+			"reference": "B326",
+			"local_notes": "One retroactive action per level in each game session",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -10467,12 +10538,8 @@
 					"amount": -2
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -2
 				},
 				{
@@ -11362,7 +11429,9 @@
 			"reference": "B138,B154",
 			"tags": [
 				"Disadvantage",
-				"Mental"
+				"Exotic",
+				"Mental",
+				"Supernatural"
 			],
 			"base_points": -40,
 			"calc": {
@@ -11584,8 +11653,8 @@
 			"reference": "B59",
 			"tags": [
 				"Advantage",
-				"Exotic",
-				"Mental"
+				"Mental",
+				"Supernatural"
 			],
 			"points_per_level": 5,
 			"features": [
@@ -12137,6 +12206,24 @@
 			],
 			"calc": {
 				"points": 0
+			}
+		},
+		{
+			"id": "tJMJGrklPVw2uYU2W",
+			"name": "Impulse Points",
+			"reference": "B327",
+			"local_notes": "1 point per level to spend in play in place of character points, regain 1 per game session",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -22026,7 +22113,7 @@
 			"reference": "B22",
 			"tags": [
 				"Disadvantage",
-				"Social"
+				"Mental"
 			],
 			"points_per_level": -5,
 			"can_level": true,
@@ -22096,7 +22183,7 @@
 			"local_notes": "During the full moon, you are extremely emotional and volatile, while on nights of the new moon you are very passive (you temporarily suffer from the Laziness disadvantage, B142). While the moon is waxing, you are focused and pleasant; while it is waning, you are apathetic and a little touchy.",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"base_points": -10,
 			"features": [
@@ -22212,7 +22299,7 @@
 			"reference": "B67",
 			"tags": [
 				"Advantage",
-				"Physical",
+				"Mental",
 				"Supernatural"
 			],
 			"modifiers": [
@@ -22928,6 +23015,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mb-7z-OeNlr8Lhznn",
+					"name": "Telepathic",
+					"reference": "B69",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mBDCm4MbOznTO-pRE",
 					"name": "Independent",
 					"reference": "P61",
@@ -23173,6 +23267,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mtlrX0wA6DWy5ROQU",
+					"name": "Telepathic",
+					"reference": "B70",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mUPms1Ic3Z-7C6jno",
 					"name": "Multiple Contacts",
 					"reference": "P62",
@@ -23200,6 +23301,13 @@
 					"name": "Cybernetic",
 					"reference": "B70",
 					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mjK_ZcQzqVPTFJ6ki",
+					"name": "Telepathic",
+					"reference": "B70",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
@@ -23511,7 +23619,8 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
-				"Mental"
+				"Mental",
+				"Physical"
 			],
 			"modifiers": [
 				{
@@ -23525,7 +23634,7 @@
 					"id": "mpCxJONfZrn8NvPVA",
 					"name": "Physical Only",
 					"reference": "B71",
-					"cost_adj": "100%",
+					"cost_adj": "+50%",
 					"disabled": true
 				},
 				{
@@ -23602,7 +23711,8 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
-				"Mental"
+				"Mental",
+				"Physical"
 			],
 			"modifiers": [
 				{
@@ -23616,7 +23726,7 @@
 					"id": "mVWZyrNakuj3nWXJ4",
 					"name": "Physical Only",
 					"reference": "B71",
-					"cost_adj": "100%",
+					"cost_adj": "+50%",
 					"disabled": true
 				},
 				{
@@ -23693,6 +23803,7 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
+				"Mental",
 				"Physical"
 			],
 			"modifiers": [
@@ -23783,7 +23894,8 @@
 			"tags": [
 				"Advantage",
 				"Exotic",
-				"Mental"
+				"Mental",
+				"Physical"
 			],
 			"modifiers": [
 				{
@@ -23804,7 +23916,7 @@
 					"id": "mmIX7oi9hNgVwczVR",
 					"name": "Physical Only",
 					"reference": "B71",
-					"cost_adj": "100%",
+					"cost_adj": "+50%",
 					"disabled": true
 				},
 				{
@@ -25688,7 +25800,7 @@
 			"local_notes": "@Habit@",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"points_per_level": -5,
 			"max_levels": "3",
@@ -25728,6 +25840,21 @@
 			],
 			"calc": {
 				"points": -15
+			}
+		},
+		{
+			"id": "tI288sOj7ORhOGf31",
+			"name": "Omnilingual",
+			"reference": "B327",
+			"local_notes": "Accented in every language you meet, or Native with Language Talent",
+			"tags": [
+				"Advantage",
+				"Language",
+				"Mental"
+			],
+			"base_points": 40,
+			"calc": {
+				"points": 40
 			}
 		},
 		{
@@ -25881,12 +26008,8 @@
 					"amount": -1
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -1
 				},
 				{
@@ -26252,7 +26375,8 @@
 			"reference": "B74,P66",
 			"tags": [
 				"Advantage",
-				"Physical Exotic"
+				"Exotic",
+				"Physical"
 			],
 			"modifiers": [
 				{
@@ -26709,7 +26833,6 @@
 			"reference": "B22",
 			"tags": [
 				"Advantage",
-				"Physical",
 				"Social"
 			],
 			"base_points": 5,
@@ -26951,6 +27074,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mIfJJ4rIMmDxWZgNM",
+					"name": "Telepathic",
+					"reference": "B76",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mdez0G7GqsfiQKdZd",
 					"name": "Full Memory Access",
 					"reference": "P67",
@@ -27113,6 +27243,13 @@
 					"disabled": true
 				},
 				{
+					"id": "m1KXvShLdF4vlR3aR",
+					"name": "ESP",
+					"reference": "B77",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "msiLjwlEIi-a9iTUK",
 					"name": "Directed",
 					"reference": "P68",
@@ -27264,6 +27401,13 @@
 				"Supernatural"
 			],
 			"modifiers": [
+				{
+					"id": "mKWpNgkNP_jvut4qV",
+					"name": "ESP",
+					"reference": "B78",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
 				{
 					"id": "mSDqxKvo_RROUvlpN",
 					"name": "Directed",
@@ -28654,7 +28798,7 @@
 		{
 			"id": "tr50dTLVYH7iPjw-8",
 			"name": "Secret Identity (@Secret ID@)",
-			"reference": "B152",
+			"reference": "B153",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -29146,6 +29290,7 @@
 			"name": "Sexless",
 			"reference": "B165",
 			"tags": [
+				"Exotic",
 				"Physical",
 				"Quirk"
 			],
@@ -29954,12 +30099,8 @@
 					"amount": -2
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -2
 				},
 				{
@@ -31021,7 +31162,7 @@
 			"reference": "B156",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"cr": 12,
 			"base_points": -10,
@@ -33324,7 +33465,7 @@
 		{
 			"id": "tNxhI7CrefYdy90UI",
 			"name": "Talent (Musical Ability)",
-			"reference": "B90,PU3:13",
+			"reference": "B91,PU3:13",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -33404,7 +33545,7 @@
 		{
 			"id": "tVSvpNDA9zcfsWNA0",
 			"name": "Talent (Outdoorsman)",
-			"reference": "B90,PU3:14",
+			"reference": "B91,PU3:14",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -33515,7 +33656,7 @@
 		{
 			"id": "tQ3xiqvixTRB9d7zT",
 			"name": "Talent (Smooth Operator)",
-			"reference": "B90,PU3:15",
+			"reference": "B91,PU3:15",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -33943,6 +34084,13 @@
 					"disabled": true
 				},
 				{
+					"id": "mUN3ecG-XO1d5WzuB",
+					"name": "Telepathic",
+					"reference": "B91",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "ml6V6dzntV0S7FcV5",
 					"name": "Directional Sound",
 					"reference": "P81",
@@ -34041,6 +34189,13 @@
 					"name": "Visible",
 					"reference": "B92",
 					"cost_adj": "-20%",
+					"disabled": true
+				},
+				{
+					"id": "mCqITVNfXP-HIiW4T",
+					"name": "Psychokinetic",
+					"reference": "B92",
+					"cost_adj": "-10%",
 					"disabled": true
 				},
 				{
@@ -34217,6 +34372,13 @@
 					"name": "Heat",
 					"reference": "B92",
 					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mVTt5HQ0S57D8eQis",
+					"name": "Psychokinetic",
+					"reference": "B93",
+					"cost_adj": "-10%",
 					"disabled": true
 				}
 			],
@@ -35260,12 +35422,8 @@
 					"amount": -3
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -3
 				},
 				{
@@ -36159,6 +36317,13 @@
 					"disabled": true
 				},
 				{
+					"id": "m8Da4Qg1S6-Os_4Qe",
+					"name": "Psionic Teleportation",
+					"reference": "B99",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
 					"id": "mR3NGvHf1711aZxtA",
 					"name": "Blink",
 					"reference": "P89",
@@ -36696,7 +36861,7 @@
 			"reference": "B162",
 			"tags": [
 				"Disadvantage",
-				"Physical"
+				"Mental"
 			],
 			"base_points": -5,
 			"calc": {
@@ -36714,6 +36879,21 @@
 			"base_points": -5,
 			"calc": {
 				"points": -5
+			}
+		},
+		{
+			"id": "tcX99RjFUF2x-Tnf4",
+			"name": "Xeno-Omnilingual",
+			"reference": "B327",
+			"local_notes": "As Omnilingual, for every world of the campaign",
+			"tags": [
+				"Advantage",
+				"Language",
+				"Mental"
+			],
+			"base_points": 80,
+			"calc": {
+				"points": 80
 			}
 		},
 		{
