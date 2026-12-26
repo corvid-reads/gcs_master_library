@@ -4633,11 +4633,19 @@
 						"has": true,
 						"name": {
 							"compare": "is",
-							"qualifier": "TK Grab"
+							"qualifier": "Telekinesis"
 						},
 						"level": {
 							"compare": "at_least",
 							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "TK Grab"
 						}
 					}
 				]
