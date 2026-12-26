@@ -16168,6 +16168,7 @@
 					"id": "mBut1rR6CFkkYPJt9",
 					"name": "Certain Areas Only",
 					"reference": "PU8:9",
+					"reference_highlight": "certain areas",
 					"cost_adj": "-50%",
 					"disabled": true
 				}
@@ -16191,6 +16192,7 @@
 					"id": "mCbnufO4oMU8mx0-H",
 					"name": "Certain Areas Only",
 					"reference": "PU8:9",
+					"reference_highlight": "certain areas",
 					"cost_adj": "-50%",
 					"disabled": true
 				}
@@ -16214,6 +16216,7 @@
 					"id": "mY4Jf9tEvceAAXXVN",
 					"name": "Certain Areas Only",
 					"reference": "PU8:9",
+					"reference_highlight": "certain areas",
 					"cost_adj": "-50%",
 					"disabled": true
 				}
@@ -16237,6 +16240,7 @@
 					"id": "mHBXLQ16oHQLXCz4b",
 					"name": "Certain Areas Only",
 					"reference": "PU8:9",
+					"reference_highlight": "certain areas",
 					"cost_adj": "-50%",
 					"disabled": true
 				}
