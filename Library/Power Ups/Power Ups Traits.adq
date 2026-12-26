@@ -25,6 +25,17 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "weapons_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "@Specific Weapon@"
+					},
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -296,6 +307,13 @@
 				"Social"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from a specialized group of people",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -334,6 +352,7 @@
 			"reference": "PU2:20",
 			"local_notes": "@Details@",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Supernatural"
 			],
@@ -368,6 +387,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to skill rolls for this move, exactly as written",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -487,6 +513,18 @@
 			"base_points": -1,
 			"calc": {
 				"points": -1
+			}
+		},
+		{
+			"id": "twcmw0FOzhuUK1MHr",
+			"name": "Template Adaptation (@Template@)",
+			"reference": "PU2:20",
+			"tags": [
+				"Perk"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
 			}
 		},
 		{
@@ -12799,6 +12837,18 @@
 			}
 		},
 		{
+			"id": "tXKuqri4GoUupaXGE",
+			"name": "Style Adaptation (@Style@)",
+			"reference": "PU2:20",
+			"tags": [
+				"Perk"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "tNwVb4V-A7nm7-uoH",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -13253,6 +13303,7 @@
 			"name": "Skintight",
 			"reference": "PU2:14",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Physical"
 			],
@@ -13480,9 +13531,13 @@
 				"Perk",
 				"Physical"
 			],
-			"base_points": 1,
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -13516,7 +13571,26 @@
 			"name": "Sea Legs",
 			"reference": "PU2:14",
 			"tags": [
-				"Mental",
+				"Perk",
+				"Physical"
+			],
+			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist seasickness and other motion sickness",
+					"amount": 3
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tGxf6UGVebB_JeI8u",
+			"name": "School Adaptation (@School@)",
+			"reference": "PU2:20",
+			"tags": [
 				"Perk"
 			],
 			"base_points": 1,
@@ -13562,6 +13636,18 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from others in close confines",
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to attempts to track you by scent",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13611,9 +13697,13 @@
 				"Perk",
 				"Supernatural"
 			],
-			"base_points": 1,
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -13662,10 +13752,17 @@
 			"name": "Robust (@Sense@)",
 			"reference": "PU2:14",
 			"tags": [
-				"Mental",
-				"Perk"
+				"Perk",
+				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist effects that overload this sense",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13769,10 +13866,17 @@
 			"reference": "PU2:14",
 			"local_notes": "+3 to resist",
 			"tags": [
-				"Mental",
-				"Perk"
+				"Perk",
+				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist @Specific Poison@",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13895,6 +13999,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to avoid Arm Lock, Leg Grapple and the like after a parry",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13908,6 +14019,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to avoid Arm Lock, Leg Grapple and the like after a parry",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13921,6 +14039,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to avoid Arm Lock, Leg Grapple and the like after a parry",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -13963,6 +14088,13 @@
 				"Supernatural"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to success, damage and reaction rolls for @Purpose@",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -14013,6 +14145,7 @@
 			"id": "tspKCD8drmd4YHsdt",
 			"name": "Pressure-Tolerant Lungs",
 			"reference": "PU2:11",
+			"local_notes": "@Thin or Dense@ atmospheres",
 			"tags": [
 				"Exotic",
 				"Perk",
@@ -14292,6 +14425,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "where a pleasant smell matters",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -14333,6 +14473,18 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Hearing rolls to make you out over noise",
+					"amount": 3
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Intimidation if you surprise someone by yelling (GM's option)",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -14847,6 +14999,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to hit a standing foe whose head, neck or torso you have grappled",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -14870,8 +15029,8 @@
 			"reference": "PU2:14",
 			"local_notes": "@Details@",
 			"tags": [
-				"Mental",
-				"Perk"
+				"Perk",
+				"Physical"
 			],
 			"base_points": 1,
 			"calc": {
@@ -15056,6 +15215,7 @@
 			"name": "Masked",
 			"reference": "PU2:14",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Physical"
 			],
@@ -15080,7 +15240,7 @@
 		},
 		{
 			"id": "tRw_RdzTPMnTD6fDU",
-			"name": "Magic School Familiarity (@School@)",
+			"name": "Magical School Familiarity (@School@)",
 			"reference": "PU2:19",
 			"tags": [
 				"Mental",
@@ -15156,6 +15316,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "when you wear your own service uniform on duty",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15210,6 +15377,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Camouflage and Stealth while still and unclad against @Environment@",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15386,6 +15560,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to find a job",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15400,6 +15581,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to ST and HT to resist injury from chokes, strangles and Neck Snap",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15414,6 +15602,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to ST and HT to resist injury from Leg Lock, Wrench Leg and the like",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15427,9 +15622,24 @@
 				"Perk",
 				"Physical"
 			],
-			"base_points": 1,
+			"points_per_level": 1,
+			"max_levels": "2",
+			"features": [
+				{
+					"type": "dr_bonus",
+					"locations": [
+						"hand"
+					],
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -15442,6 +15652,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to ST and HT to resist injury from Arm Lock, Wrench Arm and the like",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15938,6 +16155,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to @Skill@ in @Specialty@",
+					"amount": 5
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -15979,6 +16203,7 @@
 				"Physical"
 			],
 			"points_per_level": 1,
+			"max_levels": "2",
 			"can_level": true,
 			"levels": 1,
 			"calc": {
@@ -15997,6 +16222,7 @@
 				"Physical"
 			],
 			"points_per_level": 1,
+			"max_levels": "2",
 			"can_level": true,
 			"levels": 1,
 			"calc": {
@@ -16027,6 +16253,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to trained Acting to seem innocent",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16059,10 +16292,39 @@
 			}
 		},
 		{
+			"id": "tYbXEvS5RRJYqsxxW",
+			"name": "High-Heeled Hurt",
+			"reference": "PU2:7",
+			"tags": [
+				"Cinematic",
+				"Perk",
+				"Physical"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "High-Heeled Heroine"
+						}
+					}
+				]
+			},
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "tx98G4y1J44FxAYMO",
 			"name": "High-Heeled Heroine",
 			"reference": "PU2:14",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Physical"
 			],
@@ -16132,6 +16394,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to find a hireling",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16180,7 +16449,7 @@
 		},
 		{
 			"id": "t-YYkw6L0fR9t_Cse",
-			"name": "Hands Free (@Skill@)",
+			"name": "Hands-Free (@Skill@)",
 			"reference": "PU2:16",
 			"tags": [
 				"Mental",
@@ -16215,6 +16484,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to grappling contests while you and your foe lie or crawl",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16255,6 +16531,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Detect Lies and Psychology with @Social Group@",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16379,6 +16662,13 @@
 				"Social"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from your friend, to requests for aid",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16454,6 +16744,18 @@
 				]
 			},
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' rolls to recognize or remember you",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -16538,6 +16840,18 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to @Task@",
+					"amount": 3
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to everything else during @Task@",
+					"amount": -5
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -17395,6 +17709,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to dirty tricks and other improvised deceptions in combat",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -17576,16 +17897,20 @@
 		},
 		{
 			"id": "tEJygppnvGO8X84Hc",
-			"name": "Cutting Edge Training (@Skill@)",
+			"name": "Cutting-Edge Training (@Skill@)",
 			"reference": "PU2:16",
 			"tags": [
 				"Mental",
 				"Perk",
 				"Physical"
 			],
-			"base_points": 1,
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -17837,6 +18162,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Escape to fit through a narrow space",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -17945,6 +18277,7 @@
 			"name": "Cloaked",
 			"reference": "PU2:14",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Physical"
 			],
@@ -18064,6 +18397,13 @@
 				"Supernatural"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist @Chi-based Effect@",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -18470,6 +18810,13 @@
 				"Perk"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to contact spirits and the like in your trance",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -18524,6 +18871,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to clear malfunctions",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -19741,6 +20095,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT rolls related to drinking",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": 1
 			}
@@ -19815,6 +20176,19 @@
 			}
 		},
 		{
+			"id": "tVooi4mSyYMQV4TBw",
+			"name": "Acrobatic Kicks",
+			"reference": "PU2:5",
+			"tags": [
+				"Perk",
+				"Physical"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "tbPaWfvqHrxRQyu8G",
 			"name": "Acrobatic Feints",
 			"reference": "PU2:5,B328",
@@ -19856,11 +20230,10 @@
 		{
 			"id": "tme84Bzt4uiMhIwHp",
 			"name": "Accent (@Language@; @Region@)",
-			"reference": "PU2:5",
+			"reference": "PU2:12",
 			"tags": [
-				"Exotic",
-				"Perk",
-				"Physical"
+				"Mental",
+				"Perk"
 			],
 			"prereqs": {
 				"type": "prereq_list",
@@ -19916,6 +20289,13 @@
 				"Physical"
 			],
 			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist high acceleration",
+					"amount": 3
+				}
+			],
 			"calc": {
 				"points": 1
 			}
