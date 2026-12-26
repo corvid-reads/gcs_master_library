@@ -572,6 +572,32 @@
 			}
 		},
 		{
+			"id": "tEh5OPH3MCcY7enoT",
+			"name": "Talent Perk (@Talent@)",
+			"reference": "PU3:19",
+			"local_notes": "No more levels than you have of the Talent. If the GM allows such perks",
+			"tags": [
+				"Mental",
+				"Perk"
+			],
+			"points_per_level": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "@Benefit@",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "tYlO9kaWNe9Dd5wT1",
 			"name": "Talent (Widget-Worker)",
 			"reference": "PU3:16",
@@ -15375,6 +15401,36 @@
 			"base_points": -1,
 			"calc": {
 				"points": -1
+			}
+		},
+		{
+			"id": "ttYfzL3L9Hx2TBAW1",
+			"name": "Job Training (@Job@)",
+			"reference": "PU3:25",
+			"local_notes": "+1 per level to the skills on the template of this job, while you work in it full-time",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Talent"
+			],
+			"modifiers": [
+				{
+					"id": "mBl2RCtcndoYMlXix",
+					"name": "Skills on the Template",
+					"reference": "PU3:26",
+					"local_notes": "One level for every two skills, rounded up",
+					"cost_adj": "+1",
+					"affects": "levels_only",
+					"levels": 1
+				}
+			],
+			"max_levels": "4",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
