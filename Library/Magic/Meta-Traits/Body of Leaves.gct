@@ -38,7 +38,7 @@
 					},
 					"name": "Cannot Speak (Mute)",
 					"reference": "B125",
-					"reference_highlight": "Cannot Speak:",
+					"reference_highlight": "Mute:",
 					"tags": [
 						"Disadvantage",
 						"Language",
@@ -360,7 +360,7 @@
 							},
 							"name": "Size",
 							"reference": "B16",
-							"reference_highlight": "Hit Points (HP)",
+							"reference_highlight": "Size:",
 							"cost_adj": "-10%",
 							"levels": 1,
 							"disabled": true
