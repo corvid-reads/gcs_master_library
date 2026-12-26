@@ -1,0 +1,20 @@
+{
+	"file_type": "trait_modifier_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "mUCwRvhcKJYP51a8J",
+			"name": "All or Nothing",
+			"reference": "TSOR17",
+			"local_notes": "Works completely or not at all",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mBBjYJsJc950bbsYl",
+			"name": "Sorcery",
+			"reference": "TSOR13",
+			"local_notes": "Costs 1 FP to cast, needs mana, and other magic can counter it",
+			"cost_adj": "-15%"
+		}
+	]
+}
