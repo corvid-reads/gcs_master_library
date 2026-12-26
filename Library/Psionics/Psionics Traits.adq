@@ -614,6 +614,8 @@
 								{
 									"id": "mQ22dV1-Jv4TlYdJq",
 									"name": "Interruption_2",
+									"reference": "PSI23",
+									"reference_highlight": "Interruption",
 									"local_notes": "Any brief touch will suffice.",
 									"cost_adj": "+25",
 									"disabled": true
@@ -622,6 +624,7 @@
 									"id": "mwQLa4-08gQ4Zb5OR",
 									"name": "Interruption_3",
 									"reference": "BX550",
+									"reference_highlight": "Speed/Range Table",
 									"local_notes": "You can interrupt a connection at a distance.  Use range penalties p. B550",
 									"cost_adj": "+45",
 									"disabled": true
@@ -643,6 +646,7 @@
 							"id": "t8fglgoSL-CIymflH",
 							"name": "Interruption (Have Cancellation)",
 							"reference": "PSI23",
+							"reference_highlight": "Interruption",
 							"local_notes": "Anti-Psi ability. Interrupt a connection between a psi and his target.",
 							"tags": [
 								"Anti-Psi",
@@ -1102,6 +1106,7 @@
 							"id": "tQ2jmuKFgmD1h6MJS",
 							"name": "Skeptic",
 							"reference": "PSI24",
+							"reference_highlight": "Skeptic:",
 							"tags": [
 								"Anti-Psi",
 								"Mental",
@@ -1146,6 +1151,7 @@
 							"id": "tEDsCu_y_vpXEl2bt",
 							"name": "True Sight (Anti-Psi)",
 							"reference": "PSI25",
+							"reference_highlight": "True Sight",
 							"local_notes": "Anti-Psi ability. Can see through psionic illusions.",
 							"tags": [
 								"Anti-Psi",
@@ -1576,6 +1582,7 @@
 							"id": "tPNDMmqXCt1y4vayk",
 							"name": "Doesn't Sleep",
 							"reference": "PSI30",
+							"reference_highlight": "Doesn’t Sleep",
 							"tags": [
 								"Astral Projection",
 								"Mental",
@@ -2443,6 +2450,7 @@
 							"id": "tGg2X3mbY68hUg9Q-",
 							"name": "Dream Control Talent",
 							"reference": "PSI73",
+							"reference_highlight": "Dream Control gives",
 							"tags": [
 								"Dream Control",
 								"Mental",
@@ -2551,6 +2559,8 @@
 								{
 									"id": "my8m490F_PtfETy5d",
 									"name": "Reshape Dream_1",
+									"reference": "PSI74",
+									"reference_highlight": "Reshape Dream",
 									"cost_adj": "+7",
 									"disabled": true
 								},
@@ -2850,6 +2860,7 @@
 											"id": "mY8l9iYYwk0MSDerJ",
 											"name": "Remote Control_4",
 											"reference": "B241",
+											"reference_highlight": "Long-Distance Modifiers",
 											"local_notes": "Data access at range using long-distance modifiers on p. B241",
 											"cost_adj": "+45",
 											"disabled": true
@@ -4696,6 +4707,7 @@
 							"id": "tC9sKmOplUgY5Lv5-",
 							"name": "Racial Memory",
 							"reference": "PSI43",
+							"reference_highlight": "Racial Memory",
 							"tags": [
 								"ESP",
 								"Mental",
@@ -4917,6 +4929,8 @@
 								{
 									"id": "mzCOocuUd3pqsoXfp",
 									"name": "Spirit Communication_4",
+									"reference": "PSI43",
+									"reference_highlight": "Spirit Communication",
 									"local_notes": "Others can see the spirits you're speaking with.",
 									"cost_adj": "28",
 									"disabled": true
@@ -4930,6 +4944,7 @@
 							"id": "tuSVgfmaKkXepjI1x",
 							"name": "True Sight (ESP)",
 							"reference": "PSI43",
+							"reference_highlight": "True Sight",
 							"local_notes": "Divination ability. As True sight anti-psi ability p. Psi25",
 							"tags": [
 								"ESP",
@@ -5380,6 +5395,7 @@
 							"id": "tp3vsLZgzKyiAxub1",
 							"name": "Shopper's Blessing",
 							"reference": "PSI44",
+							"reference_highlight": "Shopper’s Blessing",
 							"tags": [
 								"Mental",
 								"Perk",
@@ -5804,6 +5820,7 @@
 							"id": "tj-24RrcjwVPG5SKg",
 							"name": "Major Ingested Poison Resistance",
 							"reference": "PSI49",
+							"reference_highlight": "Ingested Poison",
 							"local_notes": "+8 to resist ingested poisons",
 							"tags": [
 								"Mental",
@@ -6028,6 +6045,7 @@
 							"id": "tZn8faHwLDVEcSjT-",
 							"name": "Protected Power (Psychic Healing)",
 							"reference": "PSI49",
+							"reference_highlight": "Protected Power (Psychic Healing",
 							"tags": [
 								"Mental",
 								"Psionics",
@@ -6257,6 +6275,8 @@
 								{
 									"id": "mLrmWru1wTWkq4Yx2",
 									"name": "Psychic Healing",
+									"reference": "PSI49",
+									"reference_highlight": "Recovery",
 									"cost_adj": "-10%"
 								}
 							],
@@ -6491,6 +6511,8 @@
 								{
 									"id": "mhUvder267kdT3Dl5",
 									"name": "Drain Emotion_1",
+									"reference": "PSI50",
+									"reference_highlight": "Drain Emotion",
 									"local_notes": "Skin-to-skin contact",
 									"cost_adj": "+10",
 									"disabled": true
@@ -6498,6 +6520,8 @@
 								{
 									"id": "mNHcF88Jmzu_d7fCC",
 									"name": "Drain Emotion_2",
+									"reference": "PSI50",
+									"reference_highlight": "Drain Emotion",
 									"local_notes": "Any touch will suffice",
 									"cost_adj": "+15",
 									"disabled": true
@@ -6505,6 +6529,8 @@
 								{
 									"id": "m1eNKTy4Ed6tXA_1u",
 									"name": "Drain Emotion_3",
+									"reference": "PSI50",
+									"reference_highlight": "Drain Emotion",
 									"local_notes": "Drain emotion at range; -1 penalty/yard distance",
 									"cost_adj": "+25",
 									"disabled": true
@@ -6513,6 +6539,7 @@
 									"id": "m4jTAZ4-H6_qX9ZaN",
 									"name": "Drain Emotion_4",
 									"reference": "BX550",
+									"reference_highlight": "Speed/Range Table",
 									"local_notes": "Use range penalties p. B550",
 									"cost_adj": "+30",
 									"disabled": true
@@ -6568,6 +6595,7 @@
 							"id": "tmuedzISkLnDdtsOX",
 							"name": "Drain ST",
 							"reference": "PSI50",
+							"reference_highlight": "Drain ST reduces",
 							"local_notes": "Psychic vampirism ability. Reduce someone's ST.",
 							"tags": [
 								"Mental",
@@ -6929,6 +6957,7 @@
 									"id": "mMRJhRncHEJcMR4tW",
 									"name": "Steal Dreams_4",
 									"reference": "BX550",
+									"reference_highlight": "Speed/Range Table",
 									"local_notes": "Use range penalties p. B550",
 									"cost_adj": "+48",
 									"disabled": true
@@ -6981,6 +7010,8 @@
 								{
 									"id": "mhgZqF09mZrNNsUcp",
 									"name": "Steal Energy_4",
+									"reference": "PSI51",
+									"reference_highlight": "Steal Energy",
 									"local_notes": "4 seconds",
 									"cost_adj": "39",
 									"disabled": true
@@ -6988,6 +7019,8 @@
 								{
 									"id": "mHPxoUgu12MBFs58E",
 									"name": "Steal Energy_5",
+									"reference": "PSI51",
+									"reference_highlight": "Steal Energy",
 									"local_notes": "2 seconds",
 									"cost_adj": "42",
 									"disabled": true
@@ -8450,6 +8483,7 @@
 							"id": "tDASF3HeYnJJc_iUH",
 							"name": "Psychometabolism Talent",
 							"reference": "PSI75",
+							"reference_highlight": "PSYCHOMETABOLISM",
 							"tags": [
 								"Mental",
 								"Power",
@@ -9327,6 +9361,7 @@
 											"id": "mL2Y-wGx-Xj8UU8Rc",
 											"name": "Suggestion_5",
 											"reference": "BX550",
+											"reference_highlight": "Speed/Range Table",
 											"local_notes": "Use range penalties p. B550",
 											"cost_adj": "50",
 											"disabled": true
@@ -9695,6 +9730,8 @@
 										{
 											"id": "m5vmV4tDqjHlYX8VL",
 											"name": "Mental Stab_3",
+											"reference": "PSI65",
+											"reference_highlight": "Mental Stab",
 											"local_notes": "Mental Stab at range; -1 penalty/yard distance",
 											"cost_adj": "52",
 											"disabled": true
@@ -9798,6 +9835,7 @@
 							"id": "tpvxXT_u__gx6YIZa",
 							"name": "Protected Power (Telepathy)",
 							"reference": "PSI67",
+							"reference_highlight": "Protected Power (Telepathy",
 							"tags": [
 								"Communication",
 								"Mental",
@@ -10671,6 +10709,8 @@
 								{
 									"id": "mBYnIb4VGpkZ_gxsW",
 									"name": "Portersense_4",
+									"reference": "PSI71",
+									"reference_highlight": "Portersense",
 									"local_notes": "You know the direction, distance and ability of the teleportation activity.",
 									"cost_adj": "16",
 									"disabled": true
