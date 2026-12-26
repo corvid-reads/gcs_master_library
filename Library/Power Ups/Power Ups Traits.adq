@@ -13482,9 +13482,13 @@
 				"Perk",
 				"Physical"
 			],
-			"base_points": 1,
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -13613,9 +13617,13 @@
 				"Perk",
 				"Supernatural"
 			],
-			"base_points": 1,
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -15431,9 +15439,24 @@
 				"Perk",
 				"Physical"
 			],
-			"base_points": 1,
+			"points_per_level": 1,
+			"max_levels": "2",
+			"features": [
+				{
+					"type": "dr_bonus",
+					"locations": [
+						"hand"
+					],
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
@@ -15983,6 +16006,7 @@
 				"Physical"
 			],
 			"points_per_level": 1,
+			"max_levels": "2",
 			"can_level": true,
 			"levels": 1,
 			"calc": {
@@ -16001,6 +16025,7 @@
 				"Physical"
 			],
 			"points_per_level": 1,
+			"max_levels": "2",
 			"can_level": true,
 			"levels": 1,
 			"calc": {
@@ -17588,9 +17613,13 @@
 				"Perk",
 				"Physical"
 			],
-			"base_points": 1,
+			"points_per_level": 1,
+			"can_level": true,
+			"levels": 1,
 			"calc": {
-				"points": 1
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
