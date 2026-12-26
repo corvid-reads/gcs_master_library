@@ -652,6 +652,15 @@
 							"disabled": true
 						},
 						{
+							"id": "mBiE23wNi5cq6aeGc",
+							"name": "Margin-Based DX Penalty",
+							"reference": "PSI13",
+							"local_notes": "Gives -1 to DX per level for each point of failure, up to 10",
+							"cost_adj": "+30%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
 							"id": "mGrt_MCkCqYWQsYmf",
 							"name": "HT Penalty",
 							"reference": "B36",
@@ -666,6 +675,15 @@
 							"reference": "B36",
 							"local_notes": "Gives -1 to HT per level",
 							"cost_adj": "1%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "mQgt_-TlpByS2S5Nh",
+							"name": "Margin-Based HT Penalty",
+							"reference": "PSI13",
+							"local_notes": "Gives -1 to HT per level for each point of failure, up to 10",
+							"cost_adj": "+15%",
 							"levels": 1,
 							"disabled": true
 						},
@@ -688,6 +706,15 @@
 							"disabled": true
 						},
 						{
+							"id": "mtNgvYqhTiJAazko7",
+							"name": "Margin-Based IQ Penalty",
+							"reference": "PSI13",
+							"local_notes": "Gives -1 to IQ per level for each point of failure, up to 10",
+							"cost_adj": "+30%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
 							"id": "mRujRofkSR0Qz_6t4",
 							"name": "ST Penalty",
 							"reference": "B36",
@@ -702,6 +729,15 @@
 							"reference": "B36",
 							"local_notes": "Gives -1 to ST per level",
 							"cost_adj": "1%",
+							"levels": 1,
+							"disabled": true
+						},
+						{
+							"id": "mFwUMi4s5LWGGx7Tq",
+							"name": "Margin-Based ST Penalty",
+							"reference": "PSI13",
+							"local_notes": "Gives -1 to ST per level for each point of failure, up to 10",
+							"cost_adj": "+15%",
 							"levels": 1,
 							"disabled": true
 						}
@@ -4996,6 +5032,22 @@
 					"reference": "PSI13",
 					"local_notes": "@Ability@",
 					"cost_adj": "-30%",
+					"disabled": true
+				},
+				{
+					"id": "mYe8BHnQyYCex_SBP",
+					"name": "Limited, Psi",
+					"reference": "PSI13",
+					"local_notes": "With spells, chi powers or the like as well",
+					"cost_adj": "-10%",
+					"disabled": true
+				},
+				{
+					"id": "mzp4YFix2dJx5dXwF",
+					"name": "Limited, Psi",
+					"reference": "PSI13",
+					"local_notes": "With psi alone",
+					"cost_adj": "-5%",
 					"disabled": true
 				},
 				{
@@ -22914,9 +22966,23 @@
 					"disabled": true
 				},
 				{
+					"id": "mCS3ZnyK8unXWmvM6",
+					"name": "Cybernetic",
+					"reference": "B69",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
 					"id": "mWhAf893gubf7G6Ry",
 					"name": "Conditioning Only",
 					"reference": "B69",
+					"cost_adj": "-50%",
+					"disabled": true
+				},
+				{
+					"id": "mL7R_edZr0U7JLHwk",
+					"name": "Cybernetic Only",
+					"reference": "B70",
 					"cost_adj": "-50%",
 					"disabled": true
 				},
@@ -22992,6 +23058,22 @@
 					"reference": "PSI15",
 					"local_notes": "10 minutes",
 					"cost_adj": "70%",
+					"disabled": true
+				},
+				{
+					"id": "mIlDXQHbntaddP77e",
+					"name": "Slow and Sure",
+					"reference": "PSI15",
+					"local_notes": "1 minute",
+					"cost_adj": "+125%",
+					"disabled": true
+				},
+				{
+					"id": "mXoKnBN_754ArGMsO",
+					"name": "Slow and Sure Only",
+					"reference": "PSI15",
+					"local_notes": "1 minute",
+					"cost_adj": "+85%",
 					"disabled": true
 				},
 				{
@@ -27009,6 +27091,20 @@
 					"name": "Specialized",
 					"local_notes": "@Family: Canidae@",
 					"cost_adj": "-35%",
+					"disabled": true
+				},
+				{
+					"id": "mdreZmU0w3NqWwHev",
+					"name": "Cybernetic",
+					"reference": "B69,PSI16",
+					"cost_adj": "+50%",
+					"disabled": true
+				},
+				{
+					"id": "mfwjC9mEUt8Zt6mGl",
+					"name": "Cybernetic Only",
+					"reference": "B70,PSI16",
+					"cost_adj": "-50%",
 					"disabled": true
 				},
 				{
@@ -36282,6 +36378,141 @@
 					"reference": "SU30",
 					"cost_adj": "-50%",
 					"disabled": true
+				},
+				{
+					"id": "MML3DX_Ehpyj_RdrZ",
+					"name": "Modified Capacity",
+					"reference": "PSI18",
+					"children": [
+						{
+							"id": "mcDKJIUROOLqnh_CH",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BL/20, or 1 lb",
+							"cost_adj": "-30%",
+							"disabled": true
+						},
+						{
+							"id": "mew4q_d5QLOCjrXTO",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BL/10, or 2 lb",
+							"cost_adj": "-25%",
+							"disabled": true
+						},
+						{
+							"id": "mKJAGdgPstulQ8KPG",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BL/5, or 4 lb",
+							"cost_adj": "-20%",
+							"disabled": true
+						},
+						{
+							"id": "mFNV6Cy2V9KvQj9eR",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BL/3, or 7 lb",
+							"cost_adj": "-15%",
+							"disabled": true
+						},
+						{
+							"id": "mx7Q9kwGclnEGSMAq",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BL/2, or 10 lb",
+							"cost_adj": "-10%",
+							"disabled": true
+						},
+						{
+							"id": "mHaXtaQIIyMG1ggQk",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx3/4, or 15 lb",
+							"cost_adj": "-5%",
+							"disabled": true
+						},
+						{
+							"id": "mAL3sBS24WmqImPMQ",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx1.5, or 30 lb",
+							"cost_adj": "+5%",
+							"disabled": true
+						},
+						{
+							"id": "mU6sD6sKWerZ9TY0x",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx2, or 40 lb",
+							"cost_adj": "+10%",
+							"disabled": true
+						},
+						{
+							"id": "mbK2yljLT5p8HDvyy",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx2.5, or 50 lb",
+							"cost_adj": "+15%",
+							"disabled": true
+						},
+						{
+							"id": "mksxp_4Fkd-vvtai9",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx3, or 60 lb",
+							"cost_adj": "+20%",
+							"disabled": true
+						},
+						{
+							"id": "m5yipYgH6xgredfEm",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx4.5, or 90 lb",
+							"cost_adj": "+25%",
+							"disabled": true
+						},
+						{
+							"id": "mhChWoHE_9Icf76R3",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx6, or 120 lb",
+							"cost_adj": "+30%",
+							"disabled": true
+						},
+						{
+							"id": "mDFbIw1zjVDxTL-bK",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx7, or 140 lb",
+							"cost_adj": "+35%",
+							"disabled": true
+						},
+						{
+							"id": "mFvXaSHm3TNQnLSjf",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx8, or 160 lb",
+							"cost_adj": "+40%",
+							"disabled": true
+						},
+						{
+							"id": "mYf13WksGEXZvBYpF",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx9, or 180 lb",
+							"cost_adj": "+45%",
+							"disabled": true
+						},
+						{
+							"id": "m8HnJfi1A6VqCiX0B",
+							"name": "Modified Capacity",
+							"reference": "PSI18",
+							"local_notes": "BLx10, or 200 lb",
+							"cost_adj": "+50%",
+							"disabled": true
+						}
+					]
 				},
 				{
 					"id": "mjvPUDLlywJWZMqam",
