@@ -1,0 +1,40 @@
+{
+	"file_type": "skill_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "sBos52FNQMZuk-9Mu",
+			"name": "Expert Skill",
+			"reference": "MTLOS20",
+			"local_notes": "General knowledge of IQ/A spells. Thaumatology includes it",
+			"tags": [
+				"Knowledge",
+				"Magical",
+				"Occult",
+				"Scholarly"
+			],
+			"specialization": "Folk Magic",
+			"difficulty": "iq/h",
+			"points": 1
+		},
+		{
+			"id": "sVTUj2LY3F7uwj979",
+			"name": "Savoir-Faire",
+			"reference": "MTLOS20",
+			"local_notes": "Where wizards have their own specialty, it and this one also default to each other at -2",
+			"tags": [
+				"Knowledge",
+				"Social"
+			],
+			"specialization": "Wise Folk",
+			"difficulty": "iq/e",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -4
+				}
+			],
+			"points": 1
+		}
+	]
+}
