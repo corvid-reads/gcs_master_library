@@ -1487,6 +1487,7 @@
 					"id": "m93oGgsQABeQWZgTE",
 					"name": "Power Modifier",
 					"reference": "P27",
+					"reference_highlight": "Magical -10%",
 					"local_notes": "Magical",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -2229,6 +2230,7 @@
 					"id": "m9v1cDAR6SNkRAQLK",
 					"name": "Power modifier",
 					"reference": "P27",
+					"reference_highlight": "Elemental -10%",
 					"local_notes": "Elemental",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -2237,6 +2239,7 @@
 					"id": "mwKbRbmrbKdVnkk0v",
 					"name": "Power Modifier",
 					"reference": "P29",
+					"reference_highlight": "Super -10%",
 					"local_notes": "Super",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -2309,7 +2312,7 @@
 					"id": "m0u4_tFp3ths3GtLy",
 					"name": "Steal FP then HP",
 					"reference": "P96",
-					"reference_highlight": "Steal FP",
+					"reference_highlight": "drain HP when your victim has 0",
 					"cost_adj": "50%",
 					"disabled": true
 				},
