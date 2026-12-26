@@ -1,0 +1,803 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tlTwtFY6vFeltFwNh",
+			"name": "Talent (Hedge Magician)",
+			"reference": "MTLOS19",
+			"local_notes": "Counts only for the IQ/A spells of this book",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Talent"
+			],
+			"points_per_level": 5,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to a Per-4 roll to notice magic items",
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ache"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ack"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Adjuration"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Aid"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Aide"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Analgesic"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Anticipate"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Badger Paws"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Belch"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Bender Defender"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Birth Control"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Blend In"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Call"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Cloud"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Cushion"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Disbelieve"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Diver's Blessing"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Drama"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Dramatic Departure"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Easy Rider"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Eat Crow"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ember"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Emergency Staff"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Find Ingredient"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Flee"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Flexibility"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Gargoyle Skin"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Glutton's Cheat"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Goggles"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Groom"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Hypnotize"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Image"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "starts_with",
+						"qualifier": "Insect Repell"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Invoke"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Jolt"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Keyfinder"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Know Thyself"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Magician's Minion"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Magnetic Finger"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mer-Speech"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Mighty Breath"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Open Door"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Oven Mitts"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Patience"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Pebble"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Phosphorescence"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Puff"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Remote Start"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Reorient"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Reverie of Ruin"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual of Reaping"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sea Legs"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Selective Hearing"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Shadowplay"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sink"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sorcerer's Stand-In"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sorcerous Signal"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Spell of Sowing"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sponge"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Spotless Hands"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Squeak"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Squirt"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Stand Out"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Startle"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Stifle"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Stinkguard"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Storm Shelter"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sweat"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Sweet Oblivion"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Tack"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Test"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Thaumatomancy"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Throw Voice"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Twinkle"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Use Item"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Volatility"
+					},
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "spell_bonus",
+					"match": "spell_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Wizardly Workshop"
+					},
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 5,
+				"level": 1,
+				"current_level": 1
+			}
+		}
+	]
+}
