@@ -21,6 +21,12 @@
 						"Psionics"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -51,6 +57,12 @@
 						"Psionics"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -780,10 +792,10 @@
 						"PsionicSkill:Astral Projection",
 						"Psionics"
 					],
-					"difficulty": "will/h",
+					"difficulty": "dx/h",
 					"defaults": [
 						{
-							"type": "will",
+							"type": "dx",
 							"modifier": -6
 						}
 					],
@@ -1158,6 +1170,12 @@
 						"Psionics"
 					],
 					"difficulty": "will/h",
+					"defaults": [
+						{
+							"type": "will",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -1230,6 +1248,12 @@
 						"Psionics"
 					],
 					"difficulty": "will/h",
+					"defaults": [
+						{
+							"type": "will",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -1266,6 +1290,12 @@
 						"Psionics"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -1275,7 +1305,7 @@
 								"has": true,
 								"name": {
 									"compare": "is",
-									"qualifier": "Dream Control"
+									"qualifier": "Dream Projection"
 								},
 								"notes": {
 									"compare": "contains",
@@ -1338,6 +1368,12 @@
 						"Psionics"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -1956,7 +1992,7 @@
 									"compare": "is",
 									"qualifier": "Radar Sense"
 								},
-								"modifier": -5
+								"modifier": -8
 							},
 							"limit": 0,
 							"points": 2
@@ -3030,12 +3066,12 @@
 						},
 						"modifier": -5
 					},
-					"limit": -2,
+					"limit": 0,
 					"points": 2
 				},
 				{
 					"id": "sh2FvdF3A7mWNMpAF",
-					"name": "Illuminated",
+					"name": "Illumination",
 					"reference": "PSI43",
 					"tags": [
 						"Divination",
@@ -3108,9 +3144,10 @@
 						"name": {
 							"compare": "is",
 							"qualifier": "Psi Sense"
-						}
+						},
+						"modifier": -5
 					},
-					"limit": -5,
+					"limit": 0,
 					"points": 2
 				},
 				{
@@ -3909,6 +3946,7 @@
 						},
 						"modifier": -10
 					},
+					"limit": 0,
 					"points": 2
 				},
 				{
@@ -4557,10 +4595,10 @@
 						"Psionics",
 						"Psychic Healing"
 					],
-					"difficulty": "iq/h",
+					"difficulty": "ht/h",
 					"defaults": [
 						{
-							"type": "iq",
+							"type": "ht",
 							"modifier": -6
 						}
 					],
@@ -6159,6 +6197,12 @@
 						"Psychometabolism"
 					],
 					"difficulty": "ht/h",
+					"defaults": [
+						{
+							"type": "ht",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -6210,6 +6254,12 @@
 						"Psychometabolism"
 					],
 					"difficulty": "iq/h",
+					"defaults": [
+						{
+							"type": "iq",
+							"modifier": -6
+						}
+					],
 					"prereqs": {
 						"type": "prereq_list",
 						"all": true,
@@ -6244,7 +6294,7 @@
 						"type": "skill",
 						"name": {
 							"compare": "is",
-							"qualifier": "Projected Sense"
+							"qualifier": "Projected Senses"
 						},
 						"modifier": -4
 					},
@@ -6438,7 +6488,7 @@
 						},
 						{
 							"id": "qeuR3ta-nr3Rj7Uq0",
-							"name": "Full Communication",
+							"name": "Full Communion",
 							"reference": "PSI60",
 							"tags": [
 								"Communication",
@@ -7121,7 +7171,7 @@
 						},
 						{
 							"id": "qeWillZNu_FOMea6v",
-							"name": "Psychosmatic",
+							"name": "Psychosomatic",
 							"reference": "PSI63",
 							"tags": [
 								"Control",
@@ -8178,7 +8228,7 @@
 						"Psionics",
 						"Teleportation"
 					],
-					"difficulty": "iq/h",
+					"difficulty": "will/h",
 					"defaults": [
 						{
 							"type": "will",
