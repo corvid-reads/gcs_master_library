@@ -6,7 +6,7 @@
 			"id": "s_m9ZqpX3PROt8lpQ",
 			"name": "Alchemy",
 			"reference": "TAB12,B174",
-			"local_notes": "No default for Chemistry",
+			"local_notes": "Gives no default to Chemistry",
 			"tags": [
 				"Magical",
 				"Natural Science",
@@ -67,7 +67,7 @@
 			"id": "st4ti_JFiykS2ZJbQ",
 			"name": "Path of Cunning",
 			"reference": "TAB11,T140",
-			"local_notes": "For Ritual Magic (Esoteric Philosophy), without a default from it",
+			"local_notes": "For Ritual Magic (Esoteric Philosophy)",
 			"tags": [
 				"Magical",
 				"Occult"
@@ -205,7 +205,6 @@
 			"id": "sOy0_U8OGw89q98la",
 			"name": "Ritual Magic",
 			"reference": "TAB11,B218",
-			"local_notes": "Also needs written Native comprehension of a language",
 			"tags": [
 				"Magical",
 				"Occult"
