@@ -255,6 +255,8 @@
 				{
 					"id": "MqD2QsgSiYQeHsusx",
 					"name": "DR",
+					"reference": "SPWS6",
+					"reference_highlight": "Force Dome",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -274,6 +276,7 @@
 							"id": "mzVs2wZ-5bbTCiE8p",
 							"name": "DR 20",
 							"reference": "SPWS6",
+							"reference_highlight": "DR Full Cost",
 							"cost_adj": "x2",
 							"disabled": true
 						},
@@ -281,6 +284,7 @@
 							"id": "mto3Lj0V5Bn0dRNk_",
 							"name": "DR 30",
 							"reference": "SPWS6",
+							"reference_highlight": "DR Full Cost",
 							"cost_adj": "x3",
 							"disabled": true
 						},
@@ -288,6 +292,7 @@
 							"id": "mxLHUcaUPeLhLTUp1",
 							"name": "DR 50",
 							"reference": "SPWS6",
+							"reference_highlight": "DR Full Cost",
 							"cost_adj": "x5",
 							"disabled": true
 						},
@@ -295,6 +300,7 @@
 							"id": "mUmAAjUbcVmlxLhIE",
 							"name": "DR 100",
 							"reference": "SPWS6",
+							"reference_highlight": "DR Full Cost",
 							"cost_adj": "x10",
 							"disabled": true
 						}
@@ -389,6 +395,8 @@
 				{
 					"id": "MEt4JD9ZPMRZ9eCtp",
 					"name": "DR and HP",
+					"reference": "SPWS7",
+					"reference_highlight": "Force Wall",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -401,6 +409,7 @@
 							"id": "mH5AdJ6EdjMT2Y26k",
 							"name": "DR 12, HP 2",
 							"reference": "SPWS7",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x1",
 							"disabled": true
 						},
@@ -408,6 +417,7 @@
 							"id": "mUNFqWTGGZrtar8Vy",
 							"name": "DR 24, HP 4",
 							"reference": "SPWS7",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x2",
 							"disabled": true
 						},
@@ -415,6 +425,7 @@
 							"id": "mQFADEJT0IbXu3NWY",
 							"name": "DR 36, HP 6",
 							"reference": "SPWS7",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x3",
 							"disabled": true
 						},
@@ -422,6 +433,7 @@
 							"id": "m4OIjJJBy5ri44SbV",
 							"name": "DR 60, HP 10",
 							"reference": "SPWS7",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x5",
 							"disabled": true
 						},
@@ -429,6 +441,7 @@
 							"id": "mw90ehpb1pq9Fd4H5",
 							"name": "DR 120, HP 20",
 							"reference": "SPWS7",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x10",
 							"disabled": true
 						}
@@ -685,6 +698,8 @@
 				{
 					"id": "M7uaUql5crYlVmyLC",
 					"name": "Dodge",
+					"reference": "SPWS9",
+					"reference_highlight": "Protect Animals",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -697,6 +712,7 @@
 							"id": "mYJ5qp7kelyGLuN2H",
 							"name": "No bonus to Dodge",
 							"reference": "SPWS9",
+							"reference_highlight": "Dodge Bonus Full Cost",
 							"cost_adj": "+0",
 							"disabled": true
 						},
@@ -704,6 +720,7 @@
 							"id": "mS3WH1N6DJx8QREQ1",
 							"name": "+1 to Dodge",
 							"reference": "SPWS9",
+							"reference_highlight": "Dodge Bonus Full Cost",
 							"cost_adj": "+14",
 							"disabled": true
 						},
@@ -711,6 +728,7 @@
 							"id": "mhPWKvURnzidmiIEb",
 							"name": "+2 to Dodge",
 							"reference": "SPWS9",
+							"reference_highlight": "Dodge Bonus Full Cost",
 							"cost_adj": "+27",
 							"disabled": true
 						},
@@ -718,6 +736,7 @@
 							"id": "msWMAEq_VP6c6eGmA",
 							"name": "+3 to Dodge",
 							"reference": "SPWS9",
+							"reference_highlight": "Dodge Bonus Full Cost",
 							"cost_adj": "+41",
 							"disabled": true
 						}
@@ -923,6 +942,7 @@
 					"id": "moJZa2OTvZnQHbWOg",
 					"name": "Improved",
 					"reference": "SPWS10",
+					"reference_highlight": "Resist Pressure",
 					"local_notes": "Pressure Support up to 3",
 					"cost_adj": "+11",
 					"disabled": true
@@ -1126,6 +1146,7 @@
 					"id": "mEu20rTTu-5Fh-JU0",
 					"name": "Improved",
 					"reference": "SPWS12",
+					"reference_highlight": "Sense Observation",
 					"local_notes": "Mundane observers as well",
 					"cost_adj": "x3",
 					"disabled": true
@@ -1171,6 +1192,7 @@
 					"id": "mDnXoY1SIR8qWKWP5",
 					"name": "Improved",
 					"reference": "SPWS12",
+					"reference_highlight": "Shade",
 					"local_notes": "On anyone within 100 yards, 90 min",
 					"cost_adj": "+18",
 					"disabled": true
@@ -1245,6 +1267,8 @@
 				{
 					"id": "Mix3_khcIlNK-VuGY",
 					"name": "Penalty",
+					"reference": "SPWS13",
+					"reference_highlight": "Teleport Shield",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -1257,6 +1281,7 @@
 							"id": "m1p7jQKposV2Y8Yz1",
 							"name": "-5 to teleport, 5 yards",
 							"reference": "SPWS13",
+							"reference_highlight": "Teleport Shield",
 							"cost_adj": "+0",
 							"disabled": true
 						},
@@ -1264,6 +1289,7 @@
 							"id": "mBt58CayMMqcl3Fxs",
 							"name": "-10 to teleport, 10 yards",
 							"reference": "SPWS13",
+							"reference_highlight": "Teleport Shield",
 							"cost_adj": "+30",
 							"disabled": true
 						},
@@ -1271,6 +1297,7 @@
 							"id": "mEcVixqzzwEMtV2Xl",
 							"name": "-15 to teleport, 15 yards",
 							"reference": "SPWS13",
+							"reference_highlight": "Teleport Shield",
 							"cost_adj": "+60",
 							"disabled": true
 						}
@@ -1317,6 +1344,7 @@
 					"id": "mrqA0DTuROd1NnhWg",
 					"name": "Improved",
 					"reference": "SPWS13",
+					"reference_highlight": "Umbrella",
 					"local_notes": "On anyone within 100 yards, 90 min",
 					"cost_adj": "+18",
 					"disabled": true
@@ -1331,6 +1359,7 @@
 			"id": "t3_rz3j9kiCccFtak",
 			"name": "Utter Dome (DR 10)",
 			"reference": "SPWS13",
+			"reference_highlight": "Utter Dome",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1365,6 +1394,7 @@
 			"id": "tIlh2MMlNy1mDw7eK",
 			"name": "Utter Dome (DR 20)",
 			"reference": "SPWS13",
+			"reference_highlight": "Utter Dome",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1399,6 +1429,7 @@
 			"id": "tzpP6rOWWmcTJkCz9",
 			"name": "Utter Dome (DR 30)",
 			"reference": "SPWS13",
+			"reference_highlight": "Utter Dome",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1433,6 +1464,7 @@
 			"id": "tPxWPGtoQheVE0UCI",
 			"name": "Utter Dome (DR 50)",
 			"reference": "SPWS13",
+			"reference_highlight": "Utter Dome",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1467,6 +1499,7 @@
 			"id": "tRK8IdRfq-yfKfd5X",
 			"name": "Utter Dome (DR 100)",
 			"reference": "SPWS13",
+			"reference_highlight": "Utter Dome",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1525,6 +1558,8 @@
 				{
 					"id": "MmjuFBxeiNJDx1YIa",
 					"name": "DR and HP",
+					"reference": "SPWS14",
+					"reference_highlight": "Utter Wall",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -1537,6 +1572,7 @@
 							"id": "mXfijg8uZb1pO9ADJ",
 							"name": "DR 12, HP 2",
 							"reference": "SPWS14",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x1",
 							"disabled": true
 						},
@@ -1544,6 +1580,7 @@
 							"id": "mwo8LW9qNNh-PnLu5",
 							"name": "DR 24, HP 4",
 							"reference": "SPWS14",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x2",
 							"disabled": true
 						},
@@ -1551,6 +1588,7 @@
 							"id": "mWWUme5yXr7OOE8Kc",
 							"name": "DR 36, HP 6",
 							"reference": "SPWS14",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x3",
 							"disabled": true
 						},
@@ -1558,6 +1596,7 @@
 							"id": "m2IO_4ZlUsqvpIZkf",
 							"name": "DR 60, HP 10",
 							"reference": "SPWS14",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x5",
 							"disabled": true
 						},
@@ -1565,6 +1604,7 @@
 							"id": "m7umH5ltFerqHqSgM",
 							"name": "DR 120, HP 20",
 							"reference": "SPWS14",
+							"reference_highlight": "DR HP Full Cost",
 							"cost_adj": "x10",
 							"disabled": true
 						}
