@@ -6,6 +6,7 @@
 			"id": "pbUGvAJXyJEBP2lqq",
 			"name": "Body of Fluid",
 			"reference": "MSDM7,M24,M185",
+			"reference_highlight": "Body of Fluid (VH)",
 			"tags": [
 				"Air",
 				"Water"
@@ -47,6 +48,7 @@
 			"id": "pN1tlkjZ-Bi9vxn3y",
 			"name": "Create Fluid",
 			"reference": "MSDM7,M23,M184",
+			"reference_highlight": "Create Fluid (VH)",
 			"tags": [
 				"Air",
 				"Water"
@@ -106,6 +108,7 @@
 			"id": "pcKgkWnNZwX1Qt910",
 			"name": "Earth to Fluid",
 			"reference": "MSDM7,M25,M52",
+			"reference_highlight": "Earth to Fluid (VH)",
 			"tags": [
 				"Air",
 				"Earth",
@@ -218,6 +221,7 @@
 			"id": "ppYj_zJqrg2HxVVgT",
 			"name": "Fluid Jet",
 			"reference": "MSDM7,M24,M187",
+			"reference_highlight": "Fluid Jet (VH)",
 			"tags": [
 				"Air",
 				"Water"
@@ -320,6 +324,7 @@
 			"id": "pHrb1TG_MM5x8zkio",
 			"name": "Fluid Vision",
 			"reference": "MSDM7,M24,M187",
+			"reference_highlight": "Fluid Vision (VH)",
 			"tags": [
 				"Air",
 				"Knowledge",
@@ -362,6 +367,7 @@
 			"id": "pCxzPppwAAhvHA4La",
 			"name": "Purify Fluid",
 			"reference": "MSDM8,M23,M184",
+			"reference_highlight": "Purify Fluid (VH)",
 			"tags": [
 				"Air",
 				"Water"
@@ -383,6 +389,7 @@
 			"id": "pfvJN4O1KO73qodb0",
 			"name": "Seek Fluid",
 			"reference": "MSDM8,M23,M184",
+			"reference_highlight": "Seek Fluid (VH)",
 			"tags": [
 				"Air",
 				"Water"
@@ -404,6 +411,7 @@
 			"id": "pMmJPdsExwdMkBHe9",
 			"name": "Shape Fluid",
 			"reference": "MSDM8,M24,M185",
+			"reference_highlight": "Shape Fluid (VH)",
 			"tags": [
 				"Air",
 				"Water"
@@ -457,6 +465,7 @@
 			"id": "pwaEOCwgaFZ5U1_Al",
 			"name": "Walk on Fluid",
 			"reference": "MSDM8,M25,M186",
+			"reference_highlight": "Walk on Fluid (VH)",
 			"tags": [
 				"Air",
 				"Water"
@@ -707,6 +716,7 @@
 			"id": "pZsHVQh0Ydz9OfL6b",
 			"name": "Mass Resist Acid",
 			"reference": "MSDM13,M190",
+			"reference_highlight": "Resist Acid",
 			"local_notes": "Iron Magic",
 			"tags": [
 				"Protection & Warning",
@@ -765,6 +775,7 @@
 			"id": "pW4O2kd39Arzdya5v",
 			"name": "Mass Resist Cold",
 			"reference": "MSDM13,M74",
+			"reference_highlight": "Resist Cold",
 			"local_notes": "Iron Magic",
 			"tags": [
 				"Fire"
@@ -821,6 +832,7 @@
 			"id": "pu0at1QGJuzwSEvZT",
 			"name": "Mass Resist Fire",
 			"reference": "MSDM13,M74",
+			"reference_highlight": "Resist Fire",
 			"local_notes": "Iron Magic",
 			"tags": [
 				"Fire"
@@ -877,6 +889,7 @@
 			"id": "p2d4Gr9jrn13wnqUl",
 			"name": "Mass Resist Lightning",
 			"reference": "MSDM13,M196",
+			"reference_highlight": "Resist Lightning",
 			"local_notes": "Iron Magic",
 			"tags": [
 				"Air",
@@ -937,6 +950,7 @@
 			"id": "pThiyzvfh3s3A8i-C",
 			"name": "Mass Resist Pressure",
 			"reference": "MSDM13,M169",
+			"reference_highlight": "Resist Pressure",
 			"local_notes": "Iron Magic",
 			"tags": [
 				"Protection & Warning"
@@ -993,6 +1007,7 @@
 			"id": "pl8OhZLbdlgzpEc9Z",
 			"name": "Mass Resist Sound",
 			"reference": "MSDM13,M173",
+			"reference_highlight": "Resist Sound",
 			"local_notes": "Iron Magic",
 			"tags": [
 				"Protection & Warning",
@@ -1051,6 +1066,7 @@
 			"id": "pQPuKKlVkNcgh1L8O",
 			"name": "Mass Resist Water",
 			"reference": "MSDM13,M186",
+			"reference_highlight": "Resist Water",
 			"local_notes": "Iron Magic",
 			"tags": [
 				"Protection & Warning",
