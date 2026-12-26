@@ -1,0 +1,1726 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tsEHk8NWlZup-h4IV",
+			"name": "Armor",
+			"reference": "SPWS4",
+			"local_notes": "Buff, 100 yards, 3 min. +2 DR per level",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 12,
+			"points_per_level": 11,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 23,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "teI6VAfbpzrxSuCfj",
+			"name": "Atmosphere Dome",
+			"reference": "SPWS4",
+			"local_notes": "Area, casting roll IQ, 100 yards, maintained. Within 5 yards per level, the air is as you define it",
+			"tags": [
+				"Air",
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"points_per_level": 35,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 35,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t8Z6gpr8WbMAJsP_b",
+			"name": "Black Sphere",
+			"reference": "SPWS4",
+			"local_notes": "Resisted by HT or by getting out of it, casting roll Will, any range. Destroys the subject with all it carries. Needs the GM's approval",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 110,
+			"calc": {
+				"points": 110
+			}
+		},
+		{
+			"id": "tvAKG15qMn0o-8rXY",
+			"name": "Bladeturning",
+			"reference": "SPWS5",
+			"local_notes": "Buff, 100 yards, 3 min. Cutting melee attacks do crushing damage, and a failed ST roll costs the attacker the weapon",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 30,
+			"calc": {
+				"points": 30
+			}
+		},
+		{
+			"id": "tcYUVUg8id5dj1ify",
+			"name": "Catch Missile",
+			"reference": "SPWS5",
+			"local_notes": "On yourself, maintained. Catch missiles with a parry by DX or Parry Missile Weapons",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "mwHNJ_qNtVAdKe5_Y",
+					"name": "Improved",
+					"reference": "SPWS5",
+					"local_notes": "-2 instead of -4 for each further parry with the same arm",
+					"cost_adj": "+9",
+					"disabled": true
+				}
+			],
+			"base_points": 11,
+			"calc": {
+				"points": 11
+			}
+		},
+		{
+			"id": "t_80rn6DChnpJLdIs",
+			"name": "Coolness",
+			"reference": "SPWS5",
+			"local_notes": "Buff, 100 yards, 5 hrs. Comfortable in 10°F more heat per point of HT",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural",
+				"Water"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 29,
+			"calc": {
+				"points": 29
+			}
+		},
+		{
+			"id": "tFVwR_TVU3PkvqekX",
+			"name": "Detect Poison",
+			"reference": "SPWS6",
+			"local_notes": "Information, casting roll Per, any range. Finds the nearest poison, which IQ or Poisons+4 identifies",
+			"tags": [
+				"Healing",
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 21,
+			"calc": {
+				"points": 21
+			}
+		},
+		{
+			"id": "tPWIZEe0ETJ602yhY",
+			"name": "Force Dome",
+			"reference": "SPWS6",
+			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against nonmagical attacks and Jet and Missile spells",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "MqD2QsgSiYQeHsusx",
+					"name": "DR",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "msyR6HQgazqhNFzNS",
+							"name": "DR 10",
+							"reference": "SPWS6",
+							"cost_adj": "x1",
+							"disabled": true
+						},
+						{
+							"id": "mzVs2wZ-5bbTCiE8p",
+							"name": "DR 20",
+							"reference": "SPWS6",
+							"cost_adj": "x2",
+							"disabled": true
+						},
+						{
+							"id": "mto3Lj0V5Bn0dRNk_",
+							"name": "DR 30",
+							"reference": "SPWS6",
+							"cost_adj": "x3",
+							"disabled": true
+						},
+						{
+							"id": "mxLHUcaUPeLhLTUp1",
+							"name": "DR 50",
+							"reference": "SPWS6",
+							"cost_adj": "x5",
+							"disabled": true
+						},
+						{
+							"id": "mUmAAjUbcVmlxLhIE",
+							"name": "DR 100",
+							"reference": "SPWS6",
+							"cost_adj": "x10",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"base_points": 87.5,
+			"points_per_level": 25,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 113,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t1woioN2RtUOK50Wd",
+			"name": "Force Guillotine",
+			"reference": "SPWS6",
+			"local_notes": "Obvious, resisted by HT, casting roll Will, any range. Not against magical creatures or items. Needs the GM's approval",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 315,
+			"weapons": [
+				{
+					"id": "WsBRgOYSIeQhVCssW",
+					"sv": 1,
+					"damage": {
+						"type": "cut",
+						"base": "5dx4"
+					},
+					"usage": "Will",
+					"usage_notes": "Add Sorcery Talent. HT to resist, ignores DR",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "will"
+						}
+					],
+					"calc": {
+						"damage": "5dx4 cut"
+					}
+				}
+			],
+			"calc": {
+				"points": 315
+			}
+		},
+		{
+			"id": "tnVCmtvrly3WCtFpE",
+			"name": "Force Wall",
+			"reference": "SPWS7",
+			"local_notes": "Obvious, 100 yards, 5 min. 6 square yards, doubled by each level after the first. DR against nonmagical attacks and Jet and Missile spells",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "MEt4JD9ZPMRZ9eCtp",
+					"name": "DR and HP",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mH5AdJ6EdjMT2Y26k",
+							"name": "DR 12, HP 2",
+							"reference": "SPWS7",
+							"cost_adj": "x1",
+							"disabled": true
+						},
+						{
+							"id": "mUNFqWTGGZrtar8Vy",
+							"name": "DR 24, HP 4",
+							"reference": "SPWS7",
+							"cost_adj": "x2",
+							"disabled": true
+						},
+						{
+							"id": "mQFADEJT0IbXu3NWY",
+							"name": "DR 36, HP 6",
+							"reference": "SPWS7",
+							"cost_adj": "x3",
+							"disabled": true
+						},
+						{
+							"id": "m4OIjJJBy5ri44SbV",
+							"name": "DR 60, HP 10",
+							"reference": "SPWS7",
+							"cost_adj": "x5",
+							"disabled": true
+						},
+						{
+							"id": "mw90ehpb1pq9Fd4H5",
+							"name": "DR 120, HP 20",
+							"reference": "SPWS7",
+							"cost_adj": "x10",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"base_points": 37,
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 47,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tj5j8Aqali5iqG2PM",
+			"name": "Freedom",
+			"reference": "SPWS7",
+			"local_notes": "Buff, 100 yards, 3 min. +1 per level to keep or regain freedom of movement. The GM may allow more than 5 levels",
+			"tags": [
+				"Mental",
+				"Movement",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 12,
+			"points_per_level": 7,
+			"max_levels": "5",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 19,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t2DnobB8Q6SadePq3",
+			"name": "Iron Arm",
+			"reference": "SPWS7",
+			"local_notes": "On yourself, maintained. +3 to unarmed Parry with one arm, which counts as armed",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "mWJE4ItoVW8dWiRqd",
+					"name": "Improved",
+					"reference": "SPWS7",
+					"local_notes": "-2 instead of -4 for each further parry with that arm",
+					"cost_adj": "+9",
+					"disabled": true
+				}
+			],
+			"base_points": 12,
+			"calc": {
+				"points": 12
+			}
+		},
+		{
+			"id": "tt6sZsseSL3J-QYNt",
+			"name": "Magelock",
+			"reference": "SPWS7,TSOR23",
+			"local_notes": "By touch, 5 hrs. Locks a door, window or the like. +5 DR per level after the first against breaking it open",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 10,
+			"points_per_level": 15,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 25,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tiRusCnMvASkxBOXb",
+			"name": "Missile Shield",
+			"reference": "SPWS8",
+			"local_notes": "Buff, 100 yards, 3 min. Ranged attacks with a basic damage of up to 2d per level miss",
+			"tags": [
+				"Mental",
+				"Movement",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 12,
+			"points_per_level": 28,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 40,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t-c9S45ZxpRIXgWjO",
+			"name": "Mystic Mist",
+			"reference": "SPWS8",
+			"local_notes": "Area, 100 yards, 8 hrs. 2 yards, doubled by each level after the first. -9 to Vision and Fright Checks for all but those you choose",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 182,
+			"points_per_level": 9,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 191,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tJ2bMEIFGtT38QLJw",
+			"name": "Nightingale",
+			"reference": "SPWS8",
+			"local_notes": "Area, resisted by DX, casting roll Will, any range, 8 hrs. 2 yards, doubled by each level after the first. +10 to hear those who walk there and fail to resist",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 44,
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 49,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tTZuIY0TO5K7rwMhz",
+			"name": "Protect Animals",
+			"reference": "SPWS9",
+			"local_notes": "Area, casting roll Will, any range, 30 min. 2 yards, doubled by each level after the first. DR 5 (Tough Skin) for the animals you choose",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "M7uaUql5crYlVmyLC",
+					"name": "Dodge",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mYJ5qp7kelyGLuN2H",
+							"name": "No bonus to Dodge",
+							"reference": "SPWS9",
+							"cost_adj": "+0",
+							"disabled": true
+						},
+						{
+							"id": "mS3WH1N6DJx8QREQ1",
+							"name": "+1 to Dodge",
+							"reference": "SPWS9",
+							"cost_adj": "+14",
+							"disabled": true
+						},
+						{
+							"id": "mhPWKvURnzidmiIEb",
+							"name": "+2 to Dodge",
+							"reference": "SPWS9",
+							"cost_adj": "+27",
+							"disabled": true
+						},
+						{
+							"id": "msWMAEq_VP6c6eGmA",
+							"name": "+3 to Dodge",
+							"reference": "SPWS9",
+							"cost_adj": "+41",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"base_points": 42,
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 47,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t6SHhASrcvhY67Igt",
+			"name": "Reflect Gaze",
+			"reference": "SPWS9",
+			"local_notes": "On yourself, maintained. Gaze attacks work on the attacker instead",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 56,
+			"calc": {
+				"points": 56
+			}
+		},
+		{
+			"id": "t2alFiow3xlNA_3h1",
+			"name": "Resist Acid",
+			"reference": "SPWS9",
+			"local_notes": "Buff, 100 yards, 30 min. DR 10 per level against acid, inside the body as well, and acid erodes no DR",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural",
+				"Water"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 34,
+			"points_per_level": 40,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 74,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tKs1a_WBTSETKtqXs",
+			"name": "Resist Disease",
+			"reference": "SPWS10",
+			"local_notes": "Buff, 100 yards, 15 hrs. Immunity to disease",
+			"tags": [
+				"Healing",
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 31,
+			"calc": {
+				"points": 31
+			}
+		},
+		{
+			"id": "tCat4u_Osj2HopkYH",
+			"name": "Resist Lightning",
+			"reference": "SPWS10",
+			"local_notes": "Buff, 100 yards, 30 min. DR 10 per level against electricity, inside the body as well, and no DR counts as metallic",
+			"tags": [
+				"Air",
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural",
+				"Weather"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 31,
+			"points_per_level": 40,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 71,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tHZdzmV4b-LmfRDff",
+			"name": "Resist Poison",
+			"reference": "SPWS10",
+			"local_notes": "Buff, 100 yards, 15 hrs. Immunity to poison",
+			"tags": [
+				"Healing",
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 36,
+			"calc": {
+				"points": 36
+			}
+		},
+		{
+			"id": "t3w9WUVCrRSR_UqJg",
+			"name": "Resist Pressure",
+			"reference": "SPWS10",
+			"local_notes": "Buff, 100 yards, 15 hrs. Pressure Support 1 or Vacuum Support",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "moJZa2OTvZnQHbWOg",
+					"name": "Improved",
+					"reference": "SPWS10",
+					"local_notes": "Pressure Support up to 3",
+					"cost_adj": "+11",
+					"disabled": true
+				}
+			],
+			"base_points": 30,
+			"calc": {
+				"points": 30
+			}
+		},
+		{
+			"id": "te-bmeIMRVNwd4qt5",
+			"name": "Resist Radiation",
+			"reference": "SPWS10",
+			"local_notes": "Buff, 100 yards, 15 hrs. PF 5, 20, 100 and 500 at levels 1 to 4, immunity at level 5",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural",
+				"Technological"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 22,
+			"points_per_level": 11,
+			"max_levels": "5",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 33,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tMzOwcnNHxyPZ_Ske",
+			"name": "Resist Sound",
+			"reference": "SPWS11,SSS9",
+			"local_notes": "Buff, 100 yards, 30 min. DR 10 per level against sound, inside the body as well, and Protected Hearing",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 30,
+			"points_per_level": 40,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 70,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tiOKaruxZYnWTPhFb",
+			"name": "Resist Water",
+			"reference": "SPWS11",
+			"local_notes": "Buff, 100 yards, 30 min. Repels water. DR 2 against acid, which erodes no DR",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural",
+				"Water"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 32,
+			"calc": {
+				"points": 32
+			}
+		},
+		{
+			"id": "t4oP6ZdPL5SlbiHkC",
+			"name": "Reverse Missiles",
+			"reference": "SPWS11,TSOR24",
+			"local_notes": "Buff, 100 yards, 3 min. Ranged attacks with a basic damage of up to 2d per level hit the attacker instead",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 12,
+			"points_per_level": 63,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 75,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "thGvlTV5m6RzaV1Su",
+			"name": "Sense Danger",
+			"reference": "SPWS12",
+			"local_notes": "Information, casting roll Per. Danger nearby or a few minutes away",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 4,
+			"calc": {
+				"points": 4
+			}
+		},
+		{
+			"id": "tKBgytqTrdDbE9QEm",
+			"name": "Sense Observation",
+			"reference": "SPWS12",
+			"local_notes": "Area, Information, 100 yards, 3 hrs. 2 yards, doubled by each level after the first, or one subject. Per to notice supernatural observers",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "mEu20rTTu-5Fh-JU0",
+					"name": "Improved",
+					"reference": "SPWS12",
+					"local_notes": "Mundane observers as well",
+					"cost_adj": "x3",
+					"disabled": true
+				}
+			],
+			"base_points": 36,
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 41,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tX9KhcD2LKR-1_H_q",
+			"name": "Shade",
+			"reference": "SPWS12",
+			"local_notes": "Buff on yourself, maintained. No sunburn, 10°F less heat from the sun, 1 less for glare, +1 to HT against flashes",
+			"tags": [
+				"Light & Darkness",
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "mDnXoY1SIR8qWKWP5",
+					"name": "Improved",
+					"reference": "SPWS12",
+					"local_notes": "On anyone within 100 yards, 90 min",
+					"cost_adj": "+18",
+					"disabled": true
+				}
+			],
+			"base_points": 3,
+			"calc": {
+				"points": 3
+			}
+		},
+		{
+			"id": "t6XutcByEbtS2jsoB",
+			"name": "Shield",
+			"reference": "SPWS13",
+			"local_notes": "Buff, 100 yards, 3 min. +1 DB per level against attacks from the front",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 12,
+			"points_per_level": 21,
+			"max_levels": "4",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 33,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tffIq363_QMnL4w41",
+			"name": "Teleport Shield",
+			"reference": "SPWS13",
+			"local_notes": "Area, casting roll IQ, 100 yards, maintained. +1 yard per level after the first. Hinders magical teleportation into and out of it",
+			"tags": [
+				"Gate",
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "Mix3_khcIlNK-VuGY",
+					"name": "Penalty",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "m1p7jQKposV2Y8Yz1",
+							"name": "-5 to teleport, 5 yards",
+							"reference": "SPWS13",
+							"cost_adj": "+0",
+							"disabled": true
+						},
+						{
+							"id": "mBt58CayMMqcl3Fxs",
+							"name": "-10 to teleport, 10 yards",
+							"reference": "SPWS13",
+							"cost_adj": "+30",
+							"disabled": true
+						},
+						{
+							"id": "mEcVixqzzwEMtV2Xl",
+							"name": "-15 to teleport, 15 yards",
+							"reference": "SPWS13",
+							"cost_adj": "+60",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"base_points": 28,
+			"points_per_level": 2,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 30,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t6j0ygboAnitN9bHz",
+			"name": "Umbrella",
+			"reference": "SPWS13",
+			"local_notes": "Buff on yourself, maintained. Keeps off the rain",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural",
+				"Water"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "mrqA0DTuROd1NnhWg",
+					"name": "Improved",
+					"reference": "SPWS13",
+					"local_notes": "On anyone within 100 yards, 90 min",
+					"cost_adj": "+18",
+					"disabled": true
+				}
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "t3_rz3j9kiCccFtak",
+			"name": "Utter Dome (DR 10)",
+			"reference": "SPWS13",
+			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 157,
+			"points_per_level": 40,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 197,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tIlh2MMlNy1mDw7eK",
+			"name": "Utter Dome (DR 20)",
+			"reference": "SPWS13",
+			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 262,
+			"points_per_level": 65,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 327,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tzpP6rOWWmcTJkCz9",
+			"name": "Utter Dome (DR 30)",
+			"reference": "SPWS13",
+			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 367,
+			"points_per_level": 90,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 457,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tPxWPGtoQheVE0UCI",
+			"name": "Utter Dome (DR 50)",
+			"reference": "SPWS13",
+			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 577,
+			"points_per_level": 140,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 717,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tRK8IdRfq-yfKfd5X",
+			"name": "Utter Dome (DR 100)",
+			"reference": "SPWS13",
+			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 1102,
+			"points_per_level": 265,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1367,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "toEUVFWSiUAyAJefV",
+			"name": "Utter Wall",
+			"reference": "SPWS14",
+			"local_notes": "Obvious, 100 yards, 5 min. 6 square yards, doubled by each level after the first. DR against all attacks. Spells cast through it are at -DR/3",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "MmjuFBxeiNJDx1YIa",
+					"name": "DR and HP",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mXfijg8uZb1pO9ADJ",
+							"name": "DR 12, HP 2",
+							"reference": "SPWS14",
+							"cost_adj": "x1",
+							"disabled": true
+						},
+						{
+							"id": "mwo8LW9qNNh-PnLu5",
+							"name": "DR 24, HP 4",
+							"reference": "SPWS14",
+							"cost_adj": "x2",
+							"disabled": true
+						},
+						{
+							"id": "mWWUme5yXr7OOE8Kc",
+							"name": "DR 36, HP 6",
+							"reference": "SPWS14",
+							"cost_adj": "x3",
+							"disabled": true
+						},
+						{
+							"id": "m2IO_4ZlUsqvpIZkf",
+							"name": "DR 60, HP 10",
+							"reference": "SPWS14",
+							"cost_adj": "x5",
+							"disabled": true
+						},
+						{
+							"id": "m7umH5ltFerqHqSgM",
+							"name": "DR 120, HP 20",
+							"reference": "SPWS14",
+							"cost_adj": "x10",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"base_points": 54,
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 64,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tP7sHtA7jGPoW_FtV",
+			"name": "Warmth",
+			"reference": "SPWS14",
+			"local_notes": "Buff, 100 yards, 5 hrs. Comfortable in 10°F more cold per point of HT",
+			"tags": [
+				"Fire",
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 29,
+			"calc": {
+				"points": 29
+			}
+		},
+		{
+			"id": "tm2wZqo93otVDtUWN",
+			"name": "Watchdog",
+			"reference": "SPWS14",
+			"local_notes": "Area, 100 yards, 8 hrs. 2 yards, doubled by each level after the first. Per to notice threats to those in it. Wakes you",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 47.5,
+			"points_per_level": 7.5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 55,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "teKyMkhNtUyUvm1iA",
+			"name": "Weather Dome",
+			"reference": "SPWS14",
+			"local_notes": "Area, casting roll IQ, 100 yards, maintained. 10 yards, +1 yard per level after the first. Keeps out bad weather",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Supernatural",
+				"Weather"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 126,
+			"points_per_level": 4,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 130,
+				"level": 1,
+				"current_level": 1
+			}
+		}
+	]
+}
