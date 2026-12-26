@@ -6,6 +6,7 @@
 			"id": "tlz6MoBf2im7lUqxC",
 			"name": "Rules Exemption, No Magic Ingredients (@Spell@)",
 			"reference": "MSTM15,TMS29",
+			"reference_highlight": "No Magic Ingredients",
 			"local_notes": "Can cast this spell without ingredients where the GM uses Magic Ingredients (M8)",
 			"tags": [
 				"Magic Perk",
@@ -20,6 +21,7 @@
 			"id": "tz_JmJbRvSwvz5i3n",
 			"name": "School Rank (@School@)",
 			"reference": "MSTM5,TMS21",
+			"reference_highlight": "School Rank works like",
 			"local_notes": "Bodily Magic. Up to the level in the style minus 1",
 			"tags": [
 				"Magic Perk",
