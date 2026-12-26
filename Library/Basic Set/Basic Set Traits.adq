@@ -26776,7 +26776,6 @@
 					"id": "mTBNkajGEJRlU0Lmb",
 					"name": "Acquire Green Mind",
 					"reference": "MPS8",
-					"local_notes": "Will roll after each use or 5 minutes, or a level of Green Mind for 2d hours",
 					"cost_adj": "-30%",
 					"disabled": true
 				},
@@ -26792,7 +26791,6 @@
 					"id": "me5RdIOE2AH9CY6uM",
 					"name": "Visible",
 					"reference": "MPS7",
-					"local_notes": "Sentient plants nearby notice you",
 					"cost_adj": "-10%",
 					"disabled": true
 				}
@@ -30927,7 +30925,6 @@
 					"id": "mn5xF5yYWQ8ObU4pP",
 					"name": "Acquire Green Mind",
 					"reference": "MPS8",
-					"local_notes": "Will roll after each use or 5 minutes, or a level of Green Mind for 2d hours",
 					"cost_adj": "-30%",
 					"disabled": true
 				},

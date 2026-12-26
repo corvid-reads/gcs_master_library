@@ -19,7 +19,7 @@
 			"id": "t0zgT11t7s8SJ5hiy",
 			"name": "Code of Honor (Forest Protector)",
 			"reference": "MPS9",
-			"local_notes": "Defend the woods, keep their secrets, and respect the mages who serve them",
+			"local_notes": "Defend the woods, keep their secrets, and respect the mages who serve them.",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -46,7 +46,6 @@
 			"id": "tO9NtBedM0nA505TB",
 			"name": "Disciplines of Faith (Deep Ecologist)",
 			"reference": "MPS9",
-			"local_notes": "Patrol the forest and commune with Nature every day",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -132,7 +131,6 @@
 			"id": "tIyoNoIhmdNguyKJh",
 			"name": "Green Mind",
 			"reference": "MPS6",
-			"local_notes": "A meta-trait. The book lists the traits that make up each level",
 			"tags": [
 				"Disadvantage",
 				"Mental"
