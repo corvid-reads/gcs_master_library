@@ -324,7 +324,7 @@
 			"casting_cost": "1-5",
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
-			"duration": "Instant",
+			"duration": "1 sec",
 			"points": 1
 		},
 		{
@@ -675,7 +675,7 @@
 		},
 		{
 			"id": "pFoowr-SbQ1i22hdG",
-			"name": "Insect Repellant",
+			"name": "Insect Repellent",
 			"reference": "MTLOS15",
 			"tags": [
 				"Animal",
@@ -697,7 +697,7 @@
 		{
 			"id": "pbTdBXfSJMNiBwK06",
 			"name": "Invoke",
-			"reference": "MTLOS15",
+			"reference": "MTLOS14",
 			"tags": [
 				"Gate",
 				"Necromantic"
@@ -811,7 +811,7 @@
 		{
 			"id": "pnCsaWgY3dWwbWAEJ",
 			"name": "Magician's Minion",
-			"reference": "MTLOS9",
+			"reference": "MTLOS8",
 			"tags": [
 				"Enchantment"
 			],
@@ -1007,10 +1007,10 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Area",
-			"casting_cost": "1",
-			"maintenance_cost": "Same",
-			"casting_time": "1 sec",
-			"duration": "1 min",
+			"casting_cost": "2",
+			"maintenance_cost": "-",
+			"casting_time": "2 sec",
+			"duration": "Instant",
 			"points": 1
 		},
 		{
@@ -1580,7 +1580,7 @@
 		{
 			"id": "p0r2yK0aZHsG7PKfr",
 			"name": "Use Item",
-			"reference": "MTLOS13",
+			"reference": "MTLOS12",
 			"tags": [
 				"Meta"
 			],
