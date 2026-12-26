@@ -6,6 +6,7 @@
 			"id": "sQpk3nmuKY8tTbCeb",
 			"name": "Alchemy",
 			"reference": "TAG30",
+			"reference_highlight": "Ancient Western",
 			"tags": [
 				"Magical",
 				"Natural Science",
@@ -69,6 +70,7 @@
 			"id": "sxWNN_nv09jWi1fhO",
 			"name": "Alchemy",
 			"reference": "TAG30",
+			"reference_highlight": "Arabian",
 			"tags": [
 				"Magical",
 				"Natural Science",
@@ -132,6 +134,7 @@
 			"id": "sKOPzlQi5n395SRWH",
 			"name": "Alchemy",
 			"reference": "TAG30",
+			"reference_highlight": "Chinese",
 			"tags": [
 				"Magical",
 				"Natural Science",
@@ -195,6 +198,7 @@
 			"id": "svm97tYd0tHjT04LJ",
 			"name": "Alchemy",
 			"reference": "TAG30",
+			"reference_highlight": "European",
 			"tags": [
 				"Magical",
 				"Natural Science",
@@ -258,6 +262,7 @@
 			"id": "sUZ1sg8qp80g7DNmD",
 			"name": "Alchemy",
 			"reference": "TAG30",
+			"reference_highlight": "Indian",
 			"tags": [
 				"Magical",
 				"Natural Science",
@@ -487,6 +492,7 @@
 			"id": "sIpwlSEwARg22de9t",
 			"name": "The Razor's Edge",
 			"reference": "TAG18",
+			"reference_highlight": "The Razor’s Edge",
 			"tags": [
 				"Magical",
 				"Occult"
@@ -709,6 +715,7 @@
 			"id": "q1YmhLVAvyPeASOAi",
 			"name": "Philosopher's Stone",
 			"reference": "TAG19",
+			"reference_highlight": "The Philosopher’s Stone",
 			"local_notes": "$10,000; 52 Weeks",
 			"tags": [
 				"Alchemy"
