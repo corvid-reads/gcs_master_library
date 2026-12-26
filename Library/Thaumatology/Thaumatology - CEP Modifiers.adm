@@ -157,25 +157,60 @@
 			"cost_adj": "10%"
 		},
 		{
+			"id": "mE1JFi3X6TeDxPf2c",
+			"name": "Trigger",
+			"reference": "TCEP18",
+			"local_notes": "Lasts 10 minutes, @very common trigger@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mbTQ8WP5nkrFEd-30",
+			"name": "Trigger",
+			"reference": "TCEP18",
+			"local_notes": "Lasts 10 minutes, @common trigger@",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "m4dbdra-6qHAZnQyF",
+			"name": "Trigger",
+			"reference": "TCEP18",
+			"local_notes": "Lasts 10 minutes, @occasional trigger@",
+			"cost_adj": "-15%"
+		},
+		{
 			"id": "mCMj2-t9DC81tqMbn",
 			"name": "Trigger",
 			"reference": "TCEP18",
-			"local_notes": "Lasts 10 minutes",
-			"cost_adj": "x0.5"
+			"local_notes": "Lasts 10 minutes, @rare trigger@",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mpTbbGB7LtP5DeGM5",
+			"name": "Trigger",
+			"reference": "TCEP18",
+			"local_notes": "Lasts 1 hour, @common trigger@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mYj-V9yNOLn_x_amS",
+			"name": "Trigger",
+			"reference": "TCEP18",
+			"local_notes": "Lasts 1 hour, @occasional trigger@",
+			"cost_adj": "-5%"
 		},
 		{
 			"id": "mdHMLNCWV_lF2p6NP",
 			"name": "Trigger",
 			"reference": "TCEP18",
-			"local_notes": "Lasts 1 hour",
-			"cost_adj": "x0.25"
+			"local_notes": "Lasts 1 hour, @rare trigger@",
+			"cost_adj": "-10%"
 		},
 		{
 			"id": "mRRAH2yrlZ6XvYULm",
 			"name": "Trigger",
 			"reference": "TCEP18",
-			"local_notes": "Lasts 8 hours",
-			"cost_adj": "x0.125"
+			"local_notes": "Lasts 8 hours, @rare trigger@",
+			"cost_adj": "-5%"
 		}
 	]
 }
