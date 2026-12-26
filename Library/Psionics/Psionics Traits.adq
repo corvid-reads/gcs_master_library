@@ -577,6 +577,18 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Intimidation against someone with psionic abilities",
+									"amount": 2
+								},
+								{
+									"type": "conditional_modifier",
+									"situation": "to Interrogation against someone with psionic abilities",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -806,6 +818,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to others' psionic Danger Sense or Precognition rolls about you",
+									"amount": -1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -849,6 +868,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to mundane rolls for Detecting Psi",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -1083,6 +1109,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to the psionic skills of any psi within 2 yards while you watch them",
+									"amount": -1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -3641,6 +3674,13 @@
 								"Remote Senses"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Gambling in card games",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -3774,6 +3814,13 @@
 										"Psionics"
 									],
 									"base_points": 1,
+									"features": [
+										{
+											"type": "conditional_modifier",
+											"situation": "to Driving, Running or Fast-Draw when it's about who starts first",
+											"amount": 1
+										}
+									],
 									"calc": {
 										"points": 1
 									}
@@ -5025,6 +5072,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from long-time neighbors and coworkers (over six months)",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -5055,6 +5109,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Gambling in games of pure chance",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -5326,6 +5387,13 @@
 								"Psionics"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to notice poor merchandise",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -6312,6 +6380,13 @@
 								"Psychic Healing"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to self-control rolls and to recover from stun for someone you're touching",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -6521,6 +6596,13 @@
 								"Psychic Vampirism"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to HT rolls when somebody else uses psi within 2 yards",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -7030,6 +7112,13 @@
 								"Psychokinesis"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to resist gas attacks you see coming",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -7119,6 +7208,13 @@
 								"Psychokinesis"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Climbing and ST rolls against falling",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -7621,6 +7717,13 @@
 								"Psychokinesis"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to HT rolls against breakage for a melee weapon in your hands",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -9303,6 +9406,13 @@
 								"Telepathy"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to understand Broken languages or be understood in them, and to Gesture defaults",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -9922,6 +10032,13 @@
 								"Telepathy"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to defend against a foe you're using Telereceive on",
+									"amount": 1
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -10323,6 +10440,13 @@
 								"Teleportation"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to Filch, Pickpocket or Sleight of Hand with one small object",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -10454,6 +10578,13 @@
 								"Teleportation"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to resist being teleported",
+									"amount": 3
+								}
+							],
 							"calc": {
 								"points": 1
 							}
@@ -10816,6 +10947,13 @@
 								"Teleportation"
 							],
 							"base_points": 1,
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to catch something",
+									"amount": 2
+								}
+							],
 							"calc": {
 								"points": 1
 							}
