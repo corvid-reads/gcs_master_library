@@ -111,7 +111,7 @@
 							"id": "mk1euv4jK7eM2NX5n",
 							"name": "+8 to all rolls to resist",
 							"reference": "MDS6",
-							"reference_highlight": "Resistant to Death Curses (+8)",
+							"reference_highlight": "Resistant to Death Spells (+8)",
 							"cost_adj": "+2",
 							"features": [
 								{
@@ -126,7 +126,7 @@
 							"id": "mUgN-ZH_0qGozpsc0",
 							"name": "+3 to all rolls to resist",
 							"reference": "MDS6",
-							"reference_highlight": "Resistant to Death Curses (+3)",
+							"reference_highlight": "Resistant to Death Spells (+3)",
 							"cost_adj": "+1",
 							"features": [
 								{
