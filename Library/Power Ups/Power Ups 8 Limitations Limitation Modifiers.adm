@@ -771,7 +771,6 @@
 			"id": "madDO_kEiQure13HE",
 			"name": "Mitigator (Horde Intelligence)",
 			"reference": "PU8:6",
-			"local_notes": "For a racial IQ penalty",
 			"cost_adj": "-60%"
 		},
 		{
@@ -809,14 +808,12 @@
 					"id": "ms2yn1tISe0ROY-ZN",
 					"name": "Character Point-Powered",
 					"reference": "PU8:9,PU5:13",
-					"local_notes": "Each use costs character points",
 					"cost_adj": "x0.2"
 				},
 				{
 					"id": "mVMWvB5nsWa2a0koG",
 					"name": "Duplicated Advantage",
 					"reference": "PU8:8,P12",
-					"local_notes": "Another copy of an advantage you have, as a backup",
 					"cost_adj": "x0.2"
 				},
 				{
@@ -836,7 +833,6 @@
 					"id": "mw5eY5pLNleCmngiV",
 					"name": "Potential Advantage",
 					"reference": "PU8:8,B33",
-					"local_notes": "The other half is due when it matures",
 					"cost_adj": "x0.5"
 				}
 			]
@@ -942,21 +938,18 @@
 			"id": "moHWr9IbStPWEsU4M",
 			"name": "Requires (@Attribute DX, IQ, or HT@ vs. @Target Attribute@) Roll",
 			"reference": "PU8:17,B332",
-			"local_notes": "Quick Contest",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mh7lzgKi62A4VYxE0",
 			"name": "Requires (@Attribute Will or Per@ vs. @Target Attribute@) Roll",
 			"reference": "PU8:17,B332",
-			"local_notes": "Quick Contest",
 			"cost_adj": "-15%"
 		},
 		{
 			"id": "mKPnpC8uFkln5aUXe",
 			"name": "Requires (@Attribute@ vs. @Target Attribute@) Roll",
 			"reference": "PU8:17,B332",
-			"local_notes": "Quick Contest in place of the usual attribute roll",
 			"cost_adj": "-10%"
 		},
 		{
@@ -1287,7 +1280,7 @@
 			"id": "mJGk3kTY01edQoayF",
 			"name": "Weaponized, Penalty to Resist",
 			"reference": "PU8:19",
-			"local_notes": "-1 per level, up to -5",
+			"local_notes": "Up to 5 levels",
 			"cost_adj": "+10%",
 			"levels": 1
 		}
