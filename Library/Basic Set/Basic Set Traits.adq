@@ -5342,6 +5342,7 @@
 					"id": "m6txg0l4qPi1ESVey",
 					"name": "Wildcard Skill",
 					"reference": "PU7:20",
+					"reference_highlight": "Wildcard Contacts:",
 					"cost_adj": "x3",
 					"disabled": true
 				}
