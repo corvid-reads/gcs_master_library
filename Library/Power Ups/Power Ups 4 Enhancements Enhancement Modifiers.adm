@@ -5,26 +5,34 @@
 		{
 			"id": "m2NfIMmT_Jlux93pB",
 			"name": "Affects Insubstantial, Selective",
-			"reference": "PU4:12",
+			"reference": "PU4:12,P99",
 			"cost_adj": "30%"
 		},
 		{
 			"id": "myAwLyguN1mnI0NxT",
 			"name": "Affects Others",
-			"reference": "PU4:12",
+			"reference": "PU4:12,P107,B330",
 			"cost_adj": "50%",
 			"levels": 1
 		},
 		{
 			"id": "m61Ke12nQIvpNUg7y",
 			"name": "Affects Substantial, Selective",
-			"reference": "PU4:12",
+			"reference": "PU4:12,P99",
 			"cost_adj": "50%"
+		},
+		{
+			"id": "maIUDUUSBai04nlbA",
+			"name": "Alternative Enhancements (@Enhancements@)",
+			"reference": "PU4:13",
+			"local_notes": "Level is the highest cost plus 1/5 of the others",
+			"cost_adj": "+1%",
+			"levels": 5
 		},
 		{
 			"id": "mJ4fxQ_hJHsqPgccX",
 			"name": "Based on @Different Attribute@, Own Roll",
-			"reference": "PU4:12",
+			"reference": "PU4:12,P100",
 			"cost_adj": "20%"
 		},
 		{
@@ -35,28 +43,28 @@
 		{
 			"id": "mL_jX7omozrxfcjLx",
 			"name": "Can Carry Objects",
-			"reference": "PU4:13",
+			"reference": "PU4:13,P108",
 			"local_notes": "No encumberance",
 			"cost_adj": "10%"
 		},
 		{
 			"id": "mUkcOwvwAwOCoTOnT",
 			"name": "Can Carry Objects",
-			"reference": "PU4:13",
+			"reference": "PU4:13,P108",
 			"local_notes": "Light Encumberance",
 			"cost_adj": "20%"
 		},
 		{
 			"id": "mlgADuTsi-Kx43WyC",
 			"name": "Can Carry Objects",
-			"reference": "PU4:13",
+			"reference": "PU4:13,P108",
 			"local_notes": "Medium",
 			"cost_adj": "50%"
 		},
 		{
 			"id": "mg7lFMm_rMzlkfnHr",
 			"name": "Can Carry Objects",
-			"reference": "PU4:13",
+			"reference": "PU4:13,P108",
 			"local_notes": "Heavy Encumberance",
 			"cost_adj": "100%"
 		},
@@ -105,7 +113,7 @@
 		{
 			"id": "mAhlwPrxGuFJnBG-6",
 			"name": "Cosmic",
-			"reference": "PU4:8",
+			"reference": "PU4:8,P101",
 			"local_notes": "No die roll required",
 			"cost_adj": "+100%"
 		},
@@ -126,7 +134,7 @@
 		{
 			"id": "mBxC2zWgIXVo0nsv1",
 			"name": "Cosmic",
-			"reference": "PU4:8",
+			"reference": "PU4:8,P101",
 			"local_notes": "No active defense allowed",
 			"cost_adj": "+300%"
 		},
@@ -138,11 +146,46 @@
 			"cost_adj": "+300%"
 		},
 		{
+			"id": "mf7i7z44Gqp0HzqYE",
+			"name": "Cosmic",
+			"reference": "PU4:9",
+			"local_notes": "Complete maneuverability, for Enhanced Move",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "mCVUoZjKvcJHZTO6R",
+			"name": "Cosmic",
+			"reference": "PU4:9",
+			"local_notes": "Instantaneous acceleration, for Enhanced Move",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "moOCW2WbuwE679xNM",
+			"name": "Cosmic",
+			"reference": "PU4:9",
+			"local_notes": "Retained speed, for Enhanced Move",
+			"cost_adj": "+50%"
+		},
+		{
+			"id": "mXta_eMVJB1GbpMFx",
+			"name": "Second-Nature",
+			"reference": "PU4:9",
+			"local_notes": "All three kinds of Cosmic for Enhanced Move",
+			"cost_adj": "+150%"
+		},
+		{
 			"id": "mkHVSVqPjEGUwox-t",
 			"name": "Decreased Immunity",
 			"reference": "PU4:13",
 			"cost_adj": "50%",
 			"levels": 1
+		},
+		{
+			"id": "mONVyK7KpwLhJUGh0",
+			"name": "Decreased Immunity 0",
+			"reference": "PU4:13",
+			"local_notes": "@New effect@, alternative of the same level",
+			"cost_adj": "+20%"
 		},
 		{
 			"id": "moKVcWNA9IRjkxsYI",
@@ -195,7 +238,7 @@
 		{
 			"id": "mA_QtTQU2L_VATVM8",
 			"name": "Fixed Duration",
-			"reference": "PU4:14"
+			"reference": "PU4:14,B330"
 		},
 		{
 			"id": "m8QvCUtldAjAM7gPy",
@@ -206,13 +249,13 @@
 		{
 			"id": "m19mydkyHnHSRXYJz",
 			"name": "Force Field",
-			"reference": "PU4:14",
+			"reference": "PU4:14,P108",
 			"cost_adj": "20%"
 		},
 		{
 			"id": "mnKpZWNVWFxuL8KFx",
 			"name": "Game Time",
-			"reference": "PU4:14"
+			"reference": "PU4:14,P108,B331"
 		},
 		{
 			"id": "muVc5tb58HNp8GjPZ",
@@ -225,20 +268,20 @@
 		{
 			"id": "muEQgd1AMcL_VeozB",
 			"name": "Independent",
-			"reference": "PU4:15",
+			"reference": "PU4:15,P108",
 			"cost_adj": "40%"
 		},
 		{
 			"id": "mohM0nr7QX0kKWhfI",
 			"name": "Independent",
-			"reference": "PU4:15",
+			"reference": "PU4:15,P108",
 			"local_notes": "On Advantages with penalties for simultaneous use",
 			"cost_adj": "70%"
 		},
 		{
 			"id": "msDGRhS6PrKo06glI",
 			"name": "Long-Range",
-			"reference": "PU4:15",
+			"reference": "PU4:15,P108",
 			"cost_adj": "50%",
 			"levels": 1
 		},
@@ -252,32 +295,33 @@
 		{
 			"id": "mbr99sToUa0OIDmcE",
 			"name": "Low Signature, Variable",
-			"reference": "PU4:15",
+			"reference": "PU4:15,P103",
 			"cost_adj": "5%",
 			"levels": 1
 		},
 		{
 			"id": "mgk4VX7l5ODzfW3AO",
 			"name": "Once On, Stays On",
-			"reference": "PU4:16",
+			"reference": "PU4:16,P109",
 			"cost_adj": "50%"
 		},
 		{
 			"id": "mTYvKaY-Gi0-12GvL",
 			"name": "Reflexive",
-			"reference": "PU4:16",
+			"reference": "PU4:16,P109",
 			"cost_adj": "40%"
 		},
 		{
 			"id": "mEPw3arucLNUneQGC",
 			"name": "Reliable",
-			"reference": "PU4:16",
-			"cost_adj": "5%"
+			"reference": "PU4:16,P109,B332",
+			"cost_adj": "5%",
+			"levels": 1
 		},
 		{
 			"id": "m7d5aNJp86rcfMm9w",
 			"name": "Selective Effect",
-			"reference": "PU4:16",
+			"reference": "PU4:16,P105",
 			"cost_adj": "20%"
 		},
 		{
@@ -289,51 +333,59 @@
 		{
 			"id": "mpgXdAagogt4zVPtE",
 			"name": "Switchable",
-			"reference": "PU4:17",
+			"reference": "PU4:17,P109,B332",
 			"cost_adj": "10%"
 		},
 		{
 			"id": "mwAoLlippnK1Tr097",
 			"name": "Time-Spanning (@Past OR Future@)",
-			"reference": "PU4:17",
+			"reference": "PU4:17,P109",
 			"cost_adj": "50%"
 		},
 		{
 			"id": "mkFgJH_yJyYcq12CD",
 			"name": "Time-Spanning (Past & Future)",
-			"reference": "PU4:17",
+			"reference": "PU4:17,P109",
 			"cost_adj": "100%"
 		},
 		{
 			"id": "mgshYqaHCvU3ASyCo",
 			"name": "Time-Spanning (Past & Future)",
-			"reference": "PU4:17",
+			"reference": "PU4:17,P109",
 			"local_notes": "No Function in the Present",
 			"cost_adj": "50%"
 		},
 		{
 			"id": "mScDjZ0MiPvBEgHt3",
 			"name": "Time-Spanning (@Past OR Future@)",
-			"reference": "PU4:17",
+			"reference": "PU4:17,P109",
 			"local_notes": "No Function in the Present"
 		},
 		{
 			"id": "mBECfkBXSFmx2pVhe",
 			"name": "Usually On",
-			"reference": "PU4:18",
+			"reference": "PU4:18,P109",
 			"cost_adj": "5%"
+		},
+		{
+			"id": "mizKXN1DfHxts9VbP",
+			"name": "Variable Enhancement",
+			"reference": "PU4:5",
+			"local_notes": "Any enhancements up to 1% per level, at least 5 levels",
+			"cost_adj": "+10%",
+			"levels": 5
 		},
 		{
 			"id": "mVFTCZjNBE3JG9BXV",
 			"name": "World Spanning",
-			"reference": "PU4:18",
+			"reference": "PU4:18,P109",
 			"local_notes": "Only other Worlds or Planes",
 			"cost_adj": "50%"
 		},
 		{
 			"id": "mXxBxWWJbiCbPz47G",
 			"name": "World Spanning",
-			"reference": "PU4:18",
+			"reference": "PU4:18,P109",
 			"local_notes": "Other Worlds & Current World",
 			"cost_adj": "100%"
 		},
@@ -405,66 +457,66 @@
 				{
 					"id": "mnFB2IxrfJKo49dXm",
 					"name": "Delay, Supernatural (@Fixed Trigger@)",
-					"reference": "PU4:18",
+					"reference": "PU4:18,P102",
 					"cost_adj": "50%"
 				},
 				{
 					"id": "m9qOgPD28mVVOwVHb",
 					"name": "Delay, Supernatural",
-					"reference": "PU4:18",
+					"reference": "PU4:18,P102",
 					"local_notes": "Variable Trigger",
 					"cost_adj": "100%"
 				},
 				{
 					"id": "mdlguGbLmORwEIQjB",
 					"name": "Destructive Parry",
-					"reference": "PU4:18",
+					"reference": "PU4:18,P103",
 					"cost_adj": "10%"
 				},
 				{
 					"id": "mecBp8gCCrS2Ekv6E",
 					"name": "Dual",
-					"reference": "PU4:18",
+					"reference": "PU4:18,P103",
 					"cost_adj": "10%"
 				},
 				{
 					"id": "mtD0RZvqgeD1lcqdN",
 					"name": "Erosive",
-					"reference": "PU4:18",
+					"reference": "PU4:18,P108",
 					"cost_adj": "10%"
 				},
 				{
 					"id": "m7H1S6CekIzkX0-fF",
 					"name": "Extra Passes",
-					"reference": "PU4:18",
+					"reference": "PU4:18,P103",
 					"cost_adj": "10%",
 					"levels": 1
 				},
 				{
 					"id": "m9-xKxo6meE3CDfA1",
 					"name": "Fragmentation, Cutting",
-					"reference": "PU4:19",
+					"reference": "PU4:19,B104",
 					"cost_adj": "15%",
 					"levels": 1
 				},
 				{
 					"id": "ms4oHyYfSpVxKsrON",
 					"name": "Fragmentation, Hot",
-					"reference": "PU4:19",
+					"reference": "PU4:19,B104",
 					"cost_adj": "15%",
 					"levels": 1
 				},
 				{
 					"id": "mgyW2HN8y5KV0RTWO",
 					"name": "Fragmentation, Impaling",
-					"reference": "PU4:19",
+					"reference": "PU4:19,P102",
 					"cost_adj": "20%",
 					"levels": 1
 				},
 				{
 					"id": "mEf8IUQQ5bpfYksTT",
 					"name": "Fragmentation, Large Piercing",
-					"reference": "PU4:19",
+					"reference": "PU4:19,P102",
 					"cost_adj": "15%",
 					"levels": 1
 				},
@@ -475,9 +527,18 @@
 					"cost_adj": "20%"
 				},
 				{
+					"id": "mjsU0VRktfBQca7eG",
+					"name": "Incendiary, Burning Attack",
+					"reference": "PU4:19",
+					"local_notes": "Levels 2, 3, and 4 also need Cosmic at +50%, +100%, and +300%",
+					"cost_adj": "+10%",
+					"levels": 1
+				},
+				{
 					"id": "mQ9boQ3GquCiY46xX",
 					"name": "Melee Capable",
 					"reference": "PU4:19",
+					"local_notes": "Plus the cost of Melee Attack for its reach",
 					"cost_adj": "40%"
 				},
 				{
@@ -489,13 +550,13 @@
 				{
 					"id": "mqli0CzicR47ij2uX",
 					"name": "Ricochet",
-					"reference": "PU4:20",
+					"reference": "PU4:20,P109",
 					"cost_adj": "10%"
 				},
 				{
 					"id": "mqINdzHXCI4hNWle6",
 					"name": "ST Based",
-					"reference": "PU4:20",
+					"reference": "PU4:20,P103",
 					"cost_adj": "100%"
 				},
 				{
@@ -513,7 +574,7 @@
 				{
 					"id": "mAOgePRJoUEeIM5bt",
 					"name": "Surprise Attack",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P104",
 					"cost_adj": "150%"
 				},
 				{
@@ -525,58 +586,93 @@
 				{
 					"id": "mSnn3sk1Bm6j6laQ8",
 					"name": "Very Rapid Fire",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P105",
 					"local_notes": "RoF 2",
 					"cost_adj": "50%"
 				},
 				{
 					"id": "m6aVS62LA9baoZhA-",
 					"name": "Very Rapid Fire",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P105",
 					"local_notes": "RoF 3",
 					"cost_adj": "60%"
 				},
 				{
 					"id": "mmt5fNJE9id8AS9Vs",
 					"name": "Very Rapid Fire",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P105",
 					"local_notes": "RoF @4-7@",
 					"cost_adj": "80%"
 				},
 				{
 					"id": "m_qWRLVUfM1oOJHfp",
 					"name": "Very Rapid Fire",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P105",
 					"local_notes": "RoF @8-15@",
 					"cost_adj": "110%"
 				},
 				{
 					"id": "mvIs2mory8fojYpYC",
 					"name": "Very Rapid Fire",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P105",
 					"local_notes": "RoF @16-30@",
 					"cost_adj": "160%"
 				},
 				{
 					"id": "mPBnhDlBSAQELx4gL",
 					"name": "Very Rapid Fire",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P105",
 					"local_notes": "RoF @31-70@",
 					"cost_adj": "210%"
 				},
 				{
 					"id": "mylkdCNCbMia4K8i6",
 					"name": "Very Rapid Fire",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P105",
 					"local_notes": "RoF @71-150@",
 					"cost_adj": "260%"
 				},
 				{
 					"id": "mjSbA98V3wr-oBt-e",
 					"name": "Very Rapid Fire",
-					"reference": "PU4:21",
+					"reference": "PU4:21,P105",
 					"local_notes": "RoF @151-300@",
 					"cost_adj": "310%"
+				}
+			]
+		},
+		{
+			"id": "M-p8jPaF1Z0-55NDk",
+			"name": "Meta-Enhancements",
+			"reference": "PU4:4",
+			"children": [
+				{
+					"id": "m2DR5x7KyBKPF7Ltx",
+					"name": "Aura of Power",
+					"reference": "PU4:4",
+					"local_notes": "Area Effect, 2 yards; Aura; Malediction 1; Melee Attack, Reach C; Reduced Duration, 1/60; Requires Will Roll; Selective Area; Takes Extra Time 1",
+					"cost_adj": "+175%"
+				},
+				{
+					"id": "mpuH3F9R7LNafE7tp",
+					"name": "Baneful Song",
+					"reference": "PU4:5",
+					"local_notes": "Area Effect, 2 yards; Bard-Song; Based on Will; Emanation; Malediction 1; Reduced Duration, 1/60; Selective Area",
+					"cost_adj": "+105%"
+				},
+				{
+					"id": "mjlQ3nhRlo7FNVIRE",
+					"name": "Beneficial Song",
+					"reference": "PU4:5",
+					"local_notes": "Area Effect, 2 yards; Bard-Song; Based on Per; Emanation; Malediction 1; Reduced Duration, 1/60; Selective Area",
+					"cost_adj": "+105%"
+				},
+				{
+					"id": "m1AWjn1aTqY_qf1Al",
+					"name": "Elemental Storm",
+					"reference": "PU4:6",
+					"local_notes": "Requires Gestures; Area Effect, 16 yards; Bombardment, Skill 14; Emanation; Limited Use, 1/day; Nuisance Effect; Overhead; Persistent",
+					"cost_adj": "+190%"
 				}
 			]
 		}
