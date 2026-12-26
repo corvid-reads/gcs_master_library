@@ -15,7 +15,7 @@
 				{
 					"id": "m78lmARySNkbOrGBn",
 					"name": "Reduced Threshold",
-					"reference": "Th:79",
+					"reference": "T79",
 					"local_notes": "Decreases your Threshold by 20%/lvl (default: Thr 30 -6/lvl)",
 					"tags": [
 						"Limitation",
@@ -28,7 +28,8 @@
 						{
 							"type": "attribute_bonus",
 							"attribute": "tm_threshold",
-							"amount": -6
+							"amount": -6,
+							"per_level": true
 						}
 					],
 					"levels": 1,
@@ -37,7 +38,7 @@
 				{
 					"id": "mmH1aQHfMKXgLcZEX",
 					"name": "Seriously Calamity-Prone",
-					"reference": "Th:79",
+					"reference": "T79",
 					"local_notes": "Each level reduces the number of Excess Points (default: 5) which give a +1 bonus on Calamity rolls by 1.",
 					"tags": [
 						"Limitation",
@@ -46,21 +47,13 @@
 					],
 					"cost_adj": "-10%",
 					"affects": "levels_only",
-					"features": [
-						{
-							"type": "attribute_bonus",
-							"attribute": "tm_calamity_bonus",
-							"amount": -1,
-							"per_level": true
-						}
-					],
 					"levels": 1,
 					"disabled": true
 				},
 				{
 					"id": "mb0jA-T1C3Ihh1bah",
 					"name": "Slower Magical Recovery",
-					"reference": "Th:79",
+					"reference": "T79",
 					"local_notes": "Each level subtracts -25% from your Recharge Rate (default: 8 -2/lvl).",
 					"tags": [
 						"Limitation",
@@ -90,7 +83,7 @@
 				{
 					"id": "m-mtZOR5dZTA5MoUy",
 					"name": "Threshold-based magic",
-					"reference": "Th:76",
+					"reference": "T76",
 					"local_notes": "Needs Threshold Magic Attributes File!"
 				},
 				{
@@ -217,7 +210,7 @@
 						},
 						"notes": {
 							"compare": "does_not_contain",
-							"qualifier": "Decreased Threshold"
+							"qualifier": "Reduced Threshold"
 						}
 					}
 				]
@@ -286,14 +279,6 @@
 				]
 			},
 			"points_per_level": 10,
-			"features": [
-				{
-					"type": "attribute_bonus",
-					"attribute": "tm_calamity_bonus",
-					"amount": 1,
-					"per_level": true
-				}
-			],
 			"can_level": true,
 			"levels": 1,
 			"calc": {
@@ -328,7 +313,7 @@
 						},
 						"notes": {
 							"compare": "does_not_contain",
-							"qualifier": "Reduced Magical Recovery"
+							"qualifier": "Slower Magical Recovery"
 						}
 					},
 					{
@@ -363,6 +348,35 @@
 				"points": 5,
 				"level": 1,
 				"current_level": 1
+			}
+		},
+		{
+			"id": "tBcxSHl38eHV7REON",
+			"name": "Unusual Background (Emergency Threshold Casting)",
+			"reference": "T80",
+			"local_notes": "For fatigue-based mages, with Threshold 0, where not everyone can do it",
+			"tags": [
+				"Advantage",
+				"Mental"
+			],
+			"base_points": 10,
+			"calc": {
+				"points": 10
+			}
+		},
+		{
+			"id": "t7MlRgTSclsRuaNIC",
+			"name": "Variable Energy Access",
+			"reference": "T79",
+			"local_notes": "Casts the same spells with FP or with Tally",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"base_points": 50,
+			"calc": {
+				"points": 50
 			}
 		}
 	]

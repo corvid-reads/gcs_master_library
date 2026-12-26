@@ -1,0 +1,3642 @@
+{
+	"file_type": "skill_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "shMpEQh5H51k8rmQD",
+			"name": "Gentle Arts of the Floating World",
+			"reference": "T163",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sA5ZnNQ_JdOyIZ8FY",
+			"name": "Path of Cunning",
+			"reference": "T140",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sAa9CFEgoqNQ62MMy",
+			"name": "Path of Dreams",
+			"reference": "T141",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "skseOv4ZivycI_FsK",
+			"name": "Path of Form",
+			"reference": "T144",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sl7tIDiRPtKIltatF",
+			"name": "Path of Gadgets",
+			"reference": "T145",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "szN7d8X6waP4ylRJo",
+			"name": "Path of Health",
+			"reference": "T148",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sG0vEz9rZxylzJXOM",
+			"name": "Path of Knowledge",
+			"reference": "T151",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sbw4i8SCFvzfYYJN4",
+			"name": "Path of Luck",
+			"reference": "T152",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "s-ex_xhXnbzNZclsi",
+			"name": "Path of Nature",
+			"reference": "T155",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "s7JLDc7mND3lfpFzm",
+			"name": "Path of Protection",
+			"reference": "T157",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "s8ForwSzeI2hpMKza",
+			"name": "Path of Spirit",
+			"reference": "T159",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "s636baddzJw5FyGYf",
+			"name": "Path of the Elements",
+			"reference": "T143",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "s4xuaeAtYIdZwFYYg",
+			"name": "The Book of the Names of the Dead",
+			"reference": "T163",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "sGHpMmBgP00Cg4HWj",
+			"name": "The Deeper Principia, Annotated",
+			"reference": "T164",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"difficulty": "iq/vh",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Ritual Magic"
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "@Specialty@"
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.skillLevel(\"Ritual Magic\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed Ritual Magic (@Specialty@)\" : \"\""
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "qd-vrg03JpDkn3oMF",
+			"name": "Astral Projection",
+			"reference": "T159",
+			"local_notes": "20 min, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qR2QlnfQy9mM00zty",
+			"name": "Aura Reading",
+			"reference": "T151",
+			"local_notes": "10 min, or 2 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q48dz-V5zgv4j5vkR",
+			"name": "Banish",
+			"reference": "T160",
+			"local_notes": "20 min, or 7+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qtf9GaM4wugIcw7jc",
+			"name": "Bind",
+			"reference": "T160",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qCVIxobjOnkczpl8-",
+			"name": "Calm the Winds",
+			"reference": "T143",
+			"local_notes": "10 min, or 2+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qu7Kbhdg1GgwjwUZk",
+			"name": "Chaperone",
+			"reference": "T152",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qvDqXqUXXdNq80gMJ",
+			"name": "Chaperone",
+			"reference": "T152",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qqM_6ahOKrueGaNVW",
+			"name": "Charm Against Dark Beasts",
+			"reference": "T157",
+			"local_notes": "1 hr, or 11 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qplyKRJ5lI_NJKoBL",
+			"name": "Cleansing",
+			"reference": "T157",
+			"local_notes": "20 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qfQyWEpjUNWgfI1A8",
+			"name": "Cloud Memory",
+			"reference": "T140",
+			"local_notes": "1 hr, or 12 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q_yq9YHkoupPLeR_1",
+			"name": "Command Beast",
+			"reference": "T155",
+			"local_notes": "10 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qZZc52L4kSCYTay5q",
+			"name": "Command the Bodies of the Dead",
+			"reference": "T163",
+			"local_notes": "1 hr, or 12+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "The Book of the Names of the Dead"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qUz4rp0ne4v1a7N60",
+			"name": "Command the Waves",
+			"reference": "T143",
+			"local_notes": "10 min, or 6+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qT9fbB1t-_dfUf_Iv",
+			"name": "Conjure Flame",
+			"reference": "T143",
+			"local_notes": "10 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qWF-hR4-r_VwKjjwa",
+			"name": "Curse Mirror",
+			"reference": "T157",
+			"local_notes": "20 min or 1 hr, or 6 or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qRvhPIVGSKb-t0hcm",
+			"name": "Curse Sanctum",
+			"reference": "T157",
+			"local_notes": "1 hr, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qYQitiX0QMCqwMjgu",
+			"name": "Dispel Ritual",
+			"reference": "T157",
+			"local_notes": "1 hr, or 11 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qwBu5XU-WY07RxQQX",
+			"name": "Doom",
+			"reference": "T152",
+			"local_notes": "1 hr, or 13 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -8
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qwWG9-m34N12dNAA5",
+			"name": "Dose",
+			"reference": "T148",
+			"local_notes": "1 hr, or 5+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qE0o8G_3e9yYnXLEu",
+			"name": "Dream Sanctum",
+			"reference": "T142",
+			"local_notes": "20 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Dreams"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qvO_CFbxOs9VcT6NN",
+			"name": "Dream Sanctum",
+			"reference": "T142",
+			"local_notes": "20 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q2hFv0HaKJU2kpPDo",
+			"name": "Dream Shackles",
+			"reference": "T142",
+			"local_notes": "1 hr, or 13 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Dreams"
+				},
+				"modifier": -8
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qpN_jN-eI2Y89MWOB",
+			"name": "Dream Visitor",
+			"reference": "T142",
+			"local_notes": "10 min, or 4 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Dreams"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qG0ql-VB2y-TBeF0Z",
+			"name": "Dreamwalk",
+			"reference": "T142",
+			"local_notes": "1 hr, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Dreams"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qEtuKBOtBvaAcM8WI",
+			"name": "Embody",
+			"reference": "T160",
+			"local_notes": "2 hrs, or 12 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qwaaJ3OM_IGFoq2D8",
+			"name": "Empower",
+			"reference": "T160",
+			"local_notes": "10 min, or 6+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qx93mtfmYeCBEM9qK",
+			"name": "Endure Elements",
+			"reference": "T143",
+			"local_notes": "10 min, or 2+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q4_wXaMgDMNY316IH",
+			"name": "Endure Elements",
+			"reference": "T143",
+			"local_notes": "10 min, or 2+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qBtWIBJ_bzA85D1N3",
+			"name": "Endure Elements",
+			"reference": "T143",
+			"local_notes": "10 min, or 2+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qrAw-WLuZuqlBRle7",
+			"name": "Evil Eye",
+			"reference": "T149",
+			"local_notes": "1 hr, or 12 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qQYyyukx-FKVfs0kV",
+			"name": "Exorcise",
+			"reference": "T161",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q6oa8PeTWHzxTPRba",
+			"name": "Exorcise",
+			"reference": "T161",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qODnwyc22SnCI28QK",
+			"name": "Fertility",
+			"reference": "T149",
+			"local_notes": "1 hr, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q_4CJL7zkwMG8bw30",
+			"name": "Fertility",
+			"reference": "T149",
+			"local_notes": "1 hr, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qixcSF0Qg0W5nLJDM",
+			"name": "Fetish",
+			"reference": "T161",
+			"local_notes": "1 hr, or 13+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -8
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qHamTEQpVikH8MeSM",
+			"name": "Firecalm",
+			"reference": "T143",
+			"local_notes": "10 min, or 3+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qs8b4nmjZszwRCQe6",
+			"name": "Fix Glitch",
+			"reference": "T145",
+			"local_notes": "10 min, or 4 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qZN7Urd1d_nqsA5GI",
+			"name": "Fuel",
+			"reference": "T145",
+			"local_notes": "10 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qi6_m0H7T1HItJntU",
+			"name": "Gambler's Token",
+			"reference": "T153",
+			"local_notes": "20 min, or 3 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qsVyv-ja6e3m-2PMp",
+			"name": "Gentle Beast",
+			"reference": "T156",
+			"local_notes": "10 min, or 3+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Form"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qWP1NqSyCraV94Tvo",
+			"name": "Gentle Beast",
+			"reference": "T156",
+			"local_notes": "10 min, or 3+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qVWPJMlsCruL0meSc",
+			"name": "Ghost Shirt",
+			"reference": "T158",
+			"local_notes": "1 hr, or 12 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q1MRBbBTS670Qj2N9",
+			"name": "Ghost Sword",
+			"reference": "T161",
+			"local_notes": "30 min, or 8+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q4QPdrpCSkMdqkkX6",
+			"name": "Ghost Sword",
+			"reference": "T161",
+			"local_notes": "30 min, or 8+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qiFm-QBMicvMqSZxq",
+			"name": "Great Gas Mileage",
+			"reference": "T146",
+			"local_notes": "10 min, or 2+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qZNqiT54q4ajZT-xf",
+			"name": "Gremlins",
+			"reference": "T146",
+			"local_notes": "30 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qzRuSHsYZIcUcyJ4w",
+			"name": "Gremlins",
+			"reference": "T146",
+			"local_notes": "30 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qUJVWl9SPtGZau7NU",
+			"name": "Guise",
+			"reference": "T140",
+			"local_notes": "20 min, or 4 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qJY_9ghwY2RuygnJ2",
+			"name": "Hallucination",
+			"reference": "T140",
+			"local_notes": "1dx10 min, or 10 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qEso2qw4ESqOIWYtI",
+			"name": "Hand of Glory",
+			"reference": "T141",
+			"local_notes": "1dx5 min, or 11 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qlHrMQcCYhffCU1x7",
+			"name": "Hasten Mount",
+			"reference": "T149",
+			"local_notes": "10 min, or 7+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qlW8ljRuvyZciUAmk",
+			"name": "Hasten Mount",
+			"reference": "T149",
+			"local_notes": "10 min, or 7+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qqm0Sitrbf6H8hPu_",
+			"name": "History",
+			"reference": "T151",
+			"local_notes": "10 min or 1 hr, or 6 or 9 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qBdkmDNUOtoaJzOl-",
+			"name": "Hunter's Blessing",
+			"reference": "T156",
+			"local_notes": "1dx10 min, or 9+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qsRjtgVYHIIkcbTYt",
+			"name": "Hunter's Blessing",
+			"reference": "T156",
+			"local_notes": "1dx10 min, or 9+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qVgt1ZsfMWZcDQgN8",
+			"name": "Impotence",
+			"reference": "T164",
+			"local_notes": "30 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Gentle Arts of the Floating World"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q-UjDx5CWvnjSh8pr",
+			"name": "Inexorable Breeze",
+			"reference": "T143",
+			"local_notes": "10 min, or 11+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qpTEXA1lbarMzaaCt",
+			"name": "Journeyman's Blessing",
+			"reference": "T153",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qnVnS-8ArqFNeuAq0",
+			"name": "Journeyman's Blessing",
+			"reference": "T153",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qYlTaDqPXm0gXsxbc",
+			"name": "Journeyman's Curse",
+			"reference": "T153",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qvTLep0Ahz8zBTRWa",
+			"name": "Journeyman's Curse",
+			"reference": "T153",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qL76soqL9h3cjt7Ii",
+			"name": "Know Fault",
+			"reference": "T146",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qGl0B6y93Nh-7udw2",
+			"name": "Know Fault",
+			"reference": "T146",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qe-thYrhtczacdWXN",
+			"name": "Lay to Rest",
+			"reference": "T162",
+			"local_notes": "20 min, or 3 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qxnLfaH2KEs3Yohao",
+			"name": "Liar's Charm",
+			"reference": "T141",
+			"local_notes": "20 min, or 3+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qciMO1nRz-dw-94g7",
+			"name": "Locate",
+			"reference": "T151",
+			"local_notes": "10 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qaWotcgpxQuTVXswE",
+			"name": "Locate Spares",
+			"reference": "T146",
+			"local_notes": "10 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qwIqQEIX-sh6leoW0",
+			"name": "Locate Spares",
+			"reference": "T146",
+			"local_notes": "10 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qHjtGDreD-S201N0e",
+			"name": "Love Charm",
+			"reference": "T154",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qV2YJKYw8ZyQq33FP",
+			"name": "Loyal Item",
+			"reference": "T154",
+			"local_notes": "1 hr, or 9 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qT9ydL740jvPHHsHB",
+			"name": "Lust",
+			"reference": "T141",
+			"local_notes": "1 hr, or 9 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qcSHVgFOW8quGdcTT",
+			"name": "Lust",
+			"reference": "T141",
+			"local_notes": "1 hr, or 9 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qqqJ3xuvnfTFYc8H7",
+			"name": "Machines Hate You",
+			"reference": "T147",
+			"local_notes": "30 min, or 9 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q10mvK9chYTXdPO6e",
+			"name": "Malaise",
+			"reference": "T149",
+			"local_notes": "1 hr, or 10+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qgk0L2Cxx5t-gdOsT",
+			"name": "Measurement",
+			"reference": "T164",
+			"local_notes": "10 min, or 4 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "The Deeper Principia, Annotated"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qb8my33S8MUQsTLdr",
+			"name": "Mist",
+			"reference": "T144",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qar6bL0bqpVTXYR8p",
+			"name": "Mist",
+			"reference": "T144",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "quqsUIRBTX9myiypm",
+			"name": "Mist",
+			"reference": "T144",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qdd2l9j_nJC25t3cK",
+			"name": "Night Terrors",
+			"reference": "T142",
+			"local_notes": "1 hr, or 10 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Dreams"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qt8_9u7Ta3-Za_bWi",
+			"name": "Obscurity",
+			"reference": "T141",
+			"local_notes": "10 min, or 6+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qdSb962ZpdVRrzRrd",
+			"name": "Perfect Appearance",
+			"reference": "T164",
+			"local_notes": "40 min, or 8+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Gentle Arts of the Floating World"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q1di0tOqPjdOOsIpt",
+			"name": "Perfect Control",
+			"reference": "T147",
+			"local_notes": "20 min, or 5+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q2jbgvVjt6y4jZjQi",
+			"name": "Perfection of the Soul",
+			"reference": "T165",
+			"local_notes": "20 min, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "The Deeper Principia, Annotated"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qMERlM8j-57r0Be-8",
+			"name": "Predict Weather",
+			"reference": "T156",
+			"local_notes": "10 min, or 2 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q0P-PRVtrddqa2cDw",
+			"name": "Read Memories",
+			"reference": "T151",
+			"local_notes": "1 hr, or 12 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q9TJZ-MPkzeY25irP",
+			"name": "Read Thoughts",
+			"reference": "T152",
+			"local_notes": "10 min, or 9 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qXYjfwtfDd08gVkDR",
+			"name": "Read the Manual",
+			"reference": "T147",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qvWYy5ShpIQMSLYEN",
+			"name": "Read the Manual",
+			"reference": "T147",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qiC5mEXgMasey2Loz",
+			"name": "Repair",
+			"reference": "T148",
+			"local_notes": "30 min, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q7xFEF_U1zCMj3AK3",
+			"name": "Reversion of Form",
+			"reference": "T144",
+			"local_notes": "30 min, or 9 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Form"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qIiACLZ9rvHZpyymD",
+			"name": "Rockfall",
+			"reference": "T144",
+			"local_notes": "10 min, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q9B-Qignke6Cftlx7",
+			"name": "Scry",
+			"reference": "T152",
+			"local_notes": "10 min, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qOJg8I7fGLKKThTti",
+			"name": "See the True Face",
+			"reference": "T145",
+			"local_notes": "10 min, or 3 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Form"
+				},
+				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qBkKhQSmnFZwSG1Yy",
+			"name": "See the True Face",
+			"reference": "T145",
+			"local_notes": "10 min, or 3 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qp9jUmjvjZIdNfKFW",
+			"name": "Seek Beast",
+			"reference": "T156",
+			"local_notes": "10 min, or 2 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q3vrue-DmFWLzlFMX",
+			"name": "Shake the Earth",
+			"reference": "T144",
+			"local_notes": "20 min, or 10+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q-0yuiTrGlTp6wYSQ",
+			"name": "Skinchange",
+			"reference": "T145",
+			"local_notes": "20 min, or 9+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Form"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qOEaebSJtDcbVmpEo",
+			"name": "Slumber",
+			"reference": "T143",
+			"local_notes": "10 min, or 4 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q_kSff0ucFC3dfoA8",
+			"name": "Slumber",
+			"reference": "T143",
+			"local_notes": "10 min, or 4 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Dreams"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qYjE5p3szQP_TPCJk",
+			"name": "Slumber",
+			"reference": "T143",
+			"local_notes": "10 min, or 4 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q_HVpd5v9Al8VD8ur",
+			"name": "Smooth Ride",
+			"reference": "T148",
+			"local_notes": "10 min, or 4 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qTfXf5njjBs9mFX0V",
+			"name": "Soothe",
+			"reference": "T150",
+			"local_notes": "10 min, or 3 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q1ZRSjqrM2CU-ljv5",
+			"name": "Speak With Beasts",
+			"reference": "T156",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Form"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qzUeqy-oNzYm829h-",
+			"name": "Speak With Beasts",
+			"reference": "T156",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qJTHoNBdcgCAwkscA",
+			"name": "Spirit Slave",
+			"reference": "T162",
+			"local_notes": "1dx10 min, or 10 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qOgoP5Z9GIn1DBWem",
+			"name": "Spirit Trap",
+			"reference": "T162",
+			"local_notes": "1dx10 min, or 8+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q0P5h6vPMj1U1GcZu",
+			"name": "Sterility",
+			"reference": "T150",
+			"local_notes": "1 hr, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qeC6vxCo3GiTZnaUF",
+			"name": "Stroke of Luck",
+			"reference": "T154",
+			"local_notes": "10 min, or 3+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -1
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qGmUJePnWbWnGABe7",
+			"name": "Succor",
+			"reference": "T150",
+			"local_notes": "30 min, or 8+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q3Wn4AgtQos3nFV-r",
+			"name": "Suggestion",
+			"reference": "T141",
+			"local_notes": "10 min, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q7g2I-4yL-br0YGhU",
+			"name": "Summon",
+			"reference": "T162",
+			"local_notes": "1dx10 min, or 4+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				}
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qstfqwbi3cjQlKGMQ",
+			"name": "Summon Beast",
+			"reference": "T156",
+			"local_notes": "10 min, or 5 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q1aHjdX1ymwQM5KRk",
+			"name": "Summon the Unspeakable",
+			"reference": "T163",
+			"local_notes": "1 hr, or 9 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "The Book of the Names of the Dead"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qH5C3Zj46rfTRxAr-",
+			"name": "Supercharge",
+			"reference": "T148",
+			"local_notes": "20 min, or 6+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q2tTcSqsEkxe2AdHv",
+			"name": "Thicken the Walls of the World",
+			"reference": "T165",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "The Deeper Principia, Annotated"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q29vaIilqzXA3PGCz",
+			"name": "Thunderbolt",
+			"reference": "T144",
+			"local_notes": "1 hr + 10 min, or 12+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qGuNx1Si48pD_pT3M",
+			"name": "Thunderbolt",
+			"reference": "T144",
+			"local_notes": "1 hr + 10 min, or 12+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q5PnHipfagQAEmTxE",
+			"name": "Tirelessness",
+			"reference": "T150",
+			"local_notes": "30 min, or 9+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qeYd40A_4d4acahQP",
+			"name": "Transmutation of Metals",
+			"reference": "T165",
+			"local_notes": "30 min, or 8+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "The Deeper Principia, Annotated"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qy9bgjD1z95bBbJc8",
+			"name": "Unbearable Pleasure",
+			"reference": "T164",
+			"local_notes": "20 min, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Gentle Arts of the Floating World"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qpnFS1WacVaQXN2mU",
+			"name": "Unlimited Ammo",
+			"reference": "T148",
+			"local_notes": "10 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Gadgets"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qNd32gYluZXYWK46i",
+			"name": "Veil",
+			"reference": "T152",
+			"local_notes": "20 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Cunning"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qm8ivzbKSyEt15N3M",
+			"name": "Veil",
+			"reference": "T152",
+			"local_notes": "20 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q2GBkOKS2ettkrtQf",
+			"name": "Veil",
+			"reference": "T152",
+			"local_notes": "20 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qXgu6c8kJ8_KIrXqP",
+			"name": "Virility",
+			"reference": "T164",
+			"local_notes": "30 min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Gentle Arts of the Floating World"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q0VaEInOhMVT-qJcL",
+			"name": "Vision of Luck",
+			"reference": "T152",
+			"local_notes": "10 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Knowledge"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qz02LFbCuhFRg_l9v",
+			"name": "Vision of Luck",
+			"reference": "T152",
+			"local_notes": "10 min, or 6 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qD4NrR9W4K25oCgHh",
+			"name": "Vitality",
+			"reference": "T150",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -3
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qvXbt1LcSirGafYKc",
+			"name": "Vitality",
+			"reference": "T150",
+			"local_notes": "1 hr, or 8 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q42JX2uq1zI3ysCw1",
+			"name": "Ward",
+			"reference": "T158",
+			"local_notes": "1 hr, or 9+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Protection"
+				},
+				"modifier": -4
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qaUyXgMvAnl_Z25MK",
+			"name": "Warrior's Blessing",
+			"reference": "T150",
+			"local_notes": "1 hr, or 11 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Health"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qzfy_caMOWj4GBYIo",
+			"name": "Weapon Blessing",
+			"reference": "T155",
+			"local_notes": "1 hr, or 11+ energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qB0TH_xCqUgt8t-qO",
+			"name": "Weatherworking",
+			"reference": "T156",
+			"local_notes": "1 hr, or 10 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -6
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qYTMwK9UuZ_ed2I_q",
+			"name": "Weatherworking",
+			"reference": "T156",
+			"local_notes": "1 hr, or 10 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qpDbA8lKj9NblbnVQ",
+			"name": "Windfall",
+			"reference": "T155",
+			"local_notes": "1 hr, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Luck"
+				},
+				"modifier": -2
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qQfBbBTO4i1AquoPp",
+			"name": "Work Raw Magic",
+			"reference": "T229",
+			"local_notes": "3d min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of the Elements"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "q-RqpP13RyqQQ67ua",
+			"name": "Work Raw Magic",
+			"reference": "T229",
+			"local_notes": "3d min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Nature"
+				},
+				"modifier": -7
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
+			"id": "qh1Qmmgb-tg2nXbTu",
+			"name": "Work Raw Magic",
+			"reference": "T229",
+			"local_notes": "3d min, or 7 energy",
+			"tags": [
+				"Magical",
+				"Occult",
+				"Technique"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Path of Spirit"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		}
+	]
+}

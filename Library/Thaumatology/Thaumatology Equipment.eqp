@@ -1,0 +1,60 @@
+{
+	"file_type": "equipment_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "eMRfHzxMNiGNq62yt",
+			"description": "Laboratory, Excellent (Alchemy)",
+			"reference": "T102",
+			"local_notes": "+TL/2 to Alchemy. Fills 200 square feet",
+			"tags": [
+				"Tools"
+			],
+			"base_value": "20000",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 20000,
+				"extended_value": 20000,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eLbtJeKS02S_fHxQ1",
+			"description": "Laboratory, Home (Alchemy)",
+			"reference": "T102",
+			"local_notes": "Fills a sturdy table",
+			"tags": [
+				"Tools"
+			],
+			"base_value": "1000",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 1000,
+				"extended_value": 1000,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eNJcH-ewrByFW5YLY",
+			"description": "Laboratory, Professional-Grade (Alchemy)",
+			"reference": "T102",
+			"local_notes": "+1 to Alchemy. Fills 100 square feet",
+			"tags": [
+				"Tools"
+			],
+			"base_value": "5000",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 5000,
+				"extended_value": 5000,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		}
+	]
+}
