@@ -3953,7 +3953,7 @@
 			"id": "pRf9V4HkV3k8NJCAb",
 			"name": "Body of Lightning",
 			"reference": "M198",
-			"reference_highlight": "Body of Lightning:",
+			"reference_highlight": "Body of Lightning (VH)",
 			"tags": [
 				"Air",
 				"Weather"
@@ -4171,7 +4171,7 @@
 			"id": "puu12wQ1-nKe5mooq",
 			"name": "Body of Plastic",
 			"reference": "M183",
-			"reference_highlight": "Body of Plastic:",
+			"reference_highlight": "Body of Plastic (VH)",
 			"tags": [
 				"Plastic",
 				"Technological"
@@ -19043,6 +19043,7 @@
 			"id": "pzENWuPYmqrDzrISH",
 			"name": "Gauntness",
 			"reference": "M43",
+			"reference_highlight": "Gauntness (VH)",
 			"tags": [
 				"Body Control"
 			],
