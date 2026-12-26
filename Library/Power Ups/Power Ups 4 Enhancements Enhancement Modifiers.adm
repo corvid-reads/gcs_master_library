@@ -521,7 +521,7 @@
 					"id": "ms4oHyYfSpVxKsrON",
 					"name": "Fragmentation, Hot",
 					"reference": "PU4:19,B104",
-					"reference_highlight": "Hot Fragments",
+					"reference_highlight": "Fragmentation, Hot",
 					"cost_adj": "15%",
 					"levels": 1
 				},
