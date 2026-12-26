@@ -6553,7 +6553,7 @@
 							"id": "m3dSlUFz6-Fo9bFVo",
 							"name": "Internal",
 							"reference": "SPWS11",
-							"local_notes": "Only against damage from within, as by Malediction or Cosmic",
+							"local_notes": "Only against damage from within, such as from Malediction or Cosmic",
 							"cost_adj": "x0.2",
 							"disabled": true
 						},
@@ -30129,7 +30129,6 @@
 					"id": "m92_1OJfZnBtfdxNY",
 					"name": "Acid-Resistant Only",
 					"reference": "SPWS9",
-					"local_notes": "Only keeps acid from eroding your DR",
 					"cost_adj": "-60%",
 					"disabled": true
 				},
@@ -30137,7 +30136,6 @@
 					"id": "mAwEdm0udiWLDjANi",
 					"name": "Acid-Resistant and Waterproof Only",
 					"reference": "SPWS9",
-					"local_notes": "Only keeps acid from eroding your DR, and you dry",
 					"cost_adj": "-50%",
 					"disabled": true
 				},
@@ -30145,7 +30143,7 @@
 					"id": "m9gTH8bUA4W_PJL8Z",
 					"name": "Internal",
 					"reference": "SPWS11",
-					"local_notes": "Only against damage from within, as by Malediction or Cosmic",
+					"local_notes": "Only against damage from within, such as from Malediction or Cosmic",
 					"cost_adj": "x0.2",
 					"disabled": true
 				}

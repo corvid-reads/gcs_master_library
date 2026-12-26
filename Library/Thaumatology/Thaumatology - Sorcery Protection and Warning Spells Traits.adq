@@ -6,7 +6,6 @@
 			"id": "tsEHk8NWlZup-h4IV",
 			"name": "Armor",
 			"reference": "SPWS4",
-			"local_notes": "Buff, 100 yards, 3 min. +2 DR per level",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -41,7 +40,6 @@
 			"id": "teI6VAfbpzrxSuCfj",
 			"name": "Atmosphere Dome",
 			"reference": "SPWS4",
-			"local_notes": "Area, casting roll IQ, 100 yards, maintained. Within 5 yards per level, the air is as you define it",
 			"tags": [
 				"Air",
 				"Mental",
@@ -76,7 +74,6 @@
 			"id": "t8Z6gpr8WbMAJsP_b",
 			"name": "Black Sphere",
 			"reference": "SPWS4",
-			"local_notes": "Resisted by HT or by getting out of it, casting roll Will, any range. Destroys the subject with all it carries. Needs the GM's approval",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -106,7 +103,6 @@
 			"id": "tvAKG15qMn0o-8rXY",
 			"name": "Bladeturning",
 			"reference": "SPWS5",
-			"local_notes": "Buff, 100 yards, 3 min. Cutting melee attacks do crushing damage, and a failed ST roll costs the attacker the weapon",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -136,7 +132,6 @@
 			"id": "tcYUVUg8id5dj1ify",
 			"name": "Catch Missile",
 			"reference": "SPWS5",
-			"local_notes": "On yourself, maintained. Catch missiles with a parry by DX or Parry Missile Weapons",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -176,7 +171,6 @@
 			"id": "t_80rn6DChnpJLdIs",
 			"name": "Coolness",
 			"reference": "SPWS5",
-			"local_notes": "Buff, 100 yards, 5 hrs. Comfortable in 10°F more heat per point of HT",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -207,7 +201,6 @@
 			"id": "tFVwR_TVU3PkvqekX",
 			"name": "Detect Poison",
 			"reference": "SPWS6",
-			"local_notes": "Information, casting roll Per, any range. Finds the nearest poison, which IQ or Poisons+4 identifies",
 			"tags": [
 				"Healing",
 				"Mental",
@@ -238,7 +231,6 @@
 			"id": "tPWIZEe0ETJ602yhY",
 			"name": "Force Dome",
 			"reference": "SPWS6",
-			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against nonmagical attacks and Jet and Missile spells",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -323,7 +315,6 @@
 			"id": "t1woioN2RtUOK50Wd",
 			"name": "Force Guillotine",
 			"reference": "SPWS6",
-			"local_notes": "Obvious, resisted by HT, casting roll Will, any range. Not against magical creatures or items. Needs the GM's approval",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -354,7 +345,7 @@
 						"base": "5dx4"
 					},
 					"usage": "Will",
-					"usage_notes": "Add Sorcery Talent. HT to resist, ignores DR",
+					"usage_notes": "Add Sorcery Talent",
 					"rate_of_fire": "1",
 					"defaults": [
 						{
@@ -374,7 +365,6 @@
 			"id": "tnVCmtvrly3WCtFpE",
 			"name": "Force Wall",
 			"reference": "SPWS7",
-			"local_notes": "Obvious, 100 yards, 5 min. 6 square yards, doubled by each level after the first. DR against nonmagical attacks and Jet and Missile spells",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -459,7 +449,6 @@
 			"id": "tj5j8Aqali5iqG2PM",
 			"name": "Freedom",
 			"reference": "SPWS7",
-			"local_notes": "Buff, 100 yards, 3 min. +1 per level to keep or regain freedom of movement. The GM may allow more than 5 levels",
 			"tags": [
 				"Mental",
 				"Movement",
@@ -496,7 +485,6 @@
 			"id": "t2DnobB8Q6SadePq3",
 			"name": "Iron Arm",
 			"reference": "SPWS7",
-			"local_notes": "On yourself, maintained. +3 to unarmed Parry with one arm, which counts as armed",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -536,7 +524,6 @@
 			"id": "tt6sZsseSL3J-QYNt",
 			"name": "Magelock",
 			"reference": "SPWS7,TSOR23",
-			"local_notes": "By touch, 5 hrs. Locks a door, window or the like. +5 DR per level after the first against breaking it open",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -571,7 +558,6 @@
 			"id": "tiRusCnMvASkxBOXb",
 			"name": "Missile Shield",
 			"reference": "SPWS8",
-			"local_notes": "Buff, 100 yards, 3 min. Ranged attacks with a basic damage of up to 2d per level miss",
 			"tags": [
 				"Mental",
 				"Movement",
@@ -607,7 +593,6 @@
 			"id": "t-c9S45ZxpRIXgWjO",
 			"name": "Mystic Mist",
 			"reference": "SPWS8",
-			"local_notes": "Area, 100 yards, 8 hrs. 2 yards, doubled by each level after the first. -9 to Vision and Fright Checks for all but those you choose",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -642,7 +627,6 @@
 			"id": "tJ2bMEIFGtT38QLJw",
 			"name": "Nightingale",
 			"reference": "SPWS8",
-			"local_notes": "Area, resisted by DX, casting roll Will, any range, 8 hrs. 2 yards, doubled by each level after the first. +10 to hear those who walk there and fail to resist",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -677,7 +661,6 @@
 			"id": "tTZuIY0TO5K7rwMhz",
 			"name": "Protect Animals",
 			"reference": "SPWS9",
-			"local_notes": "Area, casting roll Will, any range, 30 min. 2 yards, doubled by each level after the first. DR 5 (Tough Skin) for the animals you choose",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -755,7 +738,6 @@
 			"id": "t6SHhASrcvhY67Igt",
 			"name": "Reflect Gaze",
 			"reference": "SPWS9",
-			"local_notes": "On yourself, maintained. Gaze attacks work on the attacker instead",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -785,7 +767,6 @@
 			"id": "t2alFiow3xlNA_3h1",
 			"name": "Resist Acid",
 			"reference": "SPWS9",
-			"local_notes": "Buff, 100 yards, 30 min. DR 10 per level against acid, inside the body as well, and acid erodes no DR",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -821,7 +802,6 @@
 			"id": "tKs1a_WBTSETKtqXs",
 			"name": "Resist Disease",
 			"reference": "SPWS10",
-			"local_notes": "Buff, 100 yards, 15 hrs. Immunity to disease",
 			"tags": [
 				"Healing",
 				"Mental",
@@ -852,7 +832,6 @@
 			"id": "tCat4u_Osj2HopkYH",
 			"name": "Resist Lightning",
 			"reference": "SPWS10",
-			"local_notes": "Buff, 100 yards, 30 min. DR 10 per level against electricity, inside the body as well, and no DR counts as metallic",
 			"tags": [
 				"Air",
 				"Mental",
@@ -889,7 +868,6 @@
 			"id": "tHZdzmV4b-LmfRDff",
 			"name": "Resist Poison",
 			"reference": "SPWS10",
-			"local_notes": "Buff, 100 yards, 15 hrs. Immunity to poison",
 			"tags": [
 				"Healing",
 				"Mental",
@@ -920,7 +898,6 @@
 			"id": "t3w9WUVCrRSR_UqJg",
 			"name": "Resist Pressure",
 			"reference": "SPWS10",
-			"local_notes": "Buff, 100 yards, 15 hrs. Pressure Support 1 or Vacuum Support",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -960,7 +937,6 @@
 			"id": "te-bmeIMRVNwd4qt5",
 			"name": "Resist Radiation",
 			"reference": "SPWS10",
-			"local_notes": "Buff, 100 yards, 15 hrs. PF 5, 20, 100 and 500 at levels 1 to 4, immunity at level 5",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -997,7 +973,6 @@
 			"id": "tMzOwcnNHxyPZ_Ske",
 			"name": "Resist Sound",
 			"reference": "SPWS11,SSS9",
-			"local_notes": "Buff, 100 yards, 30 min. DR 10 per level against sound, inside the body as well, and Protected Hearing",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1033,7 +1008,6 @@
 			"id": "tiOKaruxZYnWTPhFb",
 			"name": "Resist Water",
 			"reference": "SPWS11",
-			"local_notes": "Buff, 100 yards, 30 min. Repels water. DR 2 against acid, which erodes no DR",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1064,7 +1038,6 @@
 			"id": "t4oP6ZdPL5SlbiHkC",
 			"name": "Reverse Missiles",
 			"reference": "SPWS11,TSOR24",
-			"local_notes": "Buff, 100 yards, 3 min. Ranged attacks with a basic damage of up to 2d per level hit the attacker instead",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1099,7 +1072,6 @@
 			"id": "thGvlTV5m6RzaV1Su",
 			"name": "Sense Danger",
 			"reference": "SPWS12",
-			"local_notes": "Information, casting roll Per. Danger nearby or a few minutes away",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1129,7 +1101,6 @@
 			"id": "tKBgytqTrdDbE9QEm",
 			"name": "Sense Observation",
 			"reference": "SPWS12",
-			"local_notes": "Area, Information, 100 yards, 3 hrs. 2 yards, doubled by each level after the first, or one subject. Per to notice supernatural observers",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1174,7 +1145,6 @@
 			"id": "tX9KhcD2LKR-1_H_q",
 			"name": "Shade",
 			"reference": "SPWS12",
-			"local_notes": "Buff on yourself, maintained. No sunburn, 10°F less heat from the sun, 1 less for glare, +1 to HT against flashes",
 			"tags": [
 				"Light & Darkness",
 				"Mental",
@@ -1215,7 +1185,6 @@
 			"id": "t6XutcByEbtS2jsoB",
 			"name": "Shield",
 			"reference": "SPWS13",
-			"local_notes": "Buff, 100 yards, 3 min. +1 DB per level against attacks from the front",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1251,7 +1220,6 @@
 			"id": "tffIq363_QMnL4w41",
 			"name": "Teleport Shield",
 			"reference": "SPWS13",
-			"local_notes": "Area, casting roll IQ, 100 yards, maintained. +1 yard per level after the first. Hinders magical teleportation into and out of it",
 			"tags": [
 				"Gate",
 				"Mental",
@@ -1323,7 +1291,6 @@
 			"id": "t6j0ygboAnitN9bHz",
 			"name": "Umbrella",
 			"reference": "SPWS13",
-			"local_notes": "Buff on yourself, maintained. Keeps off the rain",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1364,7 +1331,6 @@
 			"id": "t3_rz3j9kiCccFtak",
 			"name": "Utter Dome (DR 10)",
 			"reference": "SPWS13",
-			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1399,7 +1365,6 @@
 			"id": "tIlh2MMlNy1mDw7eK",
 			"name": "Utter Dome (DR 20)",
 			"reference": "SPWS13",
-			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1434,7 +1399,6 @@
 			"id": "tzpP6rOWWmcTJkCz9",
 			"name": "Utter Dome (DR 30)",
 			"reference": "SPWS13",
-			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1469,7 +1433,6 @@
 			"id": "tPxWPGtoQheVE0UCI",
 			"name": "Utter Dome (DR 50)",
 			"reference": "SPWS13",
-			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1504,7 +1467,6 @@
 			"id": "tRK8IdRfq-yfKfd5X",
 			"name": "Utter Dome (DR 100)",
 			"reference": "SPWS13",
-			"local_notes": "Area, Obvious, 100 yards, maintained. 2 yards, doubled by each level after the first. DR against all attacks, and no magic passes",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1539,7 +1501,6 @@
 			"id": "toEUVFWSiUAyAJefV",
 			"name": "Utter Wall",
 			"reference": "SPWS14",
-			"local_notes": "Obvious, 100 yards, 5 min. 6 square yards, doubled by each level after the first. DR against all attacks. Spells cast through it are at -DR/3",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1624,7 +1585,6 @@
 			"id": "tP7sHtA7jGPoW_FtV",
 			"name": "Warmth",
 			"reference": "SPWS14",
-			"local_notes": "Buff, 100 yards, 5 hrs. Comfortable in 10°F more cold per point of HT",
 			"tags": [
 				"Fire",
 				"Mental",
@@ -1655,7 +1615,6 @@
 			"id": "tm2wZqo93otVDtUWN",
 			"name": "Watchdog",
 			"reference": "SPWS14",
-			"local_notes": "Area, 100 yards, 8 hrs. 2 yards, doubled by each level after the first. Per to notice threats to those in it. Wakes you",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1690,7 +1649,6 @@
 			"id": "teKyMkhNtUyUvm1iA",
 			"name": "Weather Dome",
 			"reference": "SPWS14",
-			"local_notes": "Area, casting roll IQ, 100 yards, maintained. 10 yards, +1 yard per level after the first. Keeps out bad weather",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
