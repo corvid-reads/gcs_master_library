@@ -13,6 +13,7 @@
 			"id": "m0-1IAIz7ayPCV_z4",
 			"name": "Immediate Preparation Required",
 			"reference": "PSI20",
+			"reference_highlight": "Immediate Preparation Required:",
 			"local_notes": "1 hour, Weakened without preparation",
 			"cost_adj": "-38%"
 		},
@@ -48,6 +49,7 @@
 			"id": "mNTyAK4XjZkRNxGpw",
 			"name": "Immediate Preparation Required",
 			"reference": "PSI20",
+			"reference_highlight": "Immediate Preparation Required:",
 			"local_notes": "10 minutes",
 			"cost_adj": "-45%"
 		},
@@ -55,6 +57,7 @@
 			"id": "mbCxwwHK8UUlb787_",
 			"name": "Immediate Preparation Required",
 			"reference": "PSI20",
+			"reference_highlight": "Immediate Preparation Required:",
 			"local_notes": "10 minutes, Weakened without preparation",
 			"cost_adj": "-23%"
 		},
@@ -62,18 +65,21 @@
 			"id": "mu3D-uq-tXlMn_sOp",
 			"name": "Requires (@Attribute DX, IQ, or HT@) vs. (@Resisting Attribute@) Roll",
 			"reference": "PSI20",
+			"reference_highlight": "Requires (Attribute) Roll",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mQXwE_UGmpHvGxzkO",
 			"name": "Requires (@Attribute Will or Per@) vs. (@Resisting Attribute@) Roll",
 			"reference": "PSI20",
+			"reference_highlight": "Requires (Attribute) Roll",
 			"cost_adj": "-15%"
 		},
 		{
 			"id": "mFI5f57FJHtEPo3du",
 			"name": "Requires (@Attribute@) vs. (@Resisting Attribute@) Roll",
 			"reference": "PSI20",
+			"reference_highlight": "Requires (Attribute) Roll",
 			"cost_adj": "-10%"
 		},
 		{
