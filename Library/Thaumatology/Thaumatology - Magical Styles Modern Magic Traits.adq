@@ -1,0 +1,134 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tlgqL3Nd-DQucEv6d",
+			"name": "Enthralling Demagoguery",
+			"reference": "MSMM10",
+			"local_notes": "Magical Demagoguery. Adds Magery to the Enthrallment skills",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tfdQNVdEeSZYVmbHe",
+			"name": "Extra Option, Secret Material (Cigarettes of Power)",
+			"reference": "MSMM23,TMS24",
+			"local_notes": "Trenchcoat Magic. For 5 minutes +1 to spells without incantations, +2 to Will and +1 to HT to resist spells, +2 to recognize magic items",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "te3bfgOWVagnJsfrx",
+			"name": "Extra Option, Secret Material (Sympathetic Junk)",
+			"reference": "MSMM14,TMS24",
+			"local_notes": "Punk Magic. +2, and +1 per 2 points of success, to one spell on a chosen subject",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "t9B3KDQSznCWlEZLA",
+			"name": "Extra Option, Secret Material (The Fog)",
+			"reference": "MSMM19,TMS24",
+			"local_notes": "Rock and Roll Magic. Spectators give 50% more energy, up to 150. -4 to resist Communication & Empathy and Mind Control spells",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tfFS2hcdFKNXEM98g",
+			"name": "I'm With the Band",
+			"reference": "MSMM17",
+			"local_notes": "Rock and Roll Magic. Playing on stage, gives a Rocker's ceremony any amount of energy, without Magery or the spell",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tGZy3HN2xNQm8tmkd",
+			"name": "Licensed Exorcist (@Spirits@)",
+			"reference": "MSMM22",
+			"local_notes": "No -4 to Exorcism on these spirits for lacking Blessed, Power Investiture and True Faith",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tEN4uXf9jHi2lvlpC",
+			"name": "Riff of Domination",
+			"reference": "MSMM17,T51",
+			"local_notes": "Singing or Musical Instrument in place of Public Speaking and Ritual Magic for Mass Magic",
+			"tags": [
+				"Mental",
+				"Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tXuhCDjq2spaFIQN_",
+			"name": "Song of Purpose",
+			"reference": "MSMM17,T51",
+			"local_notes": "Musical Composition in place of Propaganda for Mass Magic",
+			"tags": [
+				"Mental",
+				"Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "ti6IrbY6yTuYQgboB",
+			"name": "Unplugged",
+			"reference": "MSMM19",
+			"local_notes": "Rock and Roll Magic. Adds Magery to Musical Influence",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		}
+	]
+}

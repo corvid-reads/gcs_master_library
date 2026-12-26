@@ -1,0 +1,1295 @@
+{
+	"file_type": "spell_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "p0aiU4e-lpkoQv0bM",
+			"name": "Catalog",
+			"reference": "MSMM7",
+			"local_notes": "The Librarian's Art. Takes 1 second per item",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Info",
+			"casting_cost": "2, +2 per doubling over 200 items",
+			"maintenance_cost": "-",
+			"casting_time": "30 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Thaumatology"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 18
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Detect Magic\", \"Measurement\", \"Scroll\", \"Scryguard\", \"Sense Danger\", \"Identify Spell\", \"Recover Energy\", \"Scrywall\", \"Share Energy\", \"Analyze Magic\", \"Fireproof\", \"Hide Thoughts\", \"Lend Language\", \"Mystic Mark\", \"Restore Memory\", \"Slow Fire\", \"Truthsayer\", \"Ancient History\", \"Boost Intelligence\", \"Borrow Language\", \"Copy\", \"Dispel Magic\", \"Divination: Bibliomancy\", \"Divination: Numerology\", \"Encrypt\", \"Gift of Letters\", \"History\", \"Inscribe\", \"Memorize\", \"Pentagram\", \"Prehistory\", \"Scribe\", \"Seeker\", \"Teleport Shield\", \"Wisdom\"].filter(name => entity.findSpells(name).length > 0).length < 35) ? \"Needs 35 spells of the first four Librarian levels\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Catalog)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p1e8EVYJBEARasuvK",
+			"name": "Divination: Bibliomancy",
+			"reference": "MSMM8,M108",
+			"local_notes": "The Librarian's Art. -3 to +3 for the number of books, -5 to +2 for how well they fit the question",
+			"tags": [
+				"Knowledge"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Knowledge"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Info",
+			"casting_cost": "10",
+			"maintenance_cost": "-",
+			"casting_time": "1 hr",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Analyze Magic\", \"Fireproof\", \"Hide Thoughts\", \"Lend Language\", \"Mystic Mark\", \"Restore Memory\", \"Slow Fire\", \"Truthsayer\"].filter(name => entity.findSpells(name).length > 0).length < 4) ? \"Needs 4 third-level Librarian spells\" : \"\""
+					},
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "Secret Spell (Divination: Bibliomancy)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "Secret Spell (Divination (Bibliomancy))"
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "ps1tj6pQnXlEsLmkh",
+			"name": "Demagogue Enchantment",
+			"reference": "MSMM11,M56",
+			"local_notes": "Magical Demagoguery. As Enchant, but only for certain spells of the style",
+			"tags": [
+				"Enchantment"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Enchantment"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Enchantment",
+			"casting_cost": "Varies",
+			"maintenance_cost": "-",
+			"casting_time": "Varies",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (enchantment)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "any",
+						"has": true,
+						"qualifier": {
+							"compare": "is"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 15
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Demagogue Enchantment)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p1kNQFX-mt_p_ii4o",
+			"name": "Mass Charm",
+			"reference": "MSMM12,M139",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "6",
+			"maintenance_cost": "3",
+			"casting_time": "6 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "charm"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Charm)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p6UAc4j2o8h0fimA0",
+			"name": "Mass Compel Lie",
+			"reference": "MSMM12,M137",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"tags": [
+				"Communication & Empathy",
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Communication & Empathy",
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "4",
+			"maintenance_cost": "2",
+			"casting_time": "2 sec",
+			"duration": "5 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "compel lie"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Compel Lie)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p1rKx5I8le1KqPGRu",
+			"name": "Mass Enslave",
+			"reference": "MSMM12,M141",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "30",
+			"maintenance_cost": "-",
+			"casting_time": "2 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "enslave"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Enslave)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pXY-UZkULmTdYDICh",
+			"name": "Mass False Memory",
+			"reference": "MSMM12,M139",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "3 or 8",
+			"maintenance_cost": "3 or 4",
+			"casting_time": "10 sec",
+			"duration": "1 hr or 1 day",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "false memory"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass False Memory)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p71dLMT_EojRq7veC",
+			"name": "Mass Foolishness",
+			"reference": "MSMM12,M134",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "1-5",
+			"maintenance_cost": "Half",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "foolishness"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Foolishness)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pjaoJ8yTSvNGodAVH",
+			"name": "Mass Forgetfulness",
+			"reference": "MSMM12,M135",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will or skill",
+			"casting_cost": "3",
+			"maintenance_cost": "3",
+			"casting_time": "20 sec",
+			"duration": "1 hr",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "forgetfulness"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Forgetfulness)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pQD-KWGd-CLN81PVG",
+			"name": "Mass Lesser Geas",
+			"reference": "MSMM12,M140",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "12",
+			"maintenance_cost": "-",
+			"casting_time": "1 min",
+			"duration": "Until fulfilled",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "lesser geas"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Lesser Geas)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pnzUc_f8x8kDbPfji",
+			"name": "Mass Loyalty",
+			"reference": "MSMM12,M136",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards. Cost doubles for strangers, triples for foes",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "2",
+			"maintenance_cost": "2",
+			"casting_time": "4 sec",
+			"duration": "1 hr",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "loyalty"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Loyalty)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pEWclXTFoFzwxzelx",
+			"name": "Mass Madness",
+			"reference": "MSMM12,M136",
+			"local_notes": "Magical Demagoguery, Rock and Roll Magic. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will-2",
+			"casting_cost": "2/3/4/6",
+			"maintenance_cost": "Half",
+			"casting_time": "4 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "madness"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Madness)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pgW3d3fuSe1dJJL8G",
+			"name": "Mass Mental Stun",
+			"reference": "MSMM12,M135",
+			"local_notes": "Magical Demagoguery, Rock and Roll Magic. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "2",
+			"maintenance_cost": "-",
+			"casting_time": "2 sec",
+			"duration": "Until recovery roll made",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "mental stun"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Mental Stun)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "piiW7Y0BibxKLoLCS",
+			"name": "Mass Oath",
+			"reference": "MSMM12,M138",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Special",
+			"casting_cost": "4",
+			"maintenance_cost": "-",
+			"casting_time": "2 min",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "oath"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Oath)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pRYBb4wP27Zcl0h93",
+			"name": "Mass Persuasion",
+			"reference": "MSMM12,M45",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards. Bonus at most 5",
+			"tags": [
+				"Communication & Empathy"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Communication & Empathy"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "2/pt of bonus",
+			"maintenance_cost": "Same",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "persuasion"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Persuasion)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pYagIuLtlMU2SR1az",
+			"name": "Mass Strengthen Will",
+			"reference": "MSMM12,M136",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards. At most 5 points",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "1/pt of Will increase",
+			"maintenance_cost": "Half",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "strengthen will"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Strengthen Will)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pkxgjnenyPKQz8mKp",
+			"name": "Mass Weaken Will",
+			"reference": "MSMM12,M136",
+			"local_notes": "Magical Demagoguery. Minimum radius 2 yards. At most 5 points",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "2/pt of Will decrease",
+			"maintenance_cost": "Half",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "weaken will"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Weaken Will)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p8WEaf-4DD2Nwm5s4",
+			"name": "Aggravation",
+			"reference": "MSMM15",
+			"local_notes": "Punk Magic, Trenchcoat Magic. Minimum radius 2 yards",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will-2",
+			"casting_cost": "4",
+			"maintenance_cost": "3",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "script_prereq",
+										"script": "(entity.exists && [\"Rive\", \"Windstorm\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Chaos Spells\" : \"\""
+									},
+									{
+										"type": "script_prereq",
+										"script": "(entity.exists && [\"Agonize\", \"Choke\", \"Nauseate\", \"Retch\", \"Ruin\", \"Shatter\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Curses\" : \"\""
+									},
+									{
+										"type": "script_prereq",
+										"script": "(entity.exists && [\"Compel Lie\", \"Hallucination\", \"Mass Daze\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Mind-Bending Spells\" : \"\""
+									},
+									{
+										"type": "script_prereq",
+										"script": "(entity.exists && [\"Blackout\", \"Fast Fire\", \"Fog\", \"Gloom\", \"Noise\", \"Rain\", \"Resist Lightning\", \"Resist Sound\", \"Thunderclap\", \"Warm\", \"Warmth\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Elemental Spells\" : \"\""
+									},
+									{
+										"type": "script_prereq",
+										"script": "(entity.exists && [\"Awaken\", \"Grace\", \"Hold Breath\", \"Relieve Addiction\", \"Relieve Sickness\", \"Remove Contagion\", \"Resist Disease\", \"Resist Pain\", \"Stop Spasm\", \"Vigor\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Healer Spells\" : \"\""
+									},
+									{
+										"type": "script_prereq",
+										"script": "(entity.exists && [\"Detect Poison\", \"Hide\", \"Know Location\", \"Predict Weather\", \"Purify Air\", \"Purify Food\", \"Purify Water\", \"Rear Vision\", \"Seek Food\", \"Test Food\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Street Survival Spells\" : \"\""
+									}
+								]
+							},
+							{
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "prereq_list",
+										"all": false,
+										"prereqs": [
+											{
+												"type": "trait_prereq",
+												"has": true,
+												"name": {
+													"compare": "is",
+													"qualifier": "magery"
+												},
+												"level": {
+													"compare": "at_least",
+													"qualifier": 1
+												},
+												"notes": {
+													"compare": "does_not_contain",
+													"qualifier": "one college"
+												}
+											}
+										]
+									},
+									{
+										"type": "script_prereq",
+										"script": "(entity.exists && [\"Alertness\", \"Awaken\", \"Clumsiness\", \"Compel Truth\", \"Dark Vision\", \"Divination: Cartomancy\", \"Divination: Sortilege\", \"Fog\", \"Hide\", \"Hide Emotion\", \"Hide Path\", \"Hide Thoughts\", \"Hush\", \"Know Location\", \"Mage-Stealth\", \"Mass Daze\", \"Master\", \"Mind-Reading\", \"Pain\", \"Pathfinder\", \"Permanent Forgetfulness\", \"Persuasion\", \"Rear Vision\", \"Reflect Gaze\", \"Restore Memory\", \"Rooted Feet\", \"See Invisible\", \"Seeker\", \"Strike Dumb\", \"Truthsayer\", \"Turn Spirit\", \"Undo\", \"Vexation\"].filter(name => entity.findSpells(name).length > 0).length < 10) ? \"Needs 10 third-level Trenchcoater spells\" : \"\""
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Aggravation)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pv_2WiBb-GdGJZXWc",
+			"name": "Chaos Blast",
+			"reference": "MSMM16",
+			"local_notes": "Punk Magic. Cone. Range at least 4 yards, width from half the range to all of it",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"resist": "Special",
+			"casting_cost": "1, +1/2 yd of range, +1/yd of width",
+			"maintenance_cost": "-",
+			"casting_time": "3 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Rive\", \"Windstorm\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Chaos Spells\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Agonize\", \"Choke\", \"Nauseate\", \"Retch\", \"Ruin\", \"Shatter\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Curses\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Compel Lie\", \"Hallucination\", \"Mass Daze\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Mind-Bending Spells\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Blackout\", \"Fast Fire\", \"Fog\", \"Gloom\", \"Noise\", \"Rain\", \"Resist Lightning\", \"Resist Sound\", \"Thunderclap\", \"Warm\", \"Warmth\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Elemental Spells\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Awaken\", \"Grace\", \"Hold Breath\", \"Relieve Addiction\", \"Relieve Sickness\", \"Remove Contagion\", \"Resist Disease\", \"Resist Pain\", \"Stop Spasm\", \"Vigor\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Healer Spells\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Detect Poison\", \"Hide\", \"Know Location\", \"Predict Weather\", \"Purify Air\", \"Purify Food\", \"Purify Water\", \"Rear Vision\", \"Seek Food\", \"Test Food\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Street Survival Spells\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Chaos Blast)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pEC0CK8Wk8SMs-ut5",
+			"name": "Summon Anarchy",
+			"reference": "MSMM16",
+			"local_notes": "Punk Magic. Minimum radius 6 yards",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"resist": "Will-3",
+			"casting_cost": "1/2 yd of radius",
+			"maintenance_cost": "-",
+			"casting_time": "1 min",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Rive\", \"Windstorm\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Chaos Spells\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Agonize\", \"Choke\", \"Nauseate\", \"Retch\", \"Ruin\", \"Shatter\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Curses\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Compel Lie\", \"Hallucination\", \"Mass Daze\"].filter(name => entity.findSpells(name).length > 0).length < 2) ? \"Needs 2 Advanced Mind-Bending Spells\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Blackout\", \"Fast Fire\", \"Fog\", \"Gloom\", \"Noise\", \"Rain\", \"Resist Lightning\", \"Resist Sound\", \"Thunderclap\", \"Warm\", \"Warmth\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Elemental Spells\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Awaken\", \"Grace\", \"Hold Breath\", \"Relieve Addiction\", \"Relieve Sickness\", \"Remove Contagion\", \"Resist Disease\", \"Resist Pain\", \"Stop Spasm\", \"Vigor\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Healer Spells\" : \"\""
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Detect Poison\", \"Hide\", \"Know Location\", \"Predict Weather\", \"Purify Air\", \"Purify Food\", \"Purify Water\", \"Rear Vision\", \"Seek Food\", \"Test Food\"].filter(name => entity.findSpells(name).length > 0).length < 5) ? \"Needs 5 Street Survival Spells\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Summon Anarchy)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pmkV2b3Q71e2QpcKx",
+			"name": "Lightshow",
+			"reference": "MSMM19",
+			"local_notes": "Rock and Roll Magic. Up to 5 hexes, at -1 per 3 yards of distance. HT-3 or blinded",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"resist": "Will-3",
+			"casting_cost": "6",
+			"maintenance_cost": "2",
+			"casting_time": "5 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Lightshow)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "paUipCdGINLf1naqH",
+			"name": "Mosh",
+			"reference": "MSMM20",
+			"local_notes": "Rock and Roll Magic. Every 30 seconds costs a subject 1 FP + encumbrance level",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "4",
+			"maintenance_cost": "2",
+			"casting_time": "5 sec",
+			"duration": "30 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "madness"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "spasm"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mosh)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pCc2jChFHfEL0DgV5",
+			"name": "The Scream",
+			"reference": "MSMM20",
+			"local_notes": "Rock and Roll Magic. Cone of 40 yards, 20 yards wide. Deafens and stuns",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT-2",
+			"casting_cost": "5",
+			"maintenance_cost": "-",
+			"casting_time": "2 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "great voice"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (The Scream)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "prZZWLJ9g7oSoUAw9",
+			"name": "See Clues",
+			"reference": "MSMM24",
+			"local_notes": "Trenchcoat Magic. For one mystery, defined at the time of casting",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "7",
+			"maintenance_cost": "2",
+			"casting_time": "5 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Occultism"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 18
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Affect Spirits\", \"Aggravation\", \"Astral Vision\", \"Borrow Skill\", \"Catch Missile\", \"Command Spirit\", \"Converse\", \"Dispel Magic\", \"Dispel Possession\", \"Divert Teleport\", \"Divination: Dactylomancy\", \"Divination: Lecanomancy\", \"Divination: Numerology\", \"Echoes of the Past\", \"Ethereal Body\", \"False Memory\", \"Images of the Past\", \"Invisibility\", \"Mystic Mist\", \"Phase\", \"Reconstruct Spell\", \"Remember Path\", \"Retrogression\", \"See Secrets\", \"Sensitize\", \"Suggestion\", \"Trace Teleport\", \"Turn Zombie\", \"Warmth\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 10) ? \"Needs 10 fourth-level Trenchcoater spells\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (See Clues)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "prqKLAIcvz34HM0kS",
+			"name": "Walk Secret Paths",
+			"reference": "MSMM24",
+			"local_notes": "Trenchcoat Magic. Up to 3 companions. 6 per traveler from 100 miles, 7 over 1,000",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "5-7/traveler, +worst encumbrance",
+			"maintenance_cost": "-",
+			"casting_time": "10 sec",
+			"duration": "1 sec/mile",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Alter Visage\", \"Alter Voice\", \"Banish\", \"Borrow Language\", \"Control Gate\", \"Entrap Spirit\", \"Freedom\", \"Know True Shape\", \"Pentagram\", \"Planar Summons\", \"Recall\", \"Remove Curse\", \"Repel Spirits\", \"See Clues\", \"Spell Shield\", \"Summon Demon\", \"Suspend Curse\", \"Suspend Magic\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 10) ? \"Needs 10 fifth-level Trenchcoater spells\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Walk Secret Paths)"
+						}
+					}
+				]
+			},
+			"points": 1
+		}
+	]
+}
