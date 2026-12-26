@@ -4173,6 +4173,39 @@
 					}
 				]
 			},
+			"weapons": [
+				{
+					"id": "W7LJwZLTN5fWs_K4m",
+					"sv": 1,
+					"damage": {
+						"type": "burn sur/2 points",
+						"base": "1d-1"
+					},
+					"accuracy": "3",
+					"range": "50/100",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d-1 burn sur/2 points"
+					}
+				}
+			],
 			"points": 1
 		},
 		{
