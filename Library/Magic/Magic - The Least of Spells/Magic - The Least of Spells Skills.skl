@@ -6,7 +6,6 @@
 			"id": "sBos52FNQMZuk-9Mu",
 			"name": "Expert Skill",
 			"reference": "MTLOS20",
-			"local_notes": "General knowledge of IQ/A spells. Thaumatology includes it",
 			"tags": [
 				"Knowledge",
 				"Magical",
@@ -21,7 +20,7 @@
 			"id": "sVTUj2LY3F7uwj979",
 			"name": "Savoir-Faire",
 			"reference": "MTLOS20",
-			"local_notes": "Where wizards have their own specialty, it and this one also default to each other at -2",
+			"local_notes": "Defaults to and from the wizards' Savoir-Faire, if there is one, at -2",
 			"tags": [
 				"Knowledge",
 				"Social"
