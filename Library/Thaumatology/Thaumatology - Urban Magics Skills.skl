@@ -6,7 +6,7 @@
 			"id": "sXTk4SV-XlBSvvaLY",
 			"name": "Connoisseur",
 			"reference": "TUM17",
-			"local_notes": "Also Artist (Body Art)-3 where body art means high Status",
+			"local_notes": "Also defaults to Artist (Body Art)-3 where body art means high Status",
 			"tags": [
 				"Arts",
 				"Entertainment",
@@ -288,7 +288,6 @@
 			"id": "spdcmtebD-Abb2Uls",
 			"name": "Symbol Drawing",
 			"reference": "TUM21",
-			"local_notes": "The default is for a building sacred to the same god",
 			"tags": [
 				"Magical",
 				"Occult"
