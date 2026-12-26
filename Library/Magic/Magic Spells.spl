@@ -3953,6 +3953,7 @@
 			"id": "pRf9V4HkV3k8NJCAb",
 			"name": "Body of Lightning",
 			"reference": "M198",
+			"reference_highlight": "Body of Lightning:",
 			"tags": [
 				"Air",
 				"Weather"
@@ -4170,6 +4171,7 @@
 			"id": "puu12wQ1-nKe5mooq",
 			"name": "Body of Plastic",
 			"reference": "M183",
+			"reference_highlight": "Body of Plastic:",
 			"tags": [
 				"Plastic",
 				"Technological"
@@ -12498,6 +12500,7 @@
 			"id": "p_gvrtIIGMFupu7ZT",
 			"name": "Divination: Crystal-Gazing",
 			"reference": "M108",
+			"reference_highlight": "Crystal-Gazing",
 			"tags": [
 				"Knowledge"
 			],
@@ -12874,6 +12877,7 @@
 			"id": "pwe9cv-DDOeMdi2mw",
 			"name": "Divination: Numerology",
 			"reference": "M109",
+			"reference_highlight": "Numerology",
 			"tags": [
 				"Knowledge"
 			],
@@ -13073,6 +13077,7 @@
 			"id": "pc3CPqrhb_r1KV59x",
 			"name": "Divination: Sortilege",
 			"reference": "M109",
+			"reference_highlight": "Sortilege",
 			"tags": [
 				"Knowledge"
 			],
@@ -48427,6 +48432,7 @@
 			"id": "p6pJUe0eKgO3Oeslo",
 			"name": "Transform Other (@Race@)",
 			"reference": "M43",
+			"reference_highlight": "Transform Other",
 			"tags": [
 				"Body Control"
 			],
