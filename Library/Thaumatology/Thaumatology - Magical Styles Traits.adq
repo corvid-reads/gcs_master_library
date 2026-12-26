@@ -771,6 +771,20 @@
 			}
 		},
 		{
+			"id": "tVSj_E18tUaU-cSoM",
+			"name": "Lapsed Practitioner (@School@)",
+			"reference": "TMS20",
+			"local_notes": "In place of Magical School Familiarity. Keeps its counter-magic, spells and most perks, but no hospitality, further teaching, Rank, License or Permit",
+			"tags": [
+				"Perk",
+				"Social"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "tmzwSoX4wdw_yvEE4",
 			"name": "License (@Name of License@)",
 			"reference": "TMS27",
@@ -1130,6 +1144,20 @@
 			}
 		},
 		{
+			"id": "tA5GRErRxsoNlR-av",
+			"name": "Rules Exemption, No Magic Ingredients (@Spell@)",
+			"reference": "TMS29",
+			"local_notes": "Can cast this spell without ingredients where the GM uses Magic Ingredients (M8)",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
 			"id": "tDBejxsuzdJIubfrH",
 			"name": "Sacrificial Blocking Spell (@Blocking Spell@)",
 			"reference": "TMS30",
@@ -1180,6 +1208,20 @@
 			"name": "Secret Mage",
 			"reference": "TMS30",
 			"local_notes": "When detected, your Magery and associated magical advantages and perks are \"secret\" traits",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "txqjPHCxHm1LzwQgL",
+			"name": "Secret Recipe (@Elixir@)",
+			"reference": "TMS30",
+			"local_notes": "As Secret Spell, for an elixir. For alchemist-wizards and those with Rote Alchemy, if the GM allows it",
 			"tags": [
 				"Magic Perk",
 				"Supernatural"
