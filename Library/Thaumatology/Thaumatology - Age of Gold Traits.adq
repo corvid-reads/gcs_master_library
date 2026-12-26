@@ -54,6 +54,7 @@
 			"id": "tPJo3ZphpR1o5bdAX",
 			"name": "Unusual Background (Insightful Alchemist)",
 			"reference": "TAG28",
+			"reference_highlight": "Insightful Alchemist (15 points):",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -77,7 +78,7 @@
 					"id": "mL51-LuO5w-X6tArL",
 					"name": "With Insightful Alchemist",
 					"reference": "TAG28",
-					"reference_highlight": "Insightful Alchemist (15 points):",
+					"reference_highlight": "costs 5 points if you also have",
 					"cost_adj": "-5",
 					"disabled": true
 				}
