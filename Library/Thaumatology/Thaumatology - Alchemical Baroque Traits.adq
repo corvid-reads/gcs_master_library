@@ -6,6 +6,7 @@
 			"id": "tYI-rzG7se4JIcAO7",
 			"name": "Known Spirit Name (@Spirit@)",
 			"reference": "TAB11",
+			"reference_highlight": "start playing knowing any other names",
 			"local_notes": "Lets you summon it with the Path of Spirit",
 			"tags": [
 				"Perk",
@@ -80,6 +81,7 @@
 			"id": "tLxLUhHAh8ejzXj9u",
 			"name": "Unusual Background (Skinchange)",
 			"reference": "TAB11,T145",
+			"reference_highlight": "Skinchange",
 			"tags": [
 				"Advantage",
 				"Mental"

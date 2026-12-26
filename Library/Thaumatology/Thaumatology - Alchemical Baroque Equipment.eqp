@@ -44,6 +44,7 @@
 			"id": "eB07r-eMsZCXb7ZYD",
 			"description": "Laboratory, Home (Herb Lore)",
 			"reference": "TAB12,T104",
+			"reference_highlight": "Laboratory",
 			"tech_level": "4",
 			"tags": [
 				"Tools"

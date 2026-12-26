@@ -24,6 +24,7 @@
 					},
 					"name": "Doesn't Breathe",
 					"reference": "B49",
+					"reference_highlight": "Doesn’t Breathe P X",
 					"tags": [
 						"Advantage",
 						"Exotic",
@@ -39,6 +40,7 @@
 							},
 							"name": "Gills",
 							"reference": "B49",
+							"reference_highlight": "Gills:",
 							"cost_adj": "-50%",
 							"disabled": true
 						},
@@ -51,6 +53,7 @@
 							},
 							"name": "Gills",
 							"reference": "B49",
+							"reference_highlight": "Gills:",
 							"local_notes": "Suffocates in air",
 							"cost_adj": "-20",
 							"disabled": true
@@ -64,6 +67,7 @@
 							},
 							"name": "Oxygen Absorption",
 							"reference": "B49",
+							"reference_highlight": "Oxygen Absorption:",
 							"cost_adj": "-25%",
 							"disabled": true
 						},
@@ -159,6 +163,7 @@
 					},
 					"name": "Doesn't Eat or Drink",
 					"reference": "B50",
+					"reference_highlight": "Doesn’t Eat or Drink P X",
 					"tags": [
 						"Advantage",
 						"Exotic",
@@ -356,6 +361,7 @@
 							},
 							"name": "Can Carry Objects",
 							"reference": "B63",
+							"reference_highlight": "Can Carry Objects:",
 							"local_notes": "Up to No Encumbrance",
 							"cost_adj": "10%",
 							"disabled": true
@@ -369,6 +375,7 @@
 							},
 							"name": "Can Carry Objects",
 							"reference": "B63",
+							"reference_highlight": "Can Carry Objects:",
 							"local_notes": "Up to Light Encumbrance",
 							"cost_adj": "20%"
 						},
@@ -381,6 +388,7 @@
 							},
 							"name": "Can Carry Objects",
 							"reference": "B63",
+							"reference_highlight": "Can Carry Objects:",
 							"local_notes": "Up to Medium Encumbrance",
 							"cost_adj": "50%",
 							"disabled": true
@@ -394,6 +402,7 @@
 							},
 							"name": "Can Carry Objects",
 							"reference": "B63",
+							"reference_highlight": "Can Carry Objects:",
 							"local_notes": "Up to Heavy Encumbrance",
 							"cost_adj": "100%",
 							"disabled": true
@@ -432,6 +441,7 @@
 							},
 							"name": "Always On",
 							"reference": "B63",
+							"reference_highlight": "Always On:",
 							"cost_adj": "-50%",
 							"disabled": true
 						},
@@ -481,6 +491,7 @@
 							},
 							"name": "Projection",
 							"reference": "P56",
+							"reference_highlight": "Projection:",
 							"cost_adj": "-50%",
 							"disabled": true
 						},
@@ -493,6 +504,7 @@
 							},
 							"name": "Reversion",
 							"reference": "H16",
+							"reference_highlight": "Reversion:",
 							"cost_adj": "60%",
 							"disabled": true
 						},
@@ -505,6 +517,7 @@
 							},
 							"name": "Touch",
 							"reference": "H16",
+							"reference_highlight": "Touch:",
 							"local_notes": "Always On",
 							"disabled": true
 						},
@@ -517,6 +530,7 @@
 							},
 							"name": "Touch",
 							"reference": "H16",
+							"reference_highlight": "Touch:",
 							"local_notes": "Switchable",
 							"cost_adj": "5%",
 							"disabled": true
@@ -567,6 +581,7 @@
 							},
 							"name": "Substantial Communication",
 							"reference": "PSI14",
+							"reference_highlight": "Substantial Communication:",
 							"cost_adj": "40%",
 							"disabled": true
 						}
@@ -601,6 +616,7 @@
 							},
 							"name": "Affects Machines",
 							"reference": "B63",
+							"reference_highlight": "Affects Machines:",
 							"cost_adj": "50%",
 							"disabled": true
 						},
@@ -613,6 +629,7 @@
 							},
 							"name": "Can Carry Objects",
 							"reference": "B63",
+							"reference_highlight": "Can Carry Objects:",
 							"local_notes": "Up to No Encumbrance",
 							"cost_adj": "10%",
 							"disabled": true
@@ -626,6 +643,7 @@
 							},
 							"name": "Can Carry Objects",
 							"reference": "B63",
+							"reference_highlight": "Can Carry Objects:",
 							"local_notes": "Up to Light Encumbrance",
 							"cost_adj": "20%",
 							"disabled": true
@@ -639,6 +657,7 @@
 							},
 							"name": "Can Carry Objects",
 							"reference": "B63",
+							"reference_highlight": "Can Carry Objects:",
 							"local_notes": "Up to Medium Encumbrance",
 							"cost_adj": "50%",
 							"disabled": true
@@ -652,6 +671,7 @@
 							},
 							"name": "Can Carry Objects",
 							"reference": "B63",
+							"reference_highlight": "Can Carry Objects:",
 							"local_notes": "Up to Heavy Encumbrance",
 							"cost_adj": "100%",
 							"disabled": true
@@ -749,7 +769,8 @@
 								"id": "msGBgiInj5_T0ts2k"
 							},
 							"name": "Fringe",
-							"reference": "P56",
+							"reference": "P57",
+							"reference_highlight": "Fringe:",
 							"cost_adj": "-10%",
 							"disabled": true
 						}
@@ -792,6 +813,8 @@
 								"id": "MGyIDWYhCz-5AW2gB"
 							},
 							"name": "Rarity",
+							"reference": "B81",
+							"reference_highlight": "Very Common:",
 							"choice": {
 								"type": "count",
 								"qualifier": {
@@ -809,6 +832,7 @@
 									},
 									"name": "Very Common",
 									"reference": "B81",
+									"reference_highlight": "Very Common:",
 									"local_notes": "Metabolic Hazards, etc.",
 									"cost_adj": "30",
 									"hide_notes": true
@@ -822,6 +846,7 @@
 									},
 									"name": "Common",
 									"reference": "B81",
+									"reference_highlight": "Common:",
 									"local_notes": "Poison, Sickness, etc.",
 									"cost_adj": "15",
 									"hide_notes": true,
@@ -836,6 +861,7 @@
 									},
 									"name": "Occasional",
 									"reference": "B81",
+									"reference_highlight": "Occasional:",
 									"local_notes": "Disease, Ingested Poison, etc.",
 									"cost_adj": "10",
 									"hide_notes": true,
@@ -850,6 +876,7 @@
 									},
 									"name": "Rare",
 									"reference": "B81",
+									"reference_highlight": "Rare:",
 									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
 									"cost_adj": "5",
 									"hide_notes": true,
@@ -865,6 +892,8 @@
 								"id": "Mc2JdY_D7kro2JsLp"
 							},
 							"name": "Degree of Resistance",
+							"reference": "B81",
+							"reference_highlight": "Immunity",
 							"choice": {
 								"type": "count",
 								"qualifier": {
@@ -987,6 +1016,7 @@
 							},
 							"name": "Halt Aging, Weekly",
 							"reference": "PSI18",
+							"reference_highlight": "Halt Aging",
 							"cost_adj": "80%",
 							"disabled": true
 						},
@@ -999,6 +1029,7 @@
 							},
 							"name": "Halt Aging, Monthly",
 							"reference": "PSI18",
+							"reference_highlight": "Halt Aging",
 							"cost_adj": "100%",
 							"disabled": true
 						},
@@ -1011,6 +1042,7 @@
 							},
 							"name": "Halt Aging, Yearly",
 							"reference": "PSI18",
+							"reference_highlight": "Halt Aging",
 							"cost_adj": "130%",
 							"disabled": true
 						},
@@ -1023,6 +1055,7 @@
 							},
 							"name": "Life Extension",
 							"reference": "PSI18",
+							"reference_highlight": "Life Extension:",
 							"cost_adj": "-30%",
 							"disabled": true
 						}
