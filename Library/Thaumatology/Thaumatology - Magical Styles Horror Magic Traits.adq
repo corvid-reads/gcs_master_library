@@ -6,6 +6,7 @@
 			"id": "tZmgNv-uVTDJysSq9",
 			"name": "Cult Rank (@Cult@)",
 			"reference": "MSHM5,TMS21",
+			"reference_highlight": "Cult Rank",
 			"local_notes": "Cult Secrets",
 			"tags": [
 				"Magic Perk",
@@ -25,6 +26,7 @@
 			"id": "tFDQVm_-s4LrS9DUY",
 			"name": "Extra Option, Secret Material (@Elixir@)",
 			"reference": "MSHM12,TMS24",
+			"reference_highlight": "Secret Material",
 			"local_notes": "Forgotten Wisdom. Make this elixir with Herb Lore, from herbs gathered with Naturalist",
 			"tags": [
 				"Magic Perk",
@@ -39,6 +41,7 @@
 			"id": "tL4KZmOeicSYmd9SR",
 			"name": "Secret Spells (Hedge Magic)",
 			"reference": "MSHM13",
+			"reference_highlight": "Secret Spells: Hedge Magic",
 			"local_notes": "Forgotten Wisdom. Allows the IQ/A spells of The Least of Spells, and Hedge Magician 1-4",
 			"tags": [
 				"Magic Perk",
