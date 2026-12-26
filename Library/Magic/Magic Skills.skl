@@ -43,6 +43,26 @@
 			"points": 2
 		},
 		{
+			"id": "qmSV5CxAyvkxtSyLy",
+			"name": "Alkahest",
+			"reference": "M220",
+			"local_notes": "$250; 4 Weeks",
+			"tags": [
+				"Alchemy: Exotic Preparations"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Alchemy"
+				},
+				"modifier": -5
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
 			"id": "qvKaTQCbU457_xlqC",
 			"name": "Attractiveness",
 			"reference": "M216",
@@ -226,7 +246,7 @@
 			"id": "q4iMG0C2yew44rYD6",
 			"name": "Drunkenness",
 			"reference": "M219",
-			"local_notes": "100$; 3 Weeks",
+			"local_notes": "$100; 3 Days",
 			"tags": [
 				"Alchemy: Mental Control"
 			],
@@ -406,7 +426,7 @@
 			"id": "qvegK-D5nmptp4Wxi",
 			"name": "Foresight",
 			"reference": "M218",
-			"local_notes": "100$; 10 Weeks",
+			"local_notes": "$200; 10 Weeks",
 			"tags": [
 				"Alchemy: Mental Abilities"
 			],
@@ -766,7 +786,7 @@
 			"id": "qn4FikuozG-T3qfyj",
 			"name": "Lecherousness",
 			"reference": "M215",
-			"local_notes": "$50; 10 Days",
+			"local_notes": "$200; 10 Days",
 			"tags": [
 				"Alchemy: Hostile Elixirs"
 			],
@@ -983,6 +1003,26 @@
 			"points": 2
 		},
 		{
+			"id": "q2YFTeQ8nZ6uBtjsG",
+			"name": "Philosophers' Stone",
+			"reference": "M221",
+			"local_notes": "$9,000; 52 Weeks",
+			"tags": [
+				"Alchemy: Exotic Preparations"
+			],
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Alchemy"
+				},
+				"modifier": -8
+			},
+			"limit": 0,
+			"points": 2
+		},
+		{
 			"id": "qgW-yvw4agM3IotIv",
 			"name": "Reanimation",
 			"reference": "M217",
@@ -997,7 +1037,7 @@
 					"compare": "is",
 					"qualifier": "Alchemy"
 				},
-				"modifier": -1
+				"modifier": -3
 			},
 			"limit": 0,
 			"points": 2
@@ -1625,7 +1665,7 @@
 					"compare": "is",
 					"qualifier": "Alchemy"
 				},
-				"modifier": -1
+				"modifier": -2
 			},
 			"limit": 0,
 			"points": 2
