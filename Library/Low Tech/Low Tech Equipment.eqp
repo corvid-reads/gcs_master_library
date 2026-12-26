@@ -4830,7 +4830,7 @@
 			"id": "eRzi3bCTrIvOx66P7",
 			"description": "Book, as Clay Tablets",
 			"reference": "LTC1:34",
-			"local_notes": "1,200 tablets. 12 such sets equal a small collection",
+			"local_notes": "1,200 tablets",
 			"tech_level": "1",
 			"tags": [
 				"Information Technology"
@@ -4850,7 +4850,7 @@
 			"id": "efxVhDk5LqnxxpPco",
 			"description": "Book, as Scrolls",
 			"reference": "LTC1:34",
-			"local_notes": "24 scrolls. 12 such sets equal a small collection",
+			"local_notes": "24 scrolls",
 			"tech_level": "2",
 			"tags": [
 				"Information Technology"
@@ -6388,7 +6388,7 @@
 			"id": "eSesnSngHT8WorA9x",
 			"description": "Cassegrain Telescope",
 			"reference": "LTC1:23",
-			"local_notes": "250x magnification. Bulk -4",
+			"local_notes": "250x magnification",
 			"tech_level": "4",
 			"tags": [
 				"Astronomy",
@@ -14905,7 +14905,7 @@
 			"id": "e4NYN727U9nyD3Xj2",
 			"description": "Galilean Telescope",
 			"reference": "LTC1:22",
-			"local_notes": "32x magnification. -2 to Vision and skill rolls. Bulk -4",
+			"local_notes": "32x magnification. -2 to Vision and skill rolls",
 			"tech_level": "4",
 			"tags": [
 				"Astronomy",
@@ -19669,7 +19669,7 @@
 			"id": "eVhbyzrykEylTuWWL",
 			"description": "Keplerian Telescope",
 			"reference": "LTC1:23",
-			"local_notes": "125x magnification. -1 to Vision and skill rolls. Bulk -4",
+			"local_notes": "125x magnification. -1 to Vision and skill rolls",
 			"tech_level": "4",
 			"tags": [
 				"Astronomy",
@@ -28486,7 +28486,7 @@
 			"id": "eRoe2R-5oK9GUeFjW",
 			"description": "Newtonian Telescope",
 			"reference": "LTC1:23",
-			"local_notes": "40x magnification. -1 to Vision and skill rolls. Bulk -1",
+			"local_notes": "40x magnification. -1 to Vision and skill rolls",
 			"tech_level": "4",
 			"tags": [
 				"Astronomy",
@@ -28664,7 +28664,7 @@
 			"id": "evlfBlJwcSNhRR7CH",
 			"description": "Orrery",
 			"reference": "LTC1:22",
-			"local_notes": "Sun, moon, and the planets from Mercury to Saturn. Cranked by hand",
+			"local_notes": "Sun, moon, and the planets from Mercury to Saturn",
 			"tech_level": "2",
 			"tags": [
 				"Astronomy",
@@ -28685,7 +28685,7 @@
 			"id": "eSrX4YI6-wzJlqpNW",
 			"description": "Orrery, Simplified",
 			"reference": "LTC1:22",
-			"local_notes": "Sun, earth, and moon only. Cranked by hand",
+			"local_notes": "Sun, earth, and moon only",
 			"tech_level": "2",
 			"tags": [
 				"Astronomy",
@@ -28929,7 +28929,7 @@
 			"id": "e6jOK6R2zGT_Ol2ES",
 			"description": "Pascaline",
 			"reference": "LTC1:21",
-			"local_notes": "Only adds. Malf. 16",
+			"local_notes": "Only adds. Malf 16",
 			"tech_level": "4",
 			"tags": [
 				"Personal Gear"
@@ -37517,7 +37517,7 @@
 			"id": "e2p7cBfHpIhI16HK2",
 			"description": "Small Collection of Books",
 			"reference": "LTC1:33",
-			"local_notes": "For one skill or specialty. Research at -2 or worse, if the GM allows it",
+			"local_notes": "For one skill or specialty. Research at -2 or worse",
 			"tech_level": "4",
 			"tags": [
 				"Information Technology"
@@ -40218,7 +40218,7 @@
 			"id": "e4HJ4kmvpXGuggP3O",
 			"description": "Statue, Bronze, per cubic foot",
 			"reference": "LTC1:15",
-			"local_notes": "Hollow. A human body is about 2.5 cubic feet",
+			"local_notes": "Hollow",
 			"tech_level": "1",
 			"tags": [
 				"Luxuries"
@@ -40238,7 +40238,6 @@
 			"id": "eqaI7Em5DtLEnin_1",
 			"description": "Statue, Stone, per cubic foot",
 			"reference": "LTC1:15",
-			"local_notes": "A human body is about 2.5 cubic feet",
 			"tech_level": "1",
 			"tags": [
 				"Luxuries"
@@ -40258,7 +40257,6 @@
 			"id": "eDpY9wc5vJ9XWutFg",
 			"description": "Statue, Terracotta, per cubic foot",
 			"reference": "LTC1:15",
-			"local_notes": "A human body is about 2.5 cubic feet",
 			"tech_level": "1",
 			"tags": [
 				"Luxuries"
@@ -40278,7 +40276,6 @@
 			"id": "eZIouH4CiQ44V49Fc",
 			"description": "Statue, Wood, per cubic foot",
 			"reference": "LTC1:15",
-			"local_notes": "A human body is about 2.5 cubic feet",
 			"tech_level": "0",
 			"tags": [
 				"Luxuries"
@@ -40298,7 +40295,7 @@
 			"id": "esxcqmeBsmFqS7mQs",
 			"description": "Stepped Reckoner",
 			"reference": "LTC1:21",
-			"local_notes": "Adds and subtracts. Errs in carrying when used to multiply. Malf. 14",
+			"local_notes": "Adds and subtracts. Errs in carrying when used to multiply. Malf 14",
 			"tech_level": "4",
 			"tags": [
 				"Personal Gear"
@@ -41000,7 +40997,7 @@
 			"id": "eyw0zFdXuA0LHovEK",
 			"description": "Telescope Mount",
 			"reference": "LTC1:23",
-			"local_notes": "Holds the aim of a telescope. Needs a level surface",
+			"local_notes": "Holds the aim of a telescope",
 			"tech_level": "4",
 			"tags": [
 				"Astronomy",
