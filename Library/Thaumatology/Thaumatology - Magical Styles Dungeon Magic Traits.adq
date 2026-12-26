@@ -1,0 +1,104 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "t6zW_9Cj4Vzgg8ncw",
+			"name": "Better Power Items",
+			"reference": "MSDM18",
+			"local_notes": "Any item counts as worth 50% more as a power item; recharging it costs twice as much",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "taQRHo8yEjC5qRshQ",
+			"name": "Extra Option, Secret Material (Energy Orbs)",
+			"reference": "MSDM19,TMS24",
+			"local_notes": "Thaumaturgetics. Stores the energy of a Missile spell for the next spell, both cast at -3",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tXn1lTjhcBSK5TCTS",
+			"name": "Extra Option, Secret Material (Essential Fluid)",
+			"reference": "MSDM8,TMS24",
+			"local_notes": "Fluidism. Energy equal to the margin of a DX or Sleight of Hand roll",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tpbYWyPGE2nY2ys6g",
+			"name": "Extra Option, Secret Material (Psychic Patina)",
+			"reference": "MSDM23,TMS24",
+			"local_notes": "Way of Echoes. 1 free energy point for each 20 spent under stress",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tSCC08UzaXjXWlwyo",
+			"name": "Extra Option, Secret Material (The Bones)",
+			"reference": "MSDM15,TMS24",
+			"local_notes": "Underworld Lore. Bonus to cast one spell on one subject",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tJTO5iMMXnyf1HpZl",
+			"name": "Special Exercises (DR 1 with Tough Skin)",
+			"reference": "MSDM11,TMS31",
+			"local_notes": "Allows Damage Resistance 1 (Tough Skin)",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tfURqlA6WjoXtbTZg",
+			"name": "Special Exercises (Extra Life 1)",
+			"reference": "MSDM14,TMS31",
+			"local_notes": "Allows Extra Life 1",
+			"tags": [
+				"Magic Perk",
+				"Supernatural"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		}
+	]
+}

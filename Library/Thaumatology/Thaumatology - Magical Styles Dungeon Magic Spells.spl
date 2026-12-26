@@ -1,0 +1,2530 @@
+{
+	"file_type": "spell_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "pbUGvAJXyJEBP2lqq",
+			"name": "Body of Fluid",
+			"reference": "MSDM7,M24,M185",
+			"tags": [
+				"Air",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "Air 4, Water 5",
+			"maintenance_cost": "Air 1, Water 2",
+			"casting_time": "5 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "shape fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pN1tlkjZ-Bi9vxn3y",
+			"name": "Create Fluid",
+			"reference": "MSDM7,M23,M184",
+			"tags": [
+				"Air",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Air Area, Water Regular",
+			"casting_cost": "Air 1, Water 2/gal",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Air 5 sec, Water Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "purify fluid"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							},
+							{
+								"type": "spell_prereq",
+								"sub_type": "name",
+								"has": true,
+								"qualifier": {
+									"compare": "is",
+									"qualifier": "seek fluid"
+								},
+								"quantity": {
+									"compare": "at_least",
+									"qualifier": 1
+								}
+							}
+						]
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pcKgkWnNZwX1Qt910",
+			"name": "Earth to Fluid",
+			"reference": "MSDM7,M25,M52",
+			"tags": [
+				"Air",
+				"Earth",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Earth",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "Air 1/cu ft or 5/cu yd, Mud 1/cu yd, Water 2/cu yd",
+			"maintenance_cost": "-",
+			"casting_time": "Air 2 sec, Water 1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (air)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (earth)"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (water)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "create fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "ppYj_zJqrg2HxVVgT",
+			"name": "Fluid Jet",
+			"reference": "MSDM7,M24,M187",
+			"tags": [
+				"Air",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1-3",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "shape fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"weapons": [
+				{
+					"id": "w0pnG6E4Wz3UKNpuw",
+					"sv": 1,
+					"damage": {
+						"type": "kb/point",
+						"base": "2d"
+					},
+					"usage": "Air Jet",
+					"reach": "1-6",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						}
+					],
+					"calc": {
+						"damage": "2d kb/point"
+					}
+				},
+				{
+					"id": "wkxAEXgunRoLn6uF7",
+					"sv": 1,
+					"damage": {
+						"type": "cr/point",
+						"base": "1d"
+					},
+					"usage": "Water Jet",
+					"reach": "1-3",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d cr/point"
+					}
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "pHrb1TG_MM5x8zkio",
+			"name": "Fluid Vision",
+			"reference": "MSDM7,M24,M187",
+			"tags": [
+				"Air",
+				"Knowledge",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Knowledge",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Air Regular, Water Info",
+			"casting_cost": "Air 1/mile, Water 1/20 yd",
+			"maintenance_cost": "Air Half, Water Same",
+			"casting_time": "1 sec",
+			"duration": "Air 1 min, Water 30 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "shape fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pCxzPppwAAhvHA4La",
+			"name": "Purify Fluid",
+			"reference": "MSDM8,M23,M184",
+			"tags": [
+				"Air",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Air Area, Water Special",
+			"casting_cost": "Air 1, Water 1/gal",
+			"maintenance_cost": "-",
+			"casting_time": "Air 1 sec, Water 5-10 sec/gal",
+			"duration": "Air Instant, Water Permanent",
+			"points": 1
+		},
+		{
+			"id": "pfvJN4O1KO73qodb0",
+			"name": "Seek Fluid",
+			"reference": "MSDM8,M23,M184",
+			"tags": [
+				"Air",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Info",
+			"casting_cost": "Air 1, Water 2",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"points": 1
+		},
+		{
+			"id": "pMmJPdsExwdMkBHe9",
+			"name": "Shape Fluid",
+			"reference": "MSDM8,M24,M185",
+			"tags": [
+				"Air",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "Air 1-10, Water 1/20 gal",
+			"maintenance_cost": "Same",
+			"casting_time": "Air 1 sec, Water 2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "apportation"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "create fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pwaEOCwgaFZ5U1_Al",
+			"name": "Walk on Fluid",
+			"reference": "MSDM8,M25,M186",
+			"tags": [
+				"Air",
+				"Water"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Air",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "3",
+			"maintenance_cost": "2",
+			"casting_time": "Air 1 sec, Water 4 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "shape fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p_ZSLT2eEvIrRMh2L",
+			"name": "Dissipate",
+			"reference": "MSDM8",
+			"local_notes": "Fluidism",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "12",
+			"maintenance_cost": "-",
+			"casting_time": "2 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "body of fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "earth to fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Dissipate)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pi-_0YPot-X0rpWIF",
+			"name": "Flow",
+			"reference": "MSDM9",
+			"local_notes": "Fluidism",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Blocking",
+			"resist": "Special",
+			"casting_cost": "2",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "body of fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Flow)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pcq-yi8KB6ZqK7bu6",
+			"name": "Infiltrate",
+			"reference": "MSDM9",
+			"local_notes": "Fluidism. -1 per yard of thickness",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "3",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "body of fluid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Infiltrate)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "paqWdyHxh5wkw9bSJ",
+			"name": "Great Deflect Missile",
+			"reference": "MSDM13",
+			"local_notes": "Iron Magic. Base cost, minimum radius 2 yards",
+			"tags": [
+				"Movement",
+				"Protection & Warning"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Movement",
+				"Protection & Warning"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Blocking",
+			"casting_cost": "1",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "deflect missile"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Great Deflect Missile)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pZsHVQh0Ydz9OfL6b",
+			"name": "Mass Resist Acid",
+			"reference": "MSDM13,M190",
+			"local_notes": "Iron Magic. Minimum radius 2 yards",
+			"tags": [
+				"Protection & Warning",
+				"Water"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Protection & Warning",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2 or 6",
+			"maintenance_cost": "Half",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "resist acid"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Resist Acid)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pW4O2kd39Arzdya5v",
+			"name": "Mass Resist Cold",
+			"reference": "MSDM13,M74",
+			"local_notes": "Iron Magic. Minimum radius 2 yards. Cost doubles or triples for extremes",
+			"tags": [
+				"Fire"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Fire"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2",
+			"maintenance_cost": "Half",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "resist cold"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Resist Cold)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pu0at1QGJuzwSEvZT",
+			"name": "Mass Resist Fire",
+			"reference": "MSDM13,M74",
+			"local_notes": "Iron Magic. Minimum radius 2 yards. Cost doubles or triples for extremes",
+			"tags": [
+				"Fire"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Fire"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2",
+			"maintenance_cost": "Half",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "resist fire"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Resist Fire)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p2d4Gr9jrn13wnqUl",
+			"name": "Mass Resist Lightning",
+			"reference": "MSDM13,M196",
+			"local_notes": "Iron Magic. Minimum radius 2 yards",
+			"tags": [
+				"Air",
+				"Protection & Warning",
+				"Weather"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Air",
+				"Protection & Warning",
+				"Weather"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2",
+			"maintenance_cost": "1",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "resist lightning"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Resist Lightning)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pThiyzvfh3s3A8i-C",
+			"name": "Mass Resist Pressure",
+			"reference": "MSDM13,M169",
+			"local_notes": "Iron Magic. Minimum radius 2 yards. Costs for Pressure Support 1, 2 or 3; Vacuum Support as 2",
+			"tags": [
+				"Protection & Warning"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Protection & Warning"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2, 3 or 5",
+			"maintenance_cost": "1, 2 or 3",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "resist pressure"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Resist Pressure)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pl8OhZLbdlgzpEc9Z",
+			"name": "Mass Resist Sound",
+			"reference": "MSDM13,M173",
+			"local_notes": "Iron Magic. Minimum radius 2 yards",
+			"tags": [
+				"Protection & Warning",
+				"Sound"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Protection & Warning",
+				"Sound"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2",
+			"maintenance_cost": "1",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "resist sound"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Resist Sound)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pQPuKKlVkNcgh1L8O",
+			"name": "Mass Resist Water",
+			"reference": "MSDM13,M186",
+			"local_notes": "Iron Magic. Minimum radius 2 yards",
+			"tags": [
+				"Protection & Warning",
+				"Water"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Protection & Warning",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "2",
+			"maintenance_cost": "1",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "resist water"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Resist Water)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "puS3UPlN_s8v2sTkH",
+			"name": "Death",
+			"reference": "MSDM15",
+			"local_notes": "Underworld Lore",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "12",
+			"maintenance_cost": "-",
+			"casting_time": "3 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "choke"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "deathtouch"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Choke\", \"Curse\", \"Deathtouch\", \"Dehydrate\", \"Entombment\", \"Evisceration\", \"Frostbite\", \"Pestilence\", \"Rotting Death\", \"Steal Beauty\", \"Steal Skill\", \"Stop Healing\"].filter(name => entity.findSpells(name).length > 0).length < 6) ? \"Needs 6 Greater Curses\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Death)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p0dyisHyFyTic2kdu",
+			"name": "Grasping Doom",
+			"reference": "MSDM15",
+			"local_notes": "Underworld Lore",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "3",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "mass zombie"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Grasping Doom)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pAx_9bGGgLQ7-V3d6",
+			"name": "Soul Prison",
+			"reference": "MSDM16",
+			"local_notes": "Underworld Lore",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Will",
+			"casting_cost": "12",
+			"maintenance_cost": "-",
+			"casting_time": "3 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "banish"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "soul jar"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Animate Shadow\", \"Banish\", \"Divination: Dactylomancy\", \"Mass Zombie\", \"Pentagram\", \"Phase Other\", \"Possession\", \"Repel Spirits\", \"Soul Jar\", \"Summon Demon\", \"Summon Earth Elemental\", \"Zombie Summoning\"].filter(name => entity.findSpells(name).length > 0).length < 6) ? \"Needs 6 Greater Spirit Workings\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Soul Prison)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pY51u79fVYapbrvu5",
+			"name": "Blast Ball",
+			"reference": "MSDM19",
+			"local_notes": "Thaumaturgetics. Damage is divided by the distance in yards",
+			"tags": [
+				"Fire"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Fire"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missile",
+			"casting_cost": "2-2xMagery/sec",
+			"maintenance_cost": "-",
+			"casting_time": "1-3 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Ball of Lightning\", \"Breathe Fire\", \"Breathe Steam\", \"Burning Touch\", \"Continual Sunlight\", \"Explosive Fireball\", \"Explosive Lightning\", \"Fire Cloud\", \"Flaming Armor\", \"Flaming Missiles\", \"Flaming Weapon\", \"Lightning Armor\", \"Lightning Missiles\", \"Lightning Stare\", \"Lightning Weapon\", \"Lightning Whip\", \"Rain of Acid\", \"Rain of Fire\", \"Rive\", \"Shocking Touch\", \"Spark Cloud\", \"Spark Storm\", \"Spit Acid\", \"Wall of Lightning\"].filter(name => entity.findSpells(name).length > 0).length < 3) ? \"Needs 3 Major Directed Effects\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Blast Ball)"
+						}
+					}
+				]
+			},
+			"weapons": [
+				{
+					"id": "WiOkbgxCSVrVrQTTb",
+					"sv": 1,
+					"damage": {
+						"type": "burn ex/2 points",
+						"base": "1d"
+					},
+					"accuracy": "1",
+					"range": "25/50",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d burn ex/2 points"
+					}
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "pZ1V8UTvfr-WWDkmR",
+			"name": "Stroke of Lightning",
+			"reference": "MSDM19",
+			"local_notes": "Thaumaturgetics. Also attacks everyone behind the target, at -1 per die",
+			"tags": [
+				"Air",
+				"Weather"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Air",
+				"Weather"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Missile",
+			"casting_cost": "2-2xMagery/sec",
+			"maintenance_cost": "-",
+			"casting_time": "1-3 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Ball of Lightning\", \"Breathe Fire\", \"Breathe Steam\", \"Burning Touch\", \"Continual Sunlight\", \"Explosive Fireball\", \"Explosive Lightning\", \"Fire Cloud\", \"Flaming Armor\", \"Flaming Missiles\", \"Flaming Weapon\", \"Lightning Armor\", \"Lightning Missiles\", \"Lightning Stare\", \"Lightning Weapon\", \"Lightning Whip\", \"Rain of Acid\", \"Rain of Fire\", \"Rive\", \"Shocking Touch\", \"Spark Cloud\", \"Spark Storm\", \"Spit Acid\", \"Wall of Lightning\"].filter(name => entity.findSpells(name).length > 0).length < 3) ? \"Needs 3 Major Directed Effects\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Stroke of Lightning)"
+						}
+					}
+				]
+			},
+			"weapons": [
+				{
+					"id": "W9_o28_3fQV6SacMS",
+					"sv": 1,
+					"damage": {
+						"type": "burn/2 points",
+						"base": "1d"
+					},
+					"accuracy": "3",
+					"range": "50",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d burn/2 points"
+					}
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "pJzFBFKSYpNzhuy5D",
+			"name": "Transference Bolt",
+			"reference": "MSDM19",
+			"local_notes": "Thaumaturgetics. High skill doesn't reduce the cost",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Missile",
+			"casting_cost": "1-2xMagery/sec",
+			"maintenance_cost": "-",
+			"casting_time": "1-3 sec",
+			"duration": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Ball of Lightning\", \"Breathe Fire\", \"Breathe Steam\", \"Burning Touch\", \"Continual Sunlight\", \"Explosive Fireball\", \"Explosive Lightning\", \"Fire Cloud\", \"Flaming Armor\", \"Flaming Missiles\", \"Flaming Weapon\", \"Lightning Armor\", \"Lightning Missiles\", \"Lightning Stare\", \"Lightning Weapon\", \"Lightning Whip\", \"Rain of Acid\", \"Rain of Fire\", \"Rive\", \"Shocking Touch\", \"Spark Cloud\", \"Spark Storm\", \"Spit Acid\", \"Wall of Lightning\"].filter(name => entity.findSpells(name).length > 0).length < 3) ? \"Needs 3 Major Directed Effects\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Transference Bolt)"
+						}
+					}
+				]
+			},
+			"weapons": [
+				{
+					"id": "W9GdEDQroWRvrk6it",
+					"sv": 1,
+					"damage": {
+						"type": "Gives half the energy"
+					},
+					"accuracy": "3",
+					"range": "100",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						}
+					],
+					"calc": {
+						"damage": "Gives half the energy"
+					}
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "pYYCPyTyG0Hfjhl4A",
+			"name": "Disrupt",
+			"reference": "MSDM23",
+			"local_notes": "Way of Echoes. 1 yard of range per die",
+			"tags": [
+				"Sound"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Sound"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "2-6",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (sound)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "concussion"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "sound jet"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Disrupt)"
+						}
+					}
+				]
+			},
+			"weapons": [
+				{
+					"id": "wUSTi0pOQ4KrzNwr4",
+					"sv": 1,
+					"damage": {
+						"type": "cor/2 points",
+						"base": "1d"
+					},
+					"usage": "Jet",
+					"reach": "1-3",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d cor/2 points"
+					}
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "p9RcwRNDZ5AKSuThQ",
+			"name": "Mind-Whip",
+			"reference": "MSDM24",
+			"local_notes": "Way of Echoes. 1d HP of injury per energy point",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Will",
+			"casting_cost": "1-3",
+			"maintenance_cost": "-",
+			"casting_time": "2 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "telepathy"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "thunderclap"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mind-Whip)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pAGbYkhopZmjKT6Kw",
+			"name": "Pacify",
+			"reference": "MSDM24",
+			"local_notes": "Way of Echoes. Minimum radius 2 yards",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "2",
+			"maintenance_cost": "Same",
+			"casting_time": "2 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "persuasion"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "relieve madness"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Pacify)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pr3SAV47RgPzqXrZu",
+			"name": "Mana Vortex",
+			"reference": "MSDM27",
+			"local_notes": "Pentaclism. HP of injury equal to your Magery",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT+Magery or Will+Magery",
+			"casting_cost": "2",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "lend energy"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "sense danger"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "sense mana"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mana Vortex)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pb18srLoakLaFRtPp",
+			"name": "Mind over Matter",
+			"reference": "MSDM27",
+			"local_notes": "Pentaclism. Per replaces DX",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Special",
+			"casting_cost": "10",
+			"maintenance_cost": "Same",
+			"casting_time": "1 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "mage sight"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "starts_with",
+							"qualifier": "divination"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mind over Matter)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "ptZF284wEjoxESjs7",
+			"name": "Sovereign Countermagic",
+			"reference": "MSDM28",
+			"local_notes": "Pentaclism",
+			"tags": [
+				"Meta"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Meta"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Subject spell",
+			"casting_cost": "Half countered spell",
+			"maintenance_cost": "-",
+			"casting_time": "5 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (meta)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "analyze magic"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "dispel magic"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Sovereign Countermagic)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pH_J9IZGCnCCNNPc6",
+			"name": "Sovereign Ward",
+			"reference": "MSDM28",
+			"local_notes": "Pentaclism",
+			"tags": [
+				"Meta"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Meta"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Blocking",
+			"resist": "Subject spell",
+			"casting_cost": "3 or 4",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (meta)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "dispel magic"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "ward"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Sovereign Ward)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p1SGfug7YODnfb7bn",
+			"name": "Discord",
+			"reference": "MSDM31",
+			"local_notes": "The Mirrored Gaze",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "5",
+			"maintenance_cost": "-",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "emotion control"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "vexation"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Discord)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pLZtvqGOV80_tWJxv",
+			"name": "Mass Charm",
+			"reference": "MSDM31",
+			"local_notes": "The Mirrored Gaze. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "6",
+			"maintenance_cost": "2",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (mind control)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "charm"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Charm)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pO3YQFwgjDRZmwRvM",
+			"name": "Mass Hallucination",
+			"reference": "MSDM32",
+			"local_notes": "The Mirrored Gaze. Minimum radius 2 yards",
+			"tags": [
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "Will",
+			"casting_cost": "4",
+			"maintenance_cost": "1",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (mind control)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "hallucination"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Hallucination)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pwBJp0EfV5qKE3Dgb",
+			"name": "Mass Invisibility",
+			"reference": "MSDM32",
+			"local_notes": "The Mirrored Gaze. Minimum radius 2 yards",
+			"tags": [
+				"Light & Darkness"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Light & Darkness"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "4",
+			"maintenance_cost": "2",
+			"casting_time": "sec=cost",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (light & darkness)"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "invisibility"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "attribute_prereq",
+						"has": true,
+						"qualifier": {
+							"compare": "at_least",
+							"qualifier": 13
+						},
+						"which": "iq"
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Mass Invisibility)"
+						}
+					}
+				]
+			},
+			"points": 1
+		}
+	]
+}
