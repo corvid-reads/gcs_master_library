@@ -4830,6 +4830,7 @@
 			"id": "eRzi3bCTrIvOx66P7",
 			"description": "Book, as Clay Tablets",
 			"reference": "LTC1:34",
+			"reference_highlight": "For clay",
 			"local_notes": "1,200 tablets",
 			"tech_level": "1",
 			"tags": [
@@ -4850,6 +4851,7 @@
 			"id": "efxVhDk5LqnxxpPco",
 			"description": "Book, as Scrolls",
 			"reference": "LTC1:34",
+			"reference_highlight": "Scrolls take up",
 			"local_notes": "24 scrolls",
 			"tech_level": "2",
 			"tags": [
@@ -28685,6 +28687,7 @@
 			"id": "eSrX4YI6-wzJlqpNW",
 			"description": "Orrery, Simplified",
 			"reference": "LTC1:22",
+			"reference_highlight": "A simplified model",
 			"local_notes": "Sun, earth, and moon only",
 			"tech_level": "2",
 			"tags": [
@@ -37517,6 +37520,7 @@
 			"id": "e2p7cBfHpIhI16HK2",
 			"description": "Small Collection of Books",
 			"reference": "LTC1:33",
+			"reference_highlight": "Small Collection.",
 			"local_notes": "For one skill or specialty. Research at -2 or worse",
 			"tech_level": "4",
 			"tags": [
@@ -40218,6 +40222,7 @@
 			"id": "e4HJ4kmvpXGuggP3O",
 			"description": "Statue, Bronze, per cubic foot",
 			"reference": "LTC1:15",
+			"reference_highlight": "Bronze",
 			"local_notes": "Hollow",
 			"tech_level": "1",
 			"tags": [
@@ -40238,6 +40243,7 @@
 			"id": "eqaI7Em5DtLEnin_1",
 			"description": "Statue, Stone, per cubic foot",
 			"reference": "LTC1:15",
+			"reference_highlight": "Stone",
 			"tech_level": "1",
 			"tags": [
 				"Luxuries"
@@ -40257,6 +40263,7 @@
 			"id": "eDpY9wc5vJ9XWutFg",
 			"description": "Statue, Terracotta, per cubic foot",
 			"reference": "LTC1:15",
+			"reference_highlight": "Terracotta",
 			"tech_level": "1",
 			"tags": [
 				"Luxuries"
@@ -40276,6 +40283,7 @@
 			"id": "eZIouH4CiQ44V49Fc",
 			"description": "Statue, Wood, per cubic foot",
 			"reference": "LTC1:15",
+			"reference_highlight": "Wood",
 			"tech_level": "0",
 			"tags": [
 				"Luxuries"

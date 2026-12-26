@@ -53,6 +53,7 @@
 			"id": "fF891lq25pJH7E7Oy",
 			"name": "Hand-Copied",
 			"reference": "LTC1:33",
+			"reference_highlight": "HAND COPYING",
 			"local_notes": "Libraries of codices in an alphabetic or syllabic script",
 			"weight_type": "to_base_weight",
 			"cost": "x10",
@@ -62,6 +63,7 @@
 			"id": "fkD9R4cZkdgCh9vAW",
 			"name": "Hand-Copied",
 			"reference": "LTC1:33",
+			"reference_highlight": "HAND COPYING",
 			"local_notes": "Libraries of codices in a Chinese-style script",
 			"weight_type": "to_base_weight",
 			"cost": "x10",
@@ -71,6 +73,7 @@
 			"id": "fCk49ESEFab8pVRmv",
 			"name": "Higher Quality",
 			"reference": "LTC1:21",
+			"reference_highlight": "Mechanical Calculators (TL4)",
 			"local_notes": "Mechanical calculators; +1 to Malf",
 			"cost_type": "to_base_cost",
 			"cost": "+0.25 CF"
@@ -79,6 +82,7 @@
 			"id": "fvqWnrkXP76dUscTz",
 			"name": "Higher Quality",
 			"reference": "LTC1:21",
+			"reference_highlight": "Mechanical Calculators (TL4)",
 			"local_notes": "Mechanical calculators; +2 to Malf",
 			"cost_type": "to_base_cost",
 			"cost": "+1.25 CF"
