@@ -1,0 +1,171 @@
+{
+	"file_type": "spell_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "pmJa55fPVq628v1mb",
+			"name": "Annihilation",
+			"reference": "TMS36",
+			"local_notes": "The Onyx Path. Destroys a living being if 1d to 4d come to its HT and HP. Otherwise that much injury",
+			"tags": [
+				"Making & Breaking"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Making & Breaking"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "8-14",
+			"maintenance_cost": "-",
+			"casting_time": "3 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							},
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "contains",
+									"qualifier": "one college (making & breaking)"
+								}
+							}
+						]
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Ancient History\", \"Animate Shadow\", \"Banish\", \"Bind Spirit\", \"Entrap Spirit\", \"Gauntness\", \"Ghost Weapon\", \"Glimpse of Hell\", \"Golem\", \"Homunculus\", \"Malefice\", \"Mass Zombie\", \"Pentagram\", \"Permanent Possession\", \"Repel Spirits\", \"Rotting Death\", \"Ruin\", \"Soul Jar\", \"Steal Beauty\", \"Steal Skill\", \"Steal Youth\", \"Stop Healing\", \"Summon Demon\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 8) ? \"Needs 8 Fifth Circle spells\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Annihilation)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pb-LChzPgOigNTCs-",
+			"name": "Glimpse of Hell",
+			"reference": "TMS36",
+			"local_notes": "The Onyx Path. Fright Check at -5, without help from advantages or combat",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Will-2",
+			"casting_cost": "4",
+			"maintenance_cost": "-",
+			"casting_time": "2 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Affect Spirits\", \"Age\", \"Astral Vision\", \"Blight\", \"Cold\", \"Command Spirit\", \"Control Zombie\", \"Deathtouch\", \"Dehydrate\", \"Dry Spring\", \"Ethereal Body\", \"Evisceration\", \"Foul Water\", \"Gift of Letters\", \"History\", \"Icy Touch\", \"Nightmare\", \"Pestilence\", \"Possession\", \"Projection\", \"Skull-Spirit\", \"Slow Healing\", \"Soul Rider\", \"Steal Grace\", \"Steal Might\", \"Steal Vigor\", \"Steal Vitality\", \"Steal Wisdom\", \"Strike Barren\", \"Suspended Animation\", \"Turn Zombie\", \"Weaken Blood\", \"Wither Limb\", \"Wither Plant\", \"Zombie\", \"Zombie Summoning\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 8) ? \"Needs 8 Fourth Circle spells\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Glimpse of Hell)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "px-1lkGmi1zEz3YFS",
+			"name": "Rift to Hell",
+			"reference": "TMS36",
+			"local_notes": "The Onyx Path. The subject must stand on something solid. Remove Curse at the site undoes it",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "Will",
+			"casting_cost": "12",
+			"maintenance_cost": "-",
+			"casting_time": "3 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Ancient History\", \"Animate Shadow\", \"Banish\", \"Bind Spirit\", \"Entrap Spirit\", \"Gauntness\", \"Ghost Weapon\", \"Glimpse of Hell\", \"Golem\", \"Homunculus\", \"Malefice\", \"Mass Zombie\", \"Pentagram\", \"Permanent Possession\", \"Repel Spirits\", \"Rotting Death\", \"Ruin\", \"Soul Jar\", \"Steal Beauty\", \"Steal Skill\", \"Steal Youth\", \"Stop Healing\", \"Summon Demon\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 8) ? \"Needs 8 Fifth Circle spells\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Rift to Hell)"
+						}
+					}
+				]
+			},
+			"points": 1
+		}
+	]
+}
