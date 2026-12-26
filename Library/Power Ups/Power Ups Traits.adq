@@ -334,6 +334,7 @@
 			"reference": "PU2:20",
 			"local_notes": "@Details@",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Supernatural"
 			],
@@ -13253,6 +13254,7 @@
 			"name": "Skintight",
 			"reference": "PU2:14",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Physical"
 			],
@@ -13516,8 +13518,8 @@
 			"name": "Sea Legs",
 			"reference": "PU2:14",
 			"tags": [
-				"Mental",
-				"Perk"
+				"Perk",
+				"Physical"
 			],
 			"base_points": 1,
 			"calc": {
@@ -13662,8 +13664,8 @@
 			"name": "Robust (@Sense@)",
 			"reference": "PU2:14",
 			"tags": [
-				"Mental",
-				"Perk"
+				"Perk",
+				"Physical"
 			],
 			"base_points": 1,
 			"calc": {
@@ -13769,8 +13771,8 @@
 			"reference": "PU2:14",
 			"local_notes": "+3 to resist",
 			"tags": [
-				"Mental",
-				"Perk"
+				"Perk",
+				"Physical"
 			],
 			"base_points": 1,
 			"calc": {
@@ -14013,6 +14015,7 @@
 			"id": "tspKCD8drmd4YHsdt",
 			"name": "Pressure-Tolerant Lungs",
 			"reference": "PU2:11",
+			"local_notes": "@Thin or Dense@ atmospheres",
 			"tags": [
 				"Exotic",
 				"Perk",
@@ -14870,8 +14873,8 @@
 			"reference": "PU2:14",
 			"local_notes": "@Details@",
 			"tags": [
-				"Mental",
-				"Perk"
+				"Perk",
+				"Physical"
 			],
 			"base_points": 1,
 			"calc": {
@@ -15056,6 +15059,7 @@
 			"name": "Masked",
 			"reference": "PU2:14",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Physical"
 			],
@@ -15080,7 +15084,7 @@
 		},
 		{
 			"id": "tRw_RdzTPMnTD6fDU",
-			"name": "Magic School Familiarity (@School@)",
+			"name": "Magical School Familiarity (@School@)",
 			"reference": "PU2:19",
 			"tags": [
 				"Mental",
@@ -16063,6 +16067,7 @@
 			"name": "High-Heeled Heroine",
 			"reference": "PU2:14",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Physical"
 			],
@@ -16180,7 +16185,7 @@
 		},
 		{
 			"id": "t-YYkw6L0fR9t_Cse",
-			"name": "Hands Free (@Skill@)",
+			"name": "Hands-Free (@Skill@)",
 			"reference": "PU2:16",
 			"tags": [
 				"Mental",
@@ -17576,7 +17581,7 @@
 		},
 		{
 			"id": "tEJygppnvGO8X84Hc",
-			"name": "Cutting Edge Training (@Skill@)",
+			"name": "Cutting-Edge Training (@Skill@)",
 			"reference": "PU2:16",
 			"tags": [
 				"Mental",
@@ -17945,6 +17950,7 @@
 			"name": "Cloaked",
 			"reference": "PU2:14",
 			"tags": [
+				"Cinematic",
 				"Perk",
 				"Physical"
 			],
@@ -19856,11 +19862,10 @@
 		{
 			"id": "tme84Bzt4uiMhIwHp",
 			"name": "Accent (@Language@; @Region@)",
-			"reference": "PU2:5",
+			"reference": "PU2:12",
 			"tags": [
-				"Exotic",
-				"Perk",
-				"Physical"
+				"Mental",
+				"Perk"
 			],
 			"prereqs": {
 				"type": "prereq_list",
