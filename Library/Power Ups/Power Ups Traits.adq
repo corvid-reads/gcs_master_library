@@ -3066,6 +3066,8 @@
 						{
 							"id": "mhxt-oQmIJXtKEwpL",
 							"name": "Alternative Benefit",
+							"reference": "PU3:14",
+							"reference_highlight": "Seafarer",
 							"use_level_from_trait": true,
 							"features": [
 								{
@@ -4175,6 +4177,8 @@
 						{
 							"id": "miciCHQVZink3ponR",
 							"name": "Reaction Bonus",
+							"reference": "PU3:14",
+							"reference_highlight": "Parapsychologist",
 							"use_level_from_trait": true,
 							"features": [
 								{
@@ -6194,6 +6198,8 @@
 						{
 							"id": "mag8K4T0vbSeRE4nQ",
 							"name": "Resist seasickness",
+							"reference": "PU3:13",
+							"reference_highlight": "Mariner",
 							"use_level_from_trait": true,
 							"features": [
 								{
@@ -11154,6 +11160,8 @@
 						{
 							"id": "m9XW6u_kWwQNxZYkY",
 							"name": "Spacecraft Familiarity",
+							"reference": "PU3:7",
+							"reference_highlight": "Born Spacer",
 							"use_level_from_trait": true,
 							"features": [
 								{
@@ -11306,6 +11314,8 @@
 						{
 							"id": "mgdhzOKR01HD_P8k6",
 							"name": "Reaction Bonus",
+							"reference": "PU3:12",
+							"reference_highlight": "Born Soldier",
 							"use_level_from_trait": true,
 							"features": [
 								{
