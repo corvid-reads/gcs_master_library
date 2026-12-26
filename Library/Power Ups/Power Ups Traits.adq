@@ -16107,6 +16107,98 @@
 			}
 		},
 		{
+			"id": "temadLMboWiYOnRHg",
+			"name": "Internal Taste and Smell",
+			"reference": "PU8:9",
+			"tags": [
+				"Advantage",
+				"Exotic",
+				"Physical"
+			],
+			"modifiers": [
+				{
+					"id": "mBut1rR6CFkkYPJt9",
+					"name": "Certain Areas Only",
+					"reference": "PU8:9",
+					"cost_adj": "-50%",
+					"disabled": true
+				}
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tAEg7exxk9mEclhD6",
+			"name": "Internal Speech",
+			"reference": "PU8:9",
+			"tags": [
+				"Advantage",
+				"Exotic",
+				"Physical"
+			],
+			"modifiers": [
+				{
+					"id": "mCbnufO4oMU8mx0-H",
+					"name": "Certain Areas Only",
+					"reference": "PU8:9",
+					"cost_adj": "-50%",
+					"disabled": true
+				}
+			],
+			"base_points": 5,
+			"calc": {
+				"points": 5
+			}
+		},
+		{
+			"id": "tCF6jB2to_xcSonA7",
+			"name": "Internal Sight",
+			"reference": "PU8:9",
+			"tags": [
+				"Advantage",
+				"Exotic",
+				"Physical"
+			],
+			"modifiers": [
+				{
+					"id": "mY4Jf9tEvceAAXXVN",
+					"name": "Certain Areas Only",
+					"reference": "PU8:9",
+					"cost_adj": "-50%",
+					"disabled": true
+				}
+			],
+			"base_points": 10,
+			"calc": {
+				"points": 10
+			}
+		},
+		{
+			"id": "tv2krfFZjH5rTgCIX",
+			"name": "Internal Hearing",
+			"reference": "PU8:9",
+			"tags": [
+				"Advantage",
+				"Exotic",
+				"Physical"
+			],
+			"modifiers": [
+				{
+					"id": "mHBXLQ16oHQLXCz4b",
+					"name": "Certain Areas Only",
+					"reference": "PU8:9",
+					"cost_adj": "-50%",
+					"disabled": true
+				}
+			],
+			"base_points": 4,
+			"calc": {
+				"points": 4
+			}
+		},
+		{
 			"id": "tBeOmihMHD-fmjuBa",
 			"name": "Insensitive",
 			"reference": "PU6:19",

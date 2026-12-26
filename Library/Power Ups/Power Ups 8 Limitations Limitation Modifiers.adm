@@ -5,7 +5,7 @@
 		{
 			"id": "mEH-cALG6s6dhMqF7",
 			"name": "Active Defense",
-			"reference": "PU8:10",
+			"reference": "PU8:10,P112,B332",
 			"cost_adj": "-40%"
 		},
 		{
@@ -32,7 +32,7 @@
 		{
 			"id": "mZlDUysMUbS2swLt0",
 			"name": "All-Out",
-			"reference": "PU8:11",
+			"reference": "PU8:11,P110",
 			"cost_adj": "-25%"
 		},
 		{
@@ -82,22 +82,36 @@
 			"cost_adj": "-20%"
 		},
 		{
+			"id": "muRwh2S1sVb6XqOHl",
+			"name": "Only On Those Who Share a Language",
+			"reference": "PU8:5,P99",
+			"cost_adj": "-10%"
+		},
+		{
 			"id": "mOUfgUvpEjsmE4aM2",
 			"name": "Only While Moving (Step)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "m1WLcVvG7kjuLkiB6",
 			"name": "Only While Moving (Half Move)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mTlM0Z5YkdoZubKis",
 			"name": "Only While Moving (Full Move)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-30%"
+		},
+		{
+			"id": "m4iTNiAkIRKmK90Wp",
+			"name": "Only While Succumbing to @Disadvantage@",
+			"reference": "PU8:5",
+			"local_notes": "Level is the disadvantage's unmodified cost",
+			"cost_adj": "-1%",
+			"levels": 1
 		},
 		{
 			"id": "mZd0L6idJ1ArPStlw",
@@ -108,50 +122,50 @@
 		{
 			"id": "mmLxnVLGIXQvEhk5t",
 			"name": "Only With Assistants",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"local_notes": "1",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mZuNMhwvERceXFKb2",
 			"name": "Only With Assistants (1)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mAubRQ6-l3URfcO_9",
 			"name": "Only With Assistants (2)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mKyoSOqobXAUmxn5S",
 			"name": "Only With Assistants (@3-5@)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-15%"
 		},
 		{
 			"id": "m0_wF5isPK3QhymCv",
 			"name": "Only With Assistants (@6-10@)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mh2lguswY5sK9KbZD",
 			"name": "Only With Assistants (@11-20@)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-25%"
 		},
 		{
 			"id": "mQtkJ7Mcv9hvTmnUD",
 			"name": "Only With Assistants (@21-50@)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-30%"
 		},
 		{
 			"id": "mIEaWscrzCMueUuyv",
 			"name": "Only With Assistants (@51-100@)",
-			"reference": "PU8:5",
+			"reference": "PU8:5,P99",
 			"cost_adj": "-35%"
 		},
 		{
@@ -167,6 +181,104 @@
 			"cost_adj": "-5%"
 		},
 		{
+			"id": "MJKFiV4uJs5h4le3T",
+			"name": "Accessibility",
+			"reference": "PU8:4",
+			"children": [
+				{
+					"id": "mhDy_hIuW094H6ulq",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @94-100@% of cases",
+					"cost_adj": "+0%"
+				},
+				{
+					"id": "mWae7mmTHTAHt5FCs",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @82-93@% of cases",
+					"cost_adj": "-5%"
+				},
+				{
+					"id": "mFlWqK-NfBhr-zkio",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @69-81@% of cases",
+					"cost_adj": "-10%"
+				},
+				{
+					"id": "mifA-w3McUC6QRiWj",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @57-68@% of cases",
+					"cost_adj": "-15%"
+				},
+				{
+					"id": "mXKndbHKhNAAtvsiV",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @44-56@% of cases",
+					"cost_adj": "-20%"
+				},
+				{
+					"id": "m5E9l5HCXrLo-99XS",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @32-43@% of cases",
+					"cost_adj": "-25%"
+				},
+				{
+					"id": "m3gKtst8ROTDyWljD",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @19-31@% of cases",
+					"cost_adj": "-30%"
+				},
+				{
+					"id": "mnUlq7aHaMxbBEu8e",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @7-18@% of cases",
+					"cost_adj": "-35%"
+				},
+				{
+					"id": "m-3WyUAYkSDVXjo0k",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:4,P99",
+					"local_notes": "Works in @1-6@% of cases",
+					"cost_adj": "-40%"
+				},
+				{
+					"id": "moJ5NtBGQNfwAFEq-",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:5",
+					"local_notes": "Works on 1 person in 10,000",
+					"cost_adj": "-50%"
+				},
+				{
+					"id": "m_bKDPsoUI0qZ_yIW",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:5",
+					"local_notes": "Works on 1 person in 1 million",
+					"cost_adj": "-60%"
+				},
+				{
+					"id": "m_bmM3aR1EZAEbH_Z",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:5",
+					"local_notes": "Works on 1 person in 100 million",
+					"cost_adj": "-70%"
+				},
+				{
+					"id": "meDrseCznHUKTi7N9",
+					"name": "Accessibility (@Condition@)",
+					"reference": "PU8:5",
+					"local_notes": "Works on 1 person only",
+					"cost_adj": "-80%"
+				}
+			]
+		},
+		{
 			"id": "mnFzkqyq1xQVzv2co",
 			"name": "All-Out, Concentrate",
 			"reference": "PU8:11",
@@ -175,7 +287,7 @@
 		{
 			"id": "mFbzrBojzqN3Mhgkk",
 			"name": "Aspected (@Aspect@)",
-			"reference": "PU8:11",
+			"reference": "PU8:11,P110",
 			"cost_adj": "-20%"
 		},
 		{
@@ -195,14 +307,14 @@
 		{
 			"id": "mnTGDcDeyCRahX5sZ",
 			"name": "Backlash (@Attribute Penalty, Incapacitation, Irritant, Stunning@)",
-			"reference": "PU8:11",
+			"reference": "PU8:11,P104",
 			"cost_adj": "-1%",
 			"levels": 1
 		},
 		{
 			"id": "m-Y3Pra_b3fqkekCA",
 			"name": "Backlash, Resistable (@Attribute Penalty, Incapacitation, Irritant, Stunning@)",
-			"reference": "PU8:11",
+			"reference": "PU8:11,P104",
 			"local_notes": "Half value of Unresistable",
 			"cost_adj": "-1%",
 			"levels": 1
@@ -210,7 +322,7 @@
 		{
 			"id": "mxRNBA06vtsaQacuQ",
 			"name": "Blockable",
-			"reference": "PU8:12",
+			"reference": "PU8:12,P110",
 			"cost_adj": "-5%"
 		},
 		{
@@ -222,13 +334,13 @@
 		{
 			"id": "mxiH3sY9nwTToGPM4",
 			"name": "Blockable or Parryable",
-			"reference": "PU8:12",
+			"reference": "PU8:12,P110",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "m5CF9H8ppS9OICrmV",
 			"name": "Blood Agent, Reversed",
-			"reference": "PU8:12",
+			"reference": "PU8:12,P100",
 			"cost_adj": "-40%"
 		},
 		{
@@ -302,9 +414,31 @@
 			"cost_adj": "-10%"
 		},
 		{
+			"id": "m6yxTC4ufTpbpKZd7",
+			"name": "Corrupting",
+			"reference": "PU8:12",
+			"local_notes": "1 point of Corruption per point saved",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m-b1vgrSRYq8YinW3",
+			"name": "Corrupting",
+			"reference": "PU8:12",
+			"local_notes": "For a disadvantage with a self-control roll",
+			"cost_adj": "+20%"
+		},
+		{
+			"id": "mJNb2-roMcR3clw8W",
+			"name": "Costs Fatigue, Variable",
+			"reference": "PU8:12,P101",
+			"local_notes": "Level is the average FP cost",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
 			"id": "mnudwff5LgzhS30-m",
 			"name": "Costs Hit Points",
-			"reference": "PU8:12",
+			"reference": "PU8:12,P110,B330",
 			"local_notes": "Per use",
 			"cost_adj": "-10%",
 			"levels": 1
@@ -312,9 +446,25 @@
 		{
 			"id": "m4s5Q2g6Sf9G_F8fD",
 			"name": "Costs Hit Points",
-			"reference": "PU8:12",
+			"reference": "PU8:12,P110,B330",
 			"local_notes": "Per second",
 			"cost_adj": "-20%",
+			"levels": 1
+		},
+		{
+			"id": "mJ2BoxErB9B1cJa0s",
+			"name": "Costs Hit Points",
+			"reference": "PU8:12,P110,B330",
+			"local_notes": "Per FP cost converted to HP",
+			"cost_adj": "-5%",
+			"levels": 1
+		},
+		{
+			"id": "mDvsNsIhjg7wnXhui",
+			"name": "Costs Hit Points",
+			"reference": "PU8:12,P110,B330",
+			"local_notes": "Per FP cost converted to HP, per second",
+			"cost_adj": "-10%",
 			"levels": 1
 		},
 		{
@@ -327,49 +477,49 @@
 		{
 			"id": "m5n0KWqrFe3Ub88yk",
 			"name": "Environmental (@Very Common Environment@)",
-			"reference": "PU8:13",
+			"reference": "PU8:13,P110",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mbmvwM5osY6fSWLNx",
 			"name": "Environmental (@Common Environment@)",
-			"reference": "PU8:13",
+			"reference": "PU8:13,P110",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mnjBfAodxigPec8Ko",
 			"name": "Environmental (@Occasional Environment@)",
-			"reference": "PU8:13",
+			"reference": "PU8:13,P110",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mRy4sDW9-uIX_aGyF",
 			"name": "Environmental (@Rare Environment@)",
-			"reference": "PU8:13",
+			"reference": "PU8:13,P110",
 			"cost_adj": "-40%"
 		},
 		{
 			"id": "mCK5Bax3nloBUQy1w",
 			"name": "Environmental (@Very Rare Environment@)",
-			"reference": "PU8:13",
+			"reference": "PU8:13,P110",
 			"cost_adj": "-80%"
 		},
 		{
 			"id": "m7RA_mNIiJuITRPBQ",
 			"name": "Fickle",
-			"reference": "PU8:13",
+			"reference": "PU8:13,P110",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "majAFFfD8GSvtWluL",
 			"name": "Requires Reaction Roll",
-			"reference": "PU8:13",
+			"reference": "PU8:13,P111",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "m3qfwNcno7sAbbxzV",
 			"name": "Glamour (@Will, Per, or IQ@)",
-			"reference": "PU8:13",
+			"reference": "PU8:13,P111",
 			"local_notes": "Resistance roll is <script>self.attachedTo ? formatNum(self.level-6, false, true) : \"-5 plus 1 per extra level of Glamour\"</script>",
 			"cost_adj": "-5%",
 			"levels": 1,
@@ -441,7 +591,7 @@
 		{
 			"id": "mTOw6l8X82bNeaAdr",
 			"name": "Hard to Use",
-			"reference": "PU8:14",
+			"reference": "PU8:14,P107,B331",
 			"local_notes": "-3 per Level",
 			"cost_adj": "-5%",
 			"levels": 1
@@ -469,7 +619,7 @@
 		},
 		{
 			"id": "m3VNHW__ZYYDI9trl",
-			"name": "Preparation Required",
+			"name": "Immediate Preparation Required",
 			"reference": "PU8:14",
 			"local_notes": "10 minutes",
 			"cost_adj": "-45%"
@@ -490,152 +640,206 @@
 		{
 			"id": "mQ8NOHW16Wdwoz_9q",
 			"name": "Insubstantial Only",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111",
 			"cost_adj": "-30%"
 		},
 		{
 			"id": "maIZx0aEr4uGE_gwP",
 			"name": "Magnetic",
-			"reference": "PU8:18",
+			"reference": "PU8:18,P112",
 			"cost_adj": "-50%"
 		},
 		{
 			"id": "mHy-3CgromCptMjrM",
 			"name": "Maximum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Less than 30 seconds",
 			"cost_adj": "-75%"
 		},
 		{
 			"id": "mOGuFtgAriP7_h888",
 			"name": "Maximum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Up to 1 minute",
 			"cost_adj": "-65%"
 		},
 		{
 			"id": "mu6BoGxC1mwZWkT-N",
 			"name": "Maximum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Up to 10 Minutes",
 			"cost_adj": "-50%"
 		},
 		{
 			"id": "mxMC27dST2ZqVOlAW",
 			"name": "Maximum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Up to 30 Minutes",
 			"cost_adj": "-25%"
 		},
 		{
 			"id": "mlssdDPfVx58QPMxY",
 			"name": "Maximum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Up to 1 Hour",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mtyfEb74kxeAafbZe",
 			"name": "Maximum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Up to 12 hours",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mspZaW86ZBdyPQfrG",
 			"name": "Maximum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "1 Night",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "m4lV0-igOVDn7yvHm",
 			"name": "Maximum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Greater than 12 Hours"
 		},
 		{
 			"id": "muBnkNxgVZJQf_58p",
 			"name": "Minimum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Less than 1 hour",
-			"cost_adj": "-5%"
+			"cost_adj": "+0%"
 		},
 		{
 			"id": "moem3CAw5nYSlxOso",
 			"name": "Minimum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Up to 8 Hours",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mcsYtFkZOEybrE1Bj",
 			"name": "Minimum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Up to @12 Hours or 1 Night@",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mM3nCo9fXWB5o3P4I",
 			"name": "Minimum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Up to 24 Hours",
 			"cost_adj": "-15%"
 		},
 		{
 			"id": "mzepBagJicsYbGD3h",
 			"name": "Minimum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Less than 1 week",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mGAu2Fxe0by7jEQlf",
 			"name": "Minimum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Less than 1 month",
 			"cost_adj": "-25%"
 		},
 		{
 			"id": "m2xJYjzkCYcPshEQ8",
 			"name": "Minimum Duration",
-			"reference": "PU8:15",
+			"reference": "PU8:15,P111,B331",
 			"local_notes": "Greater than 1 Month",
 			"cost_adj": "-30%"
 		},
 		{
 			"id": "mcSOaT0uh40HoOZYi",
 			"name": "Minimum Range",
-			"reference": "PU8:16",
+			"reference": "PU8:16,P111",
 			"local_notes": "@5% of Maximum Range@",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mKRfkQVGzJrVNlcfj",
 			"name": "Minimum Range",
-			"reference": "PU8:16",
+			"reference": "PU8:16,P111",
 			"local_notes": "@1% of Maximum Range@",
 			"cost_adj": "-5%"
 		},
 		{
+			"id": "madDO_kEiQure13HE",
+			"name": "Mitigator (Horde Intelligence)",
+			"reference": "PU8:6",
+			"local_notes": "For a racial IQ penalty",
+			"cost_adj": "-60%"
+		},
+		{
 			"id": "moQUGI51PHt4DU_Jm",
 			"name": "Missing Damage Effect",
-			"reference": "PU8:16",
+			"reference": "PU8:16,P102",
 			"local_notes": "@Absence of an effect that damages the target’s HP, FP, or DR@",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mn-5NzuT-yR1UgSUu",
 			"name": "Missing Damage Effect",
-			"reference": "PU8:16",
+			"reference": "PU8:16,P102",
 			"local_notes": "@Absence of Non-Damaging Effect@",
 			"cost_adj": "-10%"
+		},
+		{
+			"id": "mYV6aI3QB8JH__aJn",
+			"name": "No DR Reduction",
+			"reference": "PU8:16,P102",
+			"cost_adj": "-20%"
 		},
 		{
 			"id": "mcbmvT79gLeM7RAq1",
 			"name": "Only When Berserk",
 			"reference": "PU8:16",
 			"cost_adj": "-20%"
+		},
+		{
+			"id": "M18vrFEKotXay4p8A",
+			"name": "Other Ways to Save",
+			"reference": "PU8:7",
+			"children": [
+				{
+					"id": "ms2yn1tISe0ROY-ZN",
+					"name": "Character Point-Powered",
+					"reference": "PU8:9,PU5:13",
+					"local_notes": "Each use costs character points",
+					"cost_adj": "x0.2"
+				},
+				{
+					"id": "mVMWvB5nsWa2a0koG",
+					"name": "Duplicated Advantage",
+					"reference": "PU8:8,P12",
+					"local_notes": "Another copy of an advantage you have, as a backup",
+					"cost_adj": "x0.2"
+				},
+				{
+					"id": "mhheLlfIOcSgNVfL2",
+					"name": "Internal",
+					"reference": "PU8:9",
+					"local_notes": "Arm, striker, sense, or weapon inside your body",
+					"cost_adj": "x0.2"
+				},
+				{
+					"id": "mL2sTK8dcxBuc2V4O",
+					"name": "Internal, Certain Areas Only",
+					"reference": "PU8:9",
+					"cost_adj": "-50%"
+				},
+				{
+					"id": "mw5eY5pLNleCmngiV",
+					"name": "Potential Advantage",
+					"reference": "PU8:8,B33",
+					"local_notes": "The other half is due when it matures",
+					"cost_adj": "x0.5"
+				}
+			]
 		},
 		{
 			"id": "m26jZ7QYbzCFSspyl",
@@ -675,49 +879,49 @@
 		{
 			"id": "m7D-A0163gadirnHW",
 			"name": "Reduced Duration, 1/2",
-			"reference": "PU8:16",
+			"reference": "PU8:16,B332",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "m2_9ypFFSAkLofiqu",
 			"name": "Reduced Duration, 1/3",
-			"reference": "PU8:16",
+			"reference": "PU8:16,B332",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "m8tZGgent3oDdTcR_",
 			"name": "Reduced Duration, 1/6",
-			"reference": "PU8:16",
+			"reference": "PU8:16,B332",
 			"cost_adj": "-15%"
 		},
 		{
 			"id": "mDEG2Gh4Gk-lOY6cu",
 			"name": "Reduced Duration, 1/10",
-			"reference": "PU8:16",
+			"reference": "PU8:16,B332",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mbS3_7my2YmZ5l_wt",
 			"name": "Reduced Duration, 1/20",
-			"reference": "PU8:16",
+			"reference": "PU8:16,B332",
 			"cost_adj": "-25%"
 		},
 		{
 			"id": "mNDHvRneNikU9g0hR",
 			"name": "Reduced Duration, 1/30",
-			"reference": "PU8:16",
+			"reference": "PU8:16,B332",
 			"cost_adj": "-30%"
 		},
 		{
 			"id": "mxCEyKWRRqmpZo-AN",
 			"name": "Reduced Duration, 1/60",
-			"reference": "PU8:16",
+			"reference": "PU8:16,B332",
 			"cost_adj": "-35%"
 		},
 		{
 			"id": "m1Y2JWMD-7lXGyjpV",
 			"name": "Required Disadvantage",
-			"reference": "PU8:16",
+			"reference": "PU8:16,P104",
 			"local_notes": "@Disadvantage, -1% Level per Point@",
 			"cost_adj": "-1%",
 			"levels": 1
@@ -725,37 +929,64 @@
 		{
 			"id": "mCD27yfxzVhAdITOD",
 			"name": "Requires (@Attribute DX, IQ, or HT@) Roll",
-			"reference": "PU8:17",
+			"reference": "PU8:17,P112,B332",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mhaunrWdtDMygGgSt",
 			"name": "Requires (@Attribute Will or Per@) Roll",
-			"reference": "PU8:17",
+			"reference": "PU8:17,P112,B332",
 			"cost_adj": "-5%"
+		},
+		{
+			"id": "moHWr9IbStPWEsU4M",
+			"name": "Requires (@Attribute DX, IQ, or HT@ vs. @Target Attribute@) Roll",
+			"reference": "PU8:17,B332",
+			"local_notes": "Quick Contest",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "mh7lzgKi62A4VYxE0",
+			"name": "Requires (@Attribute Will or Per@ vs. @Target Attribute@) Roll",
+			"reference": "PU8:17,B332",
+			"local_notes": "Quick Contest",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mKPnpC8uFkln5aUXe",
+			"name": "Requires (@Attribute@ vs. @Target Attribute@) Roll",
+			"reference": "PU8:17,B332",
+			"local_notes": "Quick Contest in place of the usual attribute roll",
+			"cost_adj": "-10%"
 		},
 		{
 			"id": "mTiRWiS2RaGhWEfV9",
 			"name": "Requires Skill Roll (@Skill@)",
-			"reference": "PU8:17",
+			"reference": "PU8:17,B332",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mcXt_Iwi0jANXo9f3",
 			"name": "Requires Skill Roll (@Easy Skill@)",
-			"reference": "PU8:17",
+			"reference": "PU8:17,B332",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mfvi17v4R9_2_YogH",
+			"name": "Requires Skill Roll (@Will or Per-Based Skill@)",
+			"reference": "PU8:17,B332",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mAR9GrRtuvyth1b8u",
 			"name": "Requires Concentrate",
-			"reference": "PU8:17",
+			"reference": "PU8:17,P112",
 			"cost_adj": "-15%"
 		},
 		{
 			"id": "myBuz2vmwywy1qhK_",
 			"name": "Requires Ready",
-			"reference": "PU8:17",
+			"reference": "PU8:17,P112",
 			"cost_adj": "-10%"
 		},
 		{
@@ -788,29 +1019,30 @@
 		{
 			"id": "muHB2vJ7UZMD4VoFO",
 			"name": "Sense Based, Reversed",
-			"reference": "PU8:17",
+			"reference": "PU8:17,P105",
 			"local_notes": "(@1 Sense@)",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mtx686vl9JkIeu7KO",
 			"name": "Sense Based, Reversed",
-			"reference": "PU8:17",
+			"reference": "PU8:17,P105",
 			"local_notes": "(@2 Senses@)",
 			"cost_adj": "-15%"
 		},
 		{
 			"id": "myn4nZehRoMvm0NtL",
 			"name": "Sense Based, Reversed",
-			"reference": "PU8:17",
+			"reference": "PU8:17,P105",
 			"local_notes": "(@3 Sense@)",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mJtRU2g7yqEQ4vLaj",
 			"name": "Short-Range",
-			"reference": "PU8:18",
-			"cost_adj": "-10%"
+			"reference": "PU8:18,P112",
+			"cost_adj": "-10%",
+			"levels": 1
 		},
 		{
 			"id": "m9IMB9yjdZZpOraDK",
@@ -821,64 +1053,176 @@
 		{
 			"id": "mcPwBPKXXPw0pvx1o",
 			"name": "Specific (@Common Material@)",
-			"reference": "PU8:18",
+			"reference": "PU8:18,P112",
 			"cost_adj": "-40%"
 		},
 		{
 			"id": "mGuZWJ11KfTPDWYsj",
 			"name": "Specific (@Uncommon Material@)",
-			"reference": "PU8:18",
+			"reference": "PU8:18,P112",
 			"cost_adj": "-60%"
 		},
 		{
 			"id": "mtXe5gZpBM5DSxrmh",
 			"name": "Specific (@Absurd Material@)",
-			"reference": "PU8:18",
+			"reference": "PU8:18,P112",
 			"cost_adj": "-80%"
+		},
+		{
+			"id": "mmVfPOs9fipCVP50t",
+			"name": "Substantial Only",
+			"reference": "PU8:18",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mpjb8DjCTULfPh1Dg",
+			"name": "Temporary Disadvantage, Shutdown (@Disadvantage@)",
+			"reference": "PU8:18,P106",
+			"local_notes": "1 point per level",
+			"cost_adj": "-1%",
+			"levels": 1
 		},
 		{
 			"id": "mzIJEY41h2ayyE4kc",
 			"name": "Terminal Condition (@Condition@)",
-			"reference": "PU8:18",
+			"reference": "PU8:18,P112",
 			"local_notes": "Requires Research",
 			"cost_adj": "-5%"
 		},
 		{
+			"id": "mnj2e4C5GXaxQFb8x",
+			"name": "Terminal Condition (@Condition@)",
+			"reference": "PU8:18,P112",
+			"local_notes": "Requires Research, difficult to arrange",
+			"cost_adj": "+0%"
+		},
+		{
 			"id": "mZNOPc-7ff3bpXteP",
 			"name": "Terminal Condition (@Condition@)",
-			"reference": "PU8:18",
+			"reference": "PU8:18,P112",
 			"local_notes": "Requires Skill Roll",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "m2ZAplsZX6tvbji5I",
+			"name": "Terminal Condition (@Condition@)",
+			"reference": "PU8:18,P112",
+			"local_notes": "Requires Skill Roll, difficult to arrange",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mSLw0DRyhBDgali-g",
+			"name": "Terminal Condition (@Condition@)",
+			"reference": "PU8:18,P112",
+			"local_notes": "Common Knowledge, difficult to arrange",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mg4zKVF1HbQBg6BtG",
 			"name": "Terminal Condition (@Condition@)",
-			"reference": "PU8:18",
+			"reference": "PU8:18,P112",
 			"local_notes": "Common Knowlege",
 			"cost_adj": "-20%"
 		},
 		{
+			"id": "m5bYYk-ZBxEnkkM_Q",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "10 minutes, @very common trigger@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mi9UrvvAxgTLTCC30",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "10 minutes, @common trigger@",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mOp5Wk5jEUXx8Q4G3",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "10 minutes, @occasional trigger@",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "mpGO8OU1B5phQzjrB",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "10 minutes, @rare trigger@",
+			"cost_adj": "-20%"
+		},
+		{
+			"id": "m7qXwOKZ8e1wHzkDg",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "1 hour, @common trigger@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mZ3ehw-VxLkzA5oSY",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "1 hour, @occasional trigger@",
+			"cost_adj": "-5%"
+		},
+		{
+			"id": "mfR24inwv1fseqWGn",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "1 hour, @rare trigger@",
+			"cost_adj": "-10%"
+		},
+		{
+			"id": "mQCUyVwbA4T_Ie1rj",
+			"name": "Trigger, Extended",
+			"reference": "PU8:18",
+			"local_notes": "8 hours, @rare trigger@",
+			"cost_adj": "-5%"
+		},
+		{
 			"id": "mx5IZjxSbLWQpRhqk",
 			"name": "Uncontrollable Trigger (@Rare@)",
-			"reference": "PU8:19"
+			"reference": "PU8:19,P106"
 		},
 		{
 			"id": "mQ9agf_L8QXPpeHHM",
 			"name": "Uncontrollable Trigger (@Occasional@)",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P106",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "m3PL6BD-UvkjYhFba",
 			"name": "Uncontrollable Trigger (@Common@)",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P106",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mELHk8XIE7JtSyHjF",
 			"name": "Uncontrollable Trigger (@Very Common@)",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P106",
 			"cost_adj": "-15%"
+		},
+		{
+			"id": "mFmyju9Nhfzc8dafy",
+			"name": "Uncontrollable Trigger (@Occasional@)",
+			"reference": "PU8:19,P107",
+			"local_notes": "Harmful or destructive",
+			"cost_adj": "-15%"
+		},
+		{
+			"id": "m_GPuCRa0k30C7s56",
+			"name": "Uncontrollable Trigger (@Common@)",
+			"reference": "PU8:19,P107",
+			"local_notes": "Harmful or destructive",
+			"cost_adj": "-30%"
+		},
+		{
+			"id": "mu5vsddBAQSTkTP--",
+			"name": "Uncontrollable Trigger (@Very Common@)",
+			"reference": "PU8:19,P107",
+			"local_notes": "Harmful or destructive",
+			"cost_adj": "-45%"
 		},
 		{
 			"id": "ma-ZXeGiuAjy0CZtp",
@@ -889,41 +1233,41 @@
 		{
 			"id": "mzQbNN4xTeBsJHkMs",
 			"name": "Usually On",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P100",
 			"local_notes": "Cosmetic/Social",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mTsGsr_dFWMizLCoH",
 			"name": "Usually On",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P100",
 			"local_notes": "Physically Inconvenient",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mViDFI6d9ei0psh7g",
 			"name": "Usually On",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P100",
 			"local_notes": "Dangerous",
 			"cost_adj": "-30%"
 		},
 		{
 			"id": "mpe-TBvspNXuyVA3V",
 			"name": "Usually On",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P100",
 			"local_notes": "Crippling",
 			"cost_adj": "-40%"
 		},
 		{
 			"id": "mXLmAYS2DNM53cSM5",
 			"name": "Visible",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P112",
 			"cost_adj": "-10%"
 		},
 		{
 			"id": "mnoT9U3D13wxCQAOF",
 			"name": "Visible",
-			"reference": "PU8:19",
+			"reference": "PU8:19,P112",
 			"local_notes": "Usually Invisible Attack",
 			"cost_adj": "-20%"
 		},
@@ -938,6 +1282,14 @@
 			"name": "Weaponized, DR Affects",
 			"reference": "PU8:19",
 			"cost_adj": "-80%"
+		},
+		{
+			"id": "mJGk3kTY01edQoayF",
+			"name": "Weaponized, Penalty to Resist",
+			"reference": "PU8:19",
+			"local_notes": "-1 per level, up to -5",
+			"cost_adj": "+10%",
+			"levels": 1
 		}
 	]
 }
