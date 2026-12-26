@@ -821,6 +821,7 @@
 								"Psionics"
 							],
 							"points_per_level": 5,
+							"max_levels": "10",
 							"features": [
 								{
 									"type": "conditional_modifier",
@@ -1120,6 +1121,7 @@
 							],
 							"base_points": 11,
 							"points_per_level": 5,
+							"max_levels": "2",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -1695,6 +1697,7 @@
 							],
 							"base_points": 30,
 							"points_per_level": 2,
+							"max_levels": "8",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -2964,6 +2967,7 @@
 									],
 									"base_points": 4,
 									"points_per_level": 4,
+									"max_levels": "2",
 									"can_level": true,
 									"levels": 1,
 									"calc": {
@@ -3787,6 +3791,7 @@
 									],
 									"base_points": 13,
 									"points_per_level": 5,
+									"max_levels": "13",
 									"can_level": true,
 									"levels": 1,
 									"calc": {
@@ -4658,6 +4663,7 @@
 							],
 							"base_points": -10,
 							"points_per_level": 25,
+							"max_levels": "2",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -4885,6 +4891,7 @@
 							],
 							"base_points": 11,
 							"points_per_level": 4,
+							"max_levels": "2",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -4919,6 +4926,7 @@
 							],
 							"base_points": 6,
 							"points_per_level": 4,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -4997,6 +5005,7 @@
 							],
 							"base_points": 20,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -5297,6 +5306,7 @@
 								"Psionics"
 							],
 							"points_per_level": 12,
+							"max_levels": "4",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -5536,6 +5546,7 @@
 							],
 							"base_points": 13,
 							"points_per_level": 2,
+							"max_levels": "8",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6382,6 +6393,7 @@
 							],
 							"base_points": 22,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6447,6 +6459,7 @@
 							],
 							"base_points": 22,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6467,6 +6480,7 @@
 							],
 							"base_points": 22,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6487,6 +6501,7 @@
 							],
 							"base_points": 22,
 							"points_per_level": 2,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -6981,6 +6996,7 @@
 							],
 							"base_points": 45,
 							"points_per_level": 10,
+							"max_levels": "9",
 							"can_level": true,
 							"levels": 1,
 							"calc": {
@@ -9245,6 +9261,7 @@
 									],
 									"base_points": 15,
 									"points_per_level": 15,
+									"max_levels": "5",
 									"can_level": true,
 									"levels": 1,
 									"calc": {
