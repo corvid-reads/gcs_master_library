@@ -12837,7 +12837,6 @@
 					"id": "mKZ1UP_ktI_7yVh9l",
 					"name": "Infiltration",
 					"reference": "P53",
-					"local_notes": "Diffuse only",
 					"cost_adj": "+40%",
 					"disabled": true
 				},
@@ -12845,7 +12844,7 @@
 					"id": "m-PctE-Ki7Ic5jfWa",
 					"name": "Swarm",
 					"reference": "P53",
-					"local_notes": "Diffuse only, can't affect the material world while scattered",
+					"local_notes": "Can't affect the material world while scattered",
 					"cost_adj": "+80%",
 					"disabled": true
 				},
@@ -12853,7 +12852,7 @@
 					"id": "mXM2uCwvXoY-zVj9o",
 					"name": "Swarm",
 					"reference": "P53",
-					"local_notes": "Diffuse only, can affect the material world while scattered",
+					"local_notes": "Can affect the material world while scattered",
 					"cost_adj": "+160%",
 					"disabled": true
 				}
