@@ -1652,6 +1652,48 @@
 			"points": 1
 		},
 		{
+			"id": "ps6S5wdSdO7Cjon0K",
+			"name": "Foul Water",
+			"reference": "MPS17",
+			"tags": [
+				"Food",
+				"Fungus",
+				"Water"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Food",
+				"Fungus",
+				"Water"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "3",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "decay"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
 			"id": "p-Esq7jFrfGvxPgs1",
 			"name": "Fungus Control",
 			"reference": "MPS17",
@@ -2577,6 +2619,47 @@
 			"points": 1
 		},
 		{
+			"id": "pgNaZ6xcK6MgNgtVV",
+			"name": "Instant Neutralize Poison",
+			"reference": "MPS17",
+			"local_notes": "only negates fungal poisons",
+			"tags": [
+				"Fungus",
+				"Healing"
+			],
+			"difficulty": "iq/vh",
+			"college": [
+				"Fungus",
+				"Healing"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "8",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "neutralize poison"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
 			"id": "pi2FHgubzVZhMMg2d",
 			"name": "Invoke Fence",
 			"reference": "MPS15",
@@ -2722,6 +2805,46 @@
 						"qualifier": {
 							"compare": "is",
 							"qualifier": "Shape Plant"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pFWBgulykRC3Gi4D_",
+			"name": "Mature",
+			"reference": "MPS17",
+			"tags": [
+				"Food",
+				"Fungus"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Food",
+				"Fungus"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "1/lb",
+			"maintenance_cost": "-",
+			"casting_time": "10 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "decay"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -3066,6 +3189,46 @@
 						"qualifier": {
 							"compare": "is",
 							"qualifier": "Shape Plant"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p3yn7IALeXCgW0uMp",
+			"name": "Poison Food",
+			"reference": "MPS17",
+			"tags": [
+				"Food",
+				"Fungus"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Food",
+				"Fungus"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "3",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "decay"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -3964,6 +4127,49 @@
 			"points": 1
 		},
 		{
+			"id": "pbw2_zpDzqbm3QB7m",
+			"name": "Sickness",
+			"reference": "MPS17",
+			"tags": [
+				"Body Control",
+				"Fungus",
+				"Mind Control"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Body Control",
+				"Fungus",
+				"Mind Control"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"resist": "HT",
+			"casting_cost": "3",
+			"maintenance_cost": "3",
+			"casting_time": "4 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "itch"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
 			"id": "pG9_-xIP1QyDtqi9w",
 			"name": "Slimy Skin",
 			"reference": "MPS19",
@@ -4694,6 +4900,45 @@
 						"qualifier": {
 							"compare": "is",
 							"qualifier": "Create Plant"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pjkHTVUQKHGlmKZpa",
+			"name": "Wither Plant",
+			"reference": "MPS17",
+			"tags": [
+				"Fungus"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Fungus"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"resist": "HT",
+			"casting_cost": "2",
+			"maintenance_cost": "-",
+			"casting_time": "10 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "blight"
 						},
 						"quantity": {
 							"compare": "at_least",
