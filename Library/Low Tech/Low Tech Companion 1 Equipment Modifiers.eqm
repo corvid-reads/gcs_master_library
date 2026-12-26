@@ -1,0 +1,121 @@
+{
+	"file_type": "equipment_modifier_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "fnb-DWhh-gUgN7Z8m",
+			"name": "Bamboo Paper",
+			"reference": "LTC1:34",
+			"local_notes": "Printed libraries",
+			"cost": "x0.5"
+		},
+		{
+			"id": "fppEsGepk2t8K7Bqg",
+			"name": "Block-Printed",
+			"reference": "LTC1:34",
+			"local_notes": "Libraries in an alphabetic or syllabic script",
+			"weight_type": "to_base_weight",
+			"weight": "x4"
+		},
+		{
+			"id": "fxNeQn6S-EJAQMSUb",
+			"name": "Block-Printed",
+			"reference": "LTC1:34",
+			"local_notes": "Libraries in a Chinese-style script",
+			"weight_type": "to_base_weight",
+			"weight": "x3"
+		},
+		{
+			"id": "f06JqkdDT9vIBGseH",
+			"name": "Clockwork",
+			"reference": "LTC1:22",
+			"local_notes": "Orreries",
+			"cost": "+150",
+			"weight": "+10 lb"
+		},
+		{
+			"id": "fVKxsGF-27g_Fh4KW",
+			"name": "Fine Quality",
+			"reference": "LTC1:33",
+			"local_notes": "Libraries whose pages are works of art. +2 to reactions from collectors and buyers",
+			"cost_type": "to_base_cost",
+			"cost": "+19 CF"
+		},
+		{
+			"id": "fCezX8hvIHxvARvB8",
+			"name": "Good Quality",
+			"reference": "LTC1:33",
+			"local_notes": "Libraries with calligraphy, or with fine printing and binding. +1 to reactions from collectors and buyers",
+			"cost_type": "to_base_cost",
+			"cost": "+4 CF"
+		},
+		{
+			"id": "fF891lq25pJH7E7Oy",
+			"name": "Hand-Copied",
+			"reference": "LTC1:33",
+			"local_notes": "Libraries of codices in an alphabetic or syllabic script",
+			"weight_type": "to_base_weight",
+			"cost": "x10",
+			"weight": "x4"
+		},
+		{
+			"id": "fkD9R4cZkdgCh9vAW",
+			"name": "Hand-Copied",
+			"reference": "LTC1:33",
+			"local_notes": "Libraries of codices in a Chinese-style script",
+			"weight_type": "to_base_weight",
+			"cost": "x10",
+			"weight": "x3"
+		},
+		{
+			"id": "fCk49ESEFab8pVRmv",
+			"name": "Higher Quality",
+			"reference": "LTC1:21",
+			"local_notes": "Mechanical calculators. +1 to Malf.",
+			"cost_type": "to_base_cost",
+			"cost": "+0.25 CF"
+		},
+		{
+			"id": "fvqWnrkXP76dUscTz",
+			"name": "Higher Quality",
+			"reference": "LTC1:21",
+			"local_notes": "Mechanical calculators. +2 to Malf.",
+			"cost_type": "to_base_cost",
+			"cost": "+1.25 CF"
+		},
+		{
+			"id": "fLIFlN7rk16JSD5u4",
+			"name": "Papyrus or Vellum",
+			"reference": "LTC1:34",
+			"local_notes": "Hand-copied libraries",
+			"weight_type": "to_base_weight",
+			"weight": "x2"
+		},
+		{
+			"id": "fY_8inccAhpw17wnq",
+			"name": "Parchment",
+			"reference": "LTC1:34",
+			"local_notes": "Hand-copied libraries",
+			"weight_type": "to_base_weight",
+			"weight": "x5"
+		},
+		{
+			"id": "fkmuabI6ir_hwdmLC",
+			"name": "Parchment",
+			"reference": "LTC1:34",
+			"local_notes": "Printed libraries",
+			"weight_type": "to_base_weight",
+			"cost": "x10",
+			"weight": "x5"
+		},
+		{
+			"id": "fbxWC9XcCQ0nMruMq",
+			"name": "Solid",
+			"reference": "LTC1:15",
+			"local_notes": "Bronze statues",
+			"weight_type": "to_base_weight",
+			"cost": "x2",
+			"weight": "x2"
+		}
+	]
+}
