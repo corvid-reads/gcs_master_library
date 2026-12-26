@@ -4965,9 +4965,9 @@
 									"compare": "is",
 									"qualifier": "Drain Emotion"
 								},
-								"level": {
-									"compare": "at_least",
-									"qualifier": 1
+								"notes": {
+									"compare": "contains",
+									"qualifier": "_"
 								}
 							}
 						]

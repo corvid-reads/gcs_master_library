@@ -603,7 +603,7 @@
 									"id": "mQ22dV1-Jv4TlYdJq",
 									"name": "Interruption_2",
 									"local_notes": "Any brief touch will suffice.",
-									"cost_adj": "35",
+									"cost_adj": "+25",
 									"disabled": true
 								},
 								{
@@ -611,7 +611,7 @@
 									"name": "Interruption_3",
 									"reference": "BX550",
 									"local_notes": "You can interrupt a connection at a distance.  Use range penalties p. B550",
-									"cost_adj": "50",
+									"cost_adj": "+45",
 									"disabled": true
 								},
 								{
@@ -1558,9 +1558,9 @@
 									"cost_adj": "-10%"
 								}
 							],
-							"base_points": 10,
+							"base_points": 20,
 							"calc": {
-								"points": 8
+								"points": 16
 							}
 						},
 						{
@@ -1642,7 +1642,7 @@
 						}
 					],
 					"calc": {
-						"points": 49
+						"points": 57
 					}
 				},
 				{
@@ -2514,6 +2514,7 @@
 								{
 									"id": "my8m490F_PtfETy5d",
 									"name": "Reshape Dream_1",
+									"cost_adj": "+7",
 									"disabled": true
 								},
 								{
@@ -2813,7 +2814,7 @@
 											"name": "Remote Control_4",
 											"reference": "B241",
 											"local_notes": "Data access at range using long-distance modifiers on p. B241",
-											"cost_adj": "40",
+											"cost_adj": "+45",
 											"disabled": true
 										}
 									],
@@ -5735,9 +5736,9 @@
 									"cost_adj": "-10%"
 								}
 							],
-							"base_points": 3,
+							"base_points": 5,
 							"calc": {
-								"points": 3
+								"points": 5
 							}
 						},
 						{
@@ -5958,9 +5959,9 @@
 									"cost_adj": "-10%"
 								}
 							],
-							"base_points": 15,
+							"base_points": 5,
 							"calc": {
-								"points": 14
+								"points": 5
 							}
 						},
 						{
@@ -6163,6 +6164,27 @@
 							}
 						},
 						{
+							"id": "tlNgXx8U7sPKdvt5I",
+							"name": "Recovery",
+							"reference": "PSI49",
+							"tags": [
+								"Mental",
+								"Psionics",
+								"Psychic Healing"
+							],
+							"modifiers": [
+								{
+									"id": "mLrmWru1wTWkq4Yx2",
+									"name": "Psychic Healing",
+									"cost_adj": "-10%"
+								}
+							],
+							"base_points": 10,
+							"calc": {
+								"points": 9
+							}
+						},
+						{
 							"id": "tbLgjWpcY8U3stwAG",
 							"name": "Regeneration",
 							"reference": "PSI49",
@@ -6283,7 +6305,7 @@
 						}
 					],
 					"calc": {
-						"points": 225
+						"points": 227
 					}
 				},
 				{
@@ -6370,20 +6392,45 @@
 							"id": "t70Lv8Adpe0ZT-gXi",
 							"name": "Drain Emotion",
 							"reference": "PSI50",
-							"local_notes": "Psychic vampirism ability. Reduce someone's HT.",
+							"local_notes": "Psychic vampirism ability. Rob someone of their emotions.",
 							"tags": [
 								"Mental",
 								"Psionics",
 								"Psychic Vampirism"
 							],
-							"base_points": 5,
-							"points_per_level": 5,
-							"can_level": true,
-							"levels": 1,
+							"modifiers": [
+								{
+									"id": "mhUvder267kdT3Dl5",
+									"name": "Drain Emotion_1",
+									"local_notes": "Skin-to-skin contact",
+									"cost_adj": "+10",
+									"disabled": true
+								},
+								{
+									"id": "mNHcF88Jmzu_d7fCC",
+									"name": "Drain Emotion_2",
+									"local_notes": "Any touch will suffice",
+									"cost_adj": "+15",
+									"disabled": true
+								},
+								{
+									"id": "m1eNKTy4Ed6tXA_1u",
+									"name": "Drain Emotion_3",
+									"local_notes": "Drain emotion at range; -1 penalty/yard distance",
+									"cost_adj": "+25",
+									"disabled": true
+								},
+								{
+									"id": "m4jTAZ4-H6_qX9ZaN",
+									"name": "Drain Emotion_4",
+									"reference": "BX550",
+									"local_notes": "Use range penalties p. B550",
+									"cost_adj": "+30",
+									"disabled": true
+								}
+							],
 							"calc": {
-								"points": 10,
-								"level": 1,
-								"current_level": 1
+								"points": 0
 							}
 						},
 						{
@@ -6784,6 +6831,7 @@
 									"name": "Steal Dreams_4",
 									"reference": "BX550",
 									"local_notes": "Use range penalties p. B550",
+									"cost_adj": "+48",
 									"disabled": true
 								},
 								{
@@ -6940,7 +6988,7 @@
 						}
 					],
 					"calc": {
-						"points": 230
+						"points": 220
 					}
 				},
 				{
@@ -9692,8 +9740,9 @@
 									"cost_adj": "-10%"
 								}
 							],
+							"base_points": 5,
 							"calc": {
-								"points": 0
+								"points": 5
 							}
 						},
 						{
@@ -10159,7 +10208,7 @@
 						}
 					],
 					"calc": {
-						"points": 86
+						"points": 91
 					}
 				},
 				{
@@ -10816,7 +10865,7 @@
 				}
 			],
 			"calc": {
-				"points": 1615
+				"points": 1620
 			}
 		},
 		{
