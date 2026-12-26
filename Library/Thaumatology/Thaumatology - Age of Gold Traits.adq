@@ -25,6 +25,7 @@
 			"id": "tZyQiXTrtiNO1e5hJ",
 			"name": "Unusual Background (Arch-Mage)",
 			"reference": "TAG28",
+			"reference_highlight": "Arch-Mage (30 points):",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -38,6 +39,7 @@
 			"id": "tC4oYLxU3m8z2YmTF",
 			"name": "Unusual Background (Elixir Knowledge)",
 			"reference": "TAG28",
+			"reference_highlight": "Elixir Knowledge (5 points):",
 			"local_notes": "@Elixir@",
 			"tags": [
 				"Advantage",
@@ -65,6 +67,7 @@
 			"id": "tmYiDma-OS1nzAxvs",
 			"name": "Unusual Background (Paut Knowledge)",
 			"reference": "TAG28",
+			"reference_highlight": "Paut Knowledge (5 or 10 points):",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -74,6 +77,7 @@
 					"id": "mL51-LuO5w-X6tArL",
 					"name": "With Insightful Alchemist",
 					"reference": "TAG28",
+					"reference_highlight": "Insightful Alchemist (15 points):",
 					"cost_adj": "-5",
 					"disabled": true
 				}
@@ -87,6 +91,7 @@
 			"id": "t5RQ0dyGpNFobHWnN",
 			"name": "Unusual Background (Ritual Witchcraft)",
 			"reference": "TAG17",
+			"reference_highlight": "Ritual Witchcraft",
 			"tags": [
 				"Advantage",
 				"Mental"
