@@ -266,6 +266,7 @@
 					"id": "eGtEX_z5HSScB-MFM",
 					"description": "Ointment: Fire Resistance",
 					"reference": "M216",
+					"reference_highlight": "Fire Resistance",
 					"tags": [
 						"Ointment"
 					],
@@ -351,6 +352,7 @@
 					"id": "eOhYZbNGHerHVsmtX",
 					"description": "Ointment: Frustration",
 					"reference": "M215",
+					"reference_highlight": "Frustration",
 					"tags": [
 						"Ointment"
 					],
@@ -572,6 +574,7 @@
 					"id": "ez9GGBg3Vuo431xaN",
 					"description": "Ointment: Love",
 					"reference": "M219",
+					"reference_highlight": "Love Alternative Names",
 					"tags": [
 						"Ointment"
 					],
@@ -1147,6 +1150,7 @@
 					"id": "e8qBnlznMdTTXk6Xj",
 					"description": "Pastille: Frustration",
 					"reference": "M215",
+					"reference_highlight": "Frustration",
 					"tags": [
 						"Pastille"
 					],
@@ -1249,6 +1253,7 @@
 					"id": "eScYR00nwa_dtKBbd",
 					"description": "Pastille: Love",
 					"reference": "M219",
+					"reference_highlight": "Love Alternative Names",
 					"tags": [
 						"Pastille"
 					],
@@ -1739,6 +1744,7 @@
 					"id": "epl_sfIi9LQ26qr-U",
 					"description": "Potion: Fire Resistance",
 					"reference": "M216",
+					"reference_highlight": "Fire Resistance",
 					"tags": [
 						"Potion"
 					],
@@ -1841,6 +1847,7 @@
 					"id": "e2u8WNHiROmuZU8-i",
 					"description": "Potion: Frustration",
 					"reference": "M215",
+					"reference_highlight": "Frustration",
 					"tags": [
 						"Potion"
 					],
@@ -2095,6 +2102,7 @@
 					"id": "e-tUzkw-nBXRnjbU0",
 					"description": "Potion: Love",
 					"reference": "M219",
+					"reference_highlight": "Love Alternative Names",
 					"tags": [
 						"Potion"
 					],
@@ -2402,6 +2410,7 @@
 					"id": "ecaxzyXr_sKMD9x_m",
 					"description": "Potion: Universal Antidote",
 					"reference": "M218",
+					"reference_highlight": "Universal Antidote",
 					"tags": [
 						"Potion"
 					],
@@ -2789,6 +2798,7 @@
 					"id": "eqYsIH1TC_I5gEQIW",
 					"description": "Powder: Fire Resistance",
 					"reference": "M216",
+					"reference_highlight": "Fire Resistance",
 					"tags": [
 						"Powder"
 					],
@@ -2874,6 +2884,7 @@
 					"id": "eEP4qyQ0wKkQwaYUU",
 					"description": "Powder: Frustration",
 					"reference": "M215",
+					"reference_highlight": "Frustration",
 					"tags": [
 						"Powder"
 					],
@@ -3061,6 +3072,7 @@
 					"id": "e4ZeBCd3j5A0xOz-E",
 					"description": "Powder: Love",
 					"reference": "M219",
+					"reference_highlight": "Love Alternative Names",
 					"tags": [
 						"Powder"
 					],
@@ -3351,6 +3363,7 @@
 					"id": "eIMn7xb3ZDTEYDTXP",
 					"description": "Powder: Universal Antidote",
 					"reference": "M218",
+					"reference_highlight": "Universal Antidote",
 					"tags": [
 						"Powder"
 					],
