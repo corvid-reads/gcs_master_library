@@ -5363,6 +5363,8 @@
 								{
 									"id": "m60396mQ1c5TRHGYh",
 									"name": "Probability Alteration",
+									"reference": "PSI46",
+									"reference_highlight": "Protected Power (Probability Alteration",
 									"cost_adj": "-10%"
 								}
 							],
