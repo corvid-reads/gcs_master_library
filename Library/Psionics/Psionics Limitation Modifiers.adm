@@ -62,21 +62,18 @@
 			"id": "mu3D-uq-tXlMn_sOp",
 			"name": "Requires (@Attribute DX, IQ, or HT@) vs. (@Resisting Attribute@) Roll",
 			"reference": "PSI20",
-			"local_notes": "Quick Contest",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mQXwE_UGmpHvGxzkO",
 			"name": "Requires (@Attribute Will or Per@) vs. (@Resisting Attribute@) Roll",
 			"reference": "PSI20",
-			"local_notes": "Quick Contest",
 			"cost_adj": "-15%"
 		},
 		{
 			"id": "mFI5f57FJHtEPo3du",
 			"name": "Requires (@Attribute@) vs. (@Resisting Attribute@) Roll",
 			"reference": "PSI20",
-			"local_notes": "Quick Contest, for an ability that needs the attribute roll anyway",
 			"cost_adj": "-10%"
 		},
 		{

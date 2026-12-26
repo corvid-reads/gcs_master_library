@@ -655,7 +655,6 @@
 							"id": "mBiE23wNi5cq6aeGc",
 							"name": "Margin-Based DX Penalty",
 							"reference": "PSI13",
-							"local_notes": "Gives -1 to DX per level for each point of failure, up to 10",
 							"cost_adj": "+30%",
 							"levels": 1,
 							"disabled": true
@@ -682,7 +681,6 @@
 							"id": "mQgt_-TlpByS2S5Nh",
 							"name": "Margin-Based HT Penalty",
 							"reference": "PSI13",
-							"local_notes": "Gives -1 to HT per level for each point of failure, up to 10",
 							"cost_adj": "+15%",
 							"levels": 1,
 							"disabled": true
@@ -709,7 +707,6 @@
 							"id": "mtNgvYqhTiJAazko7",
 							"name": "Margin-Based IQ Penalty",
 							"reference": "PSI13",
-							"local_notes": "Gives -1 to IQ per level for each point of failure, up to 10",
 							"cost_adj": "+30%",
 							"levels": 1,
 							"disabled": true
@@ -736,7 +733,6 @@
 							"id": "mFwUMi4s5LWGGx7Tq",
 							"name": "Margin-Based ST Penalty",
 							"reference": "PSI13",
-							"local_notes": "Gives -1 to ST per level for each point of failure, up to 10",
 							"cost_adj": "+15%",
 							"levels": 1,
 							"disabled": true
@@ -5264,7 +5260,7 @@
 					"id": "mYe8BHnQyYCex_SBP",
 					"name": "Limited, Psi",
 					"reference": "PSI13",
-					"local_notes": "With spells, chi powers or the like as well",
+					"local_notes": "If you also know spells, chi powers or the like",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -5272,7 +5268,7 @@
 					"id": "mzp4YFix2dJx5dXwF",
 					"name": "Limited, Psi",
 					"reference": "PSI13",
-					"local_notes": "With psi alone",
+					"local_notes": "If you know only psi",
 					"cost_adj": "-5%",
 					"disabled": true
 				},
