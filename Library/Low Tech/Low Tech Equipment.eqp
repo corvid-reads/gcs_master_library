@@ -24337,7 +24337,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "Main Gauche"
+								"qualifier": "Main-Gauche"
 							},
 							"modifier": -3
 						},
@@ -24389,7 +24389,7 @@
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "Main Gauche"
+								"qualifier": "Main-Gauche"
 							},
 							"modifier": -3
 						},
