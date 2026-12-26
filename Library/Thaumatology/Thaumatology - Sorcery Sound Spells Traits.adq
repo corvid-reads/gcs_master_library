@@ -1,0 +1,1385 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "thL53ChQCqiIBCdqG",
+			"name": "Alter Voice",
+			"reference": "SSS4",
+			"local_notes": "Buff, 100 yards, 30 min. Gives or takes away voice traits, or imitates one voice with an IQ roll",
+			"tags": [
+				"Body Control",
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 56,
+			"calc": {
+				"points": 56
+			}
+		},
+		{
+			"id": "tPWJn9Z6nbga-1AxY",
+			"name": "Concussion",
+			"reference": "SSS4",
+			"local_notes": "Area, Missile, Obvious, 100 yards. An explosion that can stun within 8 yards",
+			"tags": [
+				"Air",
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 39,
+			"points_per_level": 7,
+			"weapons": [
+				{
+					"id": "WB8ItedRAdNJSfRvZ",
+					"sv": 1,
+					"damage": {
+						"type": "cr ex",
+						"base_leveled": "1d"
+					},
+					"usage": "Projectile",
+					"usage_notes": "Add Sorcery Talent. HT or stunned within 8 yards",
+					"accuracy": "3",
+					"range": "10/100",
+					"rate_of_fire": "1",
+					"recoil": "1",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "dx",
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"damage": "1d per level  cr ex"
+					}
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 46,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t0M3OG7HD2kDTHxlO",
+			"name": "Converse",
+			"reference": "SSS4",
+			"local_notes": "Casting roll IQ at long-distance modifiers, maintained. Quiet talk that only the two of you can hear, while your eyes meet",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 27,
+			"calc": {
+				"points": 27
+			}
+		},
+		{
+			"id": "tpYlVwZ9RjJBsRodn",
+			"name": "Delayed Message",
+			"reference": "SSS5,TSOR24",
+			"local_notes": "Area, casting roll IQ, any range, lasts until triggered. Leaves a spoken message for someone who will come there",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 38,
+			"calc": {
+				"points": 38
+			}
+		},
+		{
+			"id": "tomFMwvpd-4_pRvm6",
+			"name": "Disrupt",
+			"reference": "SSS5",
+			"local_notes": "Jet, Obvious, 10 yards, 1 sec",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"points_per_level": 18,
+			"weapons": [
+				{
+					"id": "wFtVJIoAPqQba-QRh",
+					"sv": 1,
+					"damage": {
+						"type": "cor",
+						"base_leveled": "1d"
+					},
+					"usage": "Beam",
+					"usage_notes": "Add Sorcery Talent. Can't be parried. A parry damages the weapon or limb",
+					"reach": "1-10",
+					"parry": "0",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "dx",
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"damage": "1d per level  cor"
+					}
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 18,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tXb6-fBylqOH0lBE-",
+			"name": "Echoes of the Past",
+			"reference": "SSS5",
+			"local_notes": "Information, casting roll IQ, by touch, maintained. Plays back what a thing or place has heard, at -1 for up to 10 days ago and for each factor of 10 beyond",
+			"tags": [
+				"Knowledge",
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 41,
+			"calc": {
+				"points": 41
+			}
+		},
+		{
+			"id": "t2UrLvEYQ4m8QDYOl",
+			"name": "Far-Hearing",
+			"reference": "SSS6",
+			"local_notes": "On yourself, maintained. Hear what you can see without range penalties, and through 6 inches of matter per level",
+			"tags": [
+				"Knowledge",
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 8,
+			"points_per_level": 7.5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 16,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tINLbPVO_nGaI8x7X",
+			"name": "Fatal Frequency",
+			"reference": "SSS6",
+			"local_notes": "Resisted by HT, casting roll Will, any range. Stuns, or destroys the body on a failure by 5 or more",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 33,
+			"calc": {
+				"points": 33
+			}
+		},
+		{
+			"id": "tqqjry8aE9TpU3xH1",
+			"name": "Garble",
+			"reference": "SSS6",
+			"local_notes": "Resisted by Will, casting roll Will, any range, 3 min. A living subject makes only meaningless sounds",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 28,
+			"calc": {
+				"points": 28
+			}
+		},
+		{
+			"id": "tRILSxHBc5g_Dj1XS",
+			"name": "Great Voice",
+			"reference": "SSS6",
+			"local_notes": "Buff, 100 yards, 1 min. The subject is heard by all it can see",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 71,
+			"calc": {
+				"points": 71
+			}
+		},
+		{
+			"id": "tfNia7ov4FkQYBUkK",
+			"name": "Hush",
+			"reference": "SSS6",
+			"local_notes": "Buff, 100 yards, 1 min. The subject makes no sound, not even speech",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 60,
+			"calc": {
+				"points": 60
+			}
+		},
+		{
+			"id": "tJu5dzP3-vio3bOLa",
+			"name": "Imitate Voice",
+			"reference": "SSS7",
+			"local_notes": "Buff, casting roll IQ, 100 yards, 30 min. The voice of one specific being",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 19,
+			"calc": {
+				"points": 19
+			}
+		},
+		{
+			"id": "teL11MmowgTTrMcK4",
+			"name": "Improved Concussion",
+			"reference": "SSS7",
+			"local_notes": "Area, Missile, Obvious, 100 yards. An explosion that can stun within 16 yards",
+			"tags": [
+				"Air",
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 44,
+			"points_per_level": 12,
+			"weapons": [
+				{
+					"id": "WJXIwwlqB61Y8wrGe",
+					"sv": 1,
+					"damage": {
+						"type": "cr ex",
+						"base_leveled": "1d"
+					},
+					"usage": "Projectile",
+					"usage_notes": "Add Sorcery Talent. Damage is divided by the yards from the center. HT or stunned within 16 yards",
+					"accuracy": "3",
+					"range": "10/100",
+					"rate_of_fire": "1",
+					"recoil": "1",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "dx",
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"damage": "1d per level  cr ex"
+					}
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 56,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tS1qMjoA3ChsoQmMp",
+			"name": "Invisible Wizard Ear",
+			"reference": "SSS7",
+			"local_notes": "Casting roll IQ, 1 min to cast, 20 yards, maintained. Hear through an invisible floating ear with SM -7 and a quarter of your HP",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 53,
+			"calc": {
+				"points": 53
+			}
+		},
+		{
+			"id": "tRWCG0CjtFzPEPWBM",
+			"name": "Keen Hearing",
+			"reference": "SSS7",
+			"local_notes": "Buff, 100 yards, 30 min. +1 to Hearing per level",
+			"tags": [
+				"Mental",
+				"Mind Control",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 16,
+			"points_per_level": 2,
+			"max_levels": "4",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 18,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tgKDvN5mFV5lhjR-Y",
+			"name": "Mage-Stealth",
+			"reference": "SSS8",
+			"local_notes": "Buff, 100 yards, 1 min. The subject makes no sound except speech",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 65,
+			"calc": {
+				"points": 65
+			}
+		},
+		{
+			"id": "tJRoHwvRm8LlGwLiW",
+			"name": "Mass Resist Sound",
+			"reference": "SSS8",
+			"local_notes": "Area, Buff, casting roll Will, 100 yards, 30 min. 2 yards, doubled by each level after the first. DR against sound, inside the body as well, and Protected Hearing for those you choose",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"modifiers": [
+				{
+					"id": "MUB9GAjkFUuDVEAg9",
+					"name": "DR",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mLX-3eNYbH9Dtr2Un",
+							"name": "DR 10",
+							"reference": "SSS8",
+							"cost_adj": "+0",
+							"disabled": true
+						},
+						{
+							"id": "mW0XiEH0nuzwJnLPS",
+							"name": "DR 20",
+							"reference": "SSS8",
+							"cost_adj": "+40",
+							"disabled": true
+						},
+						{
+							"id": "mXbB3uCM2ZB-WW_Rz",
+							"name": "DR 30",
+							"reference": "SSS8",
+							"cost_adj": "+80",
+							"disabled": true
+						}
+					]
+				}
+			],
+			"base_points": 72,
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 77,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "teFo_wDgNzBoMNN08",
+			"name": "Message",
+			"reference": "SSS8",
+			"local_notes": "Casting roll IQ at long-distance modifiers. Sends up to a minute of speech",
+			"tags": [
+				"Communication & Empathy",
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 17,
+			"calc": {
+				"points": 17
+			}
+		},
+		{
+			"id": "tGoSQByHrnAF4QC3P",
+			"name": "Musical Scribe",
+			"reference": "SSS8",
+			"local_notes": "10 yards, maintained. A pen writes down the music that is played or sung",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 3,
+			"calc": {
+				"points": 3
+			}
+		},
+		{
+			"id": "t6Bkw9rKIU_xI_bee",
+			"name": "Noise",
+			"reference": "SSS9",
+			"local_notes": "Area, 100 yards, 30 sec. 2 yards, doubled by each level after the first. Drowns out all hearing. HT each second or -3 to IQ",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 72,
+			"points_per_level": 15,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 87,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tFgcA5uaVZtAB7Afy",
+			"name": "Perilous Pulsations",
+			"reference": "SSS9",
+			"local_notes": "Area, resisted by HT, casting roll Will, any range, 5 sec. 2 yards, doubled by each level after the first",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 14.25,
+			"points_per_level": 2.5,
+			"weapons": [
+				{
+					"id": "WvzEheQCY0wgkgb6c",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"base": "1d"
+					},
+					"usage": "Will",
+					"usage_notes": "Add Sorcery Talent. HT to resist each second, ignores DR",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "will"
+						}
+					],
+					"calc": {
+						"damage": "1d cr"
+					}
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 17,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "taQpM-aNT4mLMGnt5",
+			"name": "Resist Sound",
+			"reference": "SSS9,SPWS11",
+			"local_notes": "Buff, 100 yards, 30 min. DR 10 per level against sound, inside the body as well, and Protected Hearing",
+			"tags": [
+				"Mental",
+				"Protection & Warning",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 30,
+			"points_per_level": 40,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 70,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tFhgppqx1E8NRH3rm",
+			"name": "Scribe",
+			"reference": "SSS9",
+			"local_notes": "10 yards, maintained. A pen, or at higher TLs a machine, writes down what you dictate",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 3,
+			"calc": {
+				"points": 3
+			}
+		},
+		{
+			"id": "tsd9xeUQGBZ7D_8Wb",
+			"name": "Silence",
+			"reference": "SSS9",
+			"local_notes": "Area, 100 yards, 30 sec. 2 yards, doubled by each level after the first. No sound and no hearing in it",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 58,
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 68,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tY5XZkweTEVHn5f8a",
+			"name": "Silver Tongue",
+			"reference": "SSS10",
+			"local_notes": "Buff, 100 yards, 1 min. Voice, or suppresses Disturbing Voice or Stuttering",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 25,
+			"calc": {
+				"points": 25
+			}
+		},
+		{
+			"id": "tDgzrN2GH8PeLiQXJ",
+			"name": "Sound",
+			"reference": "SSS10",
+			"local_notes": "Area, 100 yards, maintained. 2 yards, doubled by each level after the first. Meaningless sounds, IQ against Per to fool someone",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 2.5,
+			"points_per_level": 12.5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 15,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tP1WPP7hDbqkTKEFf",
+			"name": "Sound Jet",
+			"reference": "SSS10",
+			"local_notes": "Jet, Obvious, 5 yards",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 25,
+			"weapons": [
+				{
+					"id": "wft9GeZor3iy8LN7B",
+					"sv": 1,
+					"damage": {
+						"type": "aff"
+					},
+					"usage": "Beam",
+					"usage_notes": "Add Sorcery Talent. Can't be parried. HT, +1 per 5 DR, or stunned",
+					"reach": "1-5",
+					"defaults": [
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "dx",
+							"modifier": -4
+						}
+					],
+					"calc": {
+						"damage": "aff"
+					}
+				}
+			],
+			"calc": {
+				"points": 25
+			}
+		},
+		{
+			"id": "tajuian4EKSb72Sr8",
+			"name": "Sound Vision",
+			"reference": "SSS10",
+			"local_notes": "Buff, 100 yards, 1 min. The subject sees by sound, 20 yards in air or 2,000 in water",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 29,
+			"calc": {
+				"points": 29
+			}
+		},
+		{
+			"id": "tAfSTaV3pfq6Lhmfu",
+			"name": "Thunderclap",
+			"reference": "SSS11,TSOR24",
+			"local_notes": "Area, resisted by HT, casting roll Will, any range. 2 yards, doubled by each level after the first. Deafens for 10 min per point of failure",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 31,
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 36,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tGgVaXgtfP97NU1Ia",
+			"name": "Voices",
+			"reference": "SSS11",
+			"local_notes": "Area, 100 yards, while you concentrate. 2 yards, doubled by each level after the first. Speech, music and the like, IQ against Per to fool someone",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": -5,
+			"points_per_level": 12.5,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 8,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "t_5AyDeDlB5DeBYiK",
+			"name": "Wail of the Banshee",
+			"reference": "SSS11",
+			"local_notes": "Resisted by HT, casting roll Will at long-distance modifiers. Kills a living being with IQ 6 or more. A critical failure costs you your speech",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 64,
+			"calc": {
+				"points": 64
+			}
+		},
+		{
+			"id": "tTVlNsH7t4qfJ78mn",
+			"name": "Wall of Silence",
+			"reference": "SSS12",
+			"local_notes": "Area, 100 yards, 30 sec. 2 yards, doubled by each level after the first. No sound gets in or out",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 58,
+			"points_per_level": 10,
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 68,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "ttAMPG2VpWUq0Ybjb",
+			"name": "Withering Wail",
+			"reference": "SSS12",
+			"local_notes": "Area around yourself. 2 yards, doubled by each level after the first",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 33,
+			"points_per_level": 5,
+			"weapons": [
+				{
+					"id": "W8tOS1xTiR1rndRrh",
+					"sv": 1,
+					"damage": {
+						"type": "burn",
+						"base": "2d"
+					},
+					"usage": "Wail",
+					"usage_notes": "Hits all living flesh in the area, ignores DR, ignites nothing",
+					"rate_of_fire": "1",
+					"calc": {
+						"damage": "2d burn"
+					}
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 38,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
+			"id": "tZCdKAFzSVFqrfahL",
+			"name": "Wizard Ear",
+			"reference": "SSS12",
+			"local_notes": "Casting roll IQ, 1 min to cast, 20 yards, maintained. Hear through a floating ear with SM -7 and a quarter of your HP",
+			"tags": [
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 50,
+			"calc": {
+				"points": 50
+			}
+		},
+		{
+			"id": "tWDbtW_QXL3a4LVpM",
+			"name": "Wizard Mouth",
+			"reference": "SSS12",
+			"local_notes": "By touch, maintained. Speak and taste through a floating mouth with Move 10, SM -6 and 1 HP",
+			"tags": [
+				"Food",
+				"Knowledge",
+				"Mental",
+				"Sorcery",
+				"Sound",
+				"Supernatural"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sorcerous Empowerment"
+						}
+					}
+				]
+			},
+			"base_points": 51,
+			"calc": {
+				"points": 51
+			}
+		}
+	]
+}
