@@ -15771,6 +15771,20 @@
 			}
 		},
 		{
+			"id": "t_eXEaDBfq2rTAXDH",
+			"name": "Involuntary Ability Use",
+			"reference": "PU6:10",
+			"local_notes": "Giving in to @Disadvantage@ sets off @Ability@",
+			"tags": [
+				"Mental",
+				"Quirk"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
 			"id": "t6Sogs9hUV3QDn27V",
 			"name": "Intuitive Repairman (@Item@)",
 			"reference": "PU2:9",
@@ -17601,6 +17615,26 @@
 			}
 		},
 		{
+			"id": "tCLCblcf3rHYO3Ozg",
+			"name": "Easily Frustrated",
+			"reference": "PU6:18",
+			"tags": [
+				"Mental",
+				"Quirk"
+			],
+			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to repeated attempts",
+					"amount": -1
+				}
+			],
+			"calc": {
+				"points": -1
+			}
+		},
+		{
 			"id": "tLiJCOadxUCJd8a0r",
 			"name": "Dull Taste and Smell",
 			"reference": "PU6:22",
@@ -19323,6 +19357,20 @@
 			}
 		},
 		{
+			"id": "th6I3CpccGwL10N4i",
+			"name": "Appearance Change",
+			"reference": "PU6:10",
+			"local_notes": "Appearance is one level worse while you give in to @Disadvantage@",
+			"tags": [
+				"Mental",
+				"Quirk"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
 			"id": "tN8YlhwBs4tyKhxiU",
 			"name": "Anti-Talent (Unsubtle)",
 			"reference": "PU3:21",
@@ -20755,6 +20803,19 @@
 			}
 		},
 		{
+			"id": "twn6xi1oPbjOgPip_",
+			"name": "@Mitigated Disadvantage@",
+			"reference": "PU6:11",
+			"local_notes": "Mitigated @Disadvantage@",
+			"tags": [
+				"Quirk"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
 			"id": "t22BmBtcIvbGV0tnb",
 			"name": "@Missing Disadvantage@",
 			"reference": "PU6:15",
@@ -20776,6 +20837,32 @@
 			}
 		},
 		{
+			"id": "tHDET5sg-WQArNt_X",
+			"name": "@Mirror-Image Disadvantages@",
+			"reference": "PU6:11",
+			"local_notes": "Mirror-Image @Disadvantage@ and @Opposite Disadvantage@",
+			"tags": [
+				"Quirk"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
+			"id": "tyhmUcBjZ_bY73prZ",
+			"name": "@Extremely Limited Disadvantage@",
+			"reference": "PU6:10",
+			"local_notes": "Extremely Limited @Disadvantage@",
+			"tags": [
+				"Quirk"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
 			"id": "tWmERST-UCYqjx1ST",
 			"name": "@Easily Suppressed Disadvantage@",
 			"reference": "PU6:10",
@@ -20783,6 +20870,19 @@
 			"local_notes": "Easily Suppressed @Disadvantage@",
 			"tags": [
 				"Mental",
+				"Quirk"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
+			"id": "t5Cze8vFh5l5NDjSn",
+			"name": "@Disadvantage Embellishment@",
+			"reference": "PU6:9",
+			"local_notes": "Embellishment of @Disadvantage@",
+			"tags": [
 				"Quirk"
 			],
 			"base_points": -1,
