@@ -401,7 +401,6 @@
 			"id": "s5c_FiJ62KQzbsaCb",
 			"name": "Magic!",
 			"reference": "PU7:32",
-			"local_notes": "Casts any spell at minus its prerequisite count",
 			"tags": [
 				"Wildcard"
 			],
