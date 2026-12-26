@@ -1,0 +1,141 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tlEY9W4SbB3iNkEY1",
+			"name": "Resistant to Death Curses",
+			"reference": "MDS6,B80",
+			"local_notes": "Supernatural effects meant to kill, not only spells",
+			"tags": [
+				"Advantage",
+				"Physical"
+			],
+			"modifiers": [
+				{
+					"id": "Mv2R8Q7cpLv76__yR",
+					"name": "Degree of Resistance",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mIjgZIqYeXyHrEJ4O",
+							"name": "Immunity",
+							"reference": "MDS6",
+							"cost_adj": "+10",
+							"show_in_title": true,
+							"disabled": true
+						},
+						{
+							"id": "mYNgrUcbmhk9gOfel",
+							"name": "+8 to all rolls to resist",
+							"reference": "MDS6",
+							"cost_adj": "+5",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all rolls to resist Death Curses",
+									"amount": 8
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mwspAH-HIdaDCyLa6",
+							"name": "+3 to all rolls to resist",
+							"reference": "MDS6",
+							"cost_adj": "+3",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all rolls to resist Death Curses",
+									"amount": 3
+								}
+							],
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "mOOlHW7edY9GuB-gL",
+					"name": "Cosmic",
+					"reference": "MDS6",
+					"local_notes": "Also resists the will of death gods",
+					"cost_adj": "+50%",
+					"disabled": true
+				}
+			],
+			"calc": {
+				"points": 3
+			}
+		},
+		{
+			"id": "tfRRSvj6L-xxAXwl7",
+			"name": "Resistant to Death Spells",
+			"reference": "MDS6,B80",
+			"tags": [
+				"Advantage",
+				"Physical"
+			],
+			"modifiers": [
+				{
+					"id": "Mfh33axEeOGb_bwlE",
+					"name": "Degree of Resistance",
+					"choice": {
+						"type": "count",
+						"qualifier": {
+							"compare": "is",
+							"qualifier": 1
+						}
+					},
+					"children": [
+						{
+							"id": "mqrvRpupvJ6hGDyVQ",
+							"name": "Immunity",
+							"reference": "MDS6",
+							"cost_adj": "+5",
+							"show_in_title": true,
+							"disabled": true
+						},
+						{
+							"id": "mk1euv4jK7eM2NX5n",
+							"name": "+8 to all rolls to resist",
+							"reference": "MDS6",
+							"cost_adj": "+2",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all rolls to resist Death Spells",
+									"amount": 8
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mUgN-ZH_0qGozpsc0",
+							"name": "+3 to all rolls to resist",
+							"reference": "MDS6",
+							"cost_adj": "+1",
+							"features": [
+								{
+									"type": "conditional_modifier",
+									"situation": "to all rolls to resist Death Spells",
+									"amount": 3
+								}
+							],
+							"disabled": true
+						}
+					]
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		}
+	]
+}

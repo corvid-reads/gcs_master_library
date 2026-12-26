@@ -22304,6 +22304,14 @@
 			],
 			"modifiers": [
 				{
+					"id": "mPr-GT4Mt8EkC7kCe",
+					"name": "Limited",
+					"reference": "MDS6",
+					"local_notes": "Only against death magic",
+					"cost_adj": "-75%",
+					"disabled": true
+				},
+				{
 					"id": "ml7-Rh8NXhzbZ4H_2",
 					"name": "Improved",
 					"reference": "B67",
