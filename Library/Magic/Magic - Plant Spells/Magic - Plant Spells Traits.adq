@@ -3,6 +3,33 @@
 	"version": 5,
 	"rows": [
 		{
+			"id": "tS1yU1irFvqQa35jt",
+			"name": "Cannot Tolerate Extensive Damage of a Forest",
+			"reference": "MPS9",
+			"tags": [
+				"Mental",
+				"Quirk"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
+			"id": "t0zgT11t7s8SJ5hiy",
+			"name": "Code of Honor (Forest Protector)",
+			"reference": "MPS9",
+			"local_notes": "Defend the woods, keep their secrets, and respect the mages who serve them",
+			"tags": [
+				"Disadvantage",
+				"Mental"
+			],
+			"base_points": -10,
+			"calc": {
+				"points": -10
+			}
+		},
+		{
 			"id": "tt9c3WeBTabWWDQmn",
 			"name": "Detect Plant Sapience",
 			"reference": "MPS8",
@@ -13,6 +40,20 @@
 			"base_points": 1,
 			"calc": {
 				"points": 1
+			}
+		},
+		{
+			"id": "tO9NtBedM0nA505TB",
+			"name": "Disciplines of Faith (Deep Ecologist)",
+			"reference": "MPS9",
+			"local_notes": "Patrol the forest and commune with Nature every day",
+			"tags": [
+				"Disadvantage",
+				"Mental"
+			],
+			"base_points": -10,
+			"calc": {
+				"points": -10
 			}
 		},
 		{
@@ -85,6 +126,25 @@
 			"base_points": 1,
 			"calc": {
 				"points": 1
+			}
+		},
+		{
+			"id": "tIyoNoIhmdNguyKJh",
+			"name": "Green Mind",
+			"reference": "MPS6",
+			"local_notes": "A meta-trait. The book lists the traits that make up each level",
+			"tags": [
+				"Disadvantage",
+				"Mental"
+			],
+			"points_per_level": -5,
+			"max_levels": "6",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": -5,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
