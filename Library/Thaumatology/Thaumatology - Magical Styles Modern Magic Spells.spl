@@ -50,6 +50,7 @@
 			"id": "p1e8EVYJBEARasuvK",
 			"name": "Divination: Bibliomancy",
 			"reference": "MSMM8,M108",
+			"reference_highlight": "Secret Spell: Divination (Bibliomancy)",
 			"local_notes": "The Librarian's Art",
 			"tags": [
 				"Knowledge"
@@ -102,6 +103,7 @@
 			"id": "ps1tj6pQnXlEsLmkh",
 			"name": "Demagogue Enchantment",
 			"reference": "MSMM11,M56",
+			"reference_highlight": "Secret Spell: Demagogue Enchantment (VH)",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Enchantment"
@@ -195,6 +197,7 @@
 			"id": "p1kNQFX-mt_p_ii4o",
 			"name": "Mass Charm",
 			"reference": "MSMM12,M139",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -243,6 +246,7 @@
 			"id": "p6UAc4j2o8h0fimA0",
 			"name": "Mass Compel Lie",
 			"reference": "MSMM12,M137",
+			"reference_highlight": "Compel Lie",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Communication & Empathy",
@@ -293,6 +297,7 @@
 			"id": "p1rKx5I8le1KqPGRu",
 			"name": "Mass Enslave",
 			"reference": "MSMM12,M141",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -341,6 +346,7 @@
 			"id": "pXY-UZkULmTdYDICh",
 			"name": "Mass False Memory",
 			"reference": "MSMM12,M139",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -389,6 +395,7 @@
 			"id": "p71dLMT_EojRq7veC",
 			"name": "Mass Foolishness",
 			"reference": "MSMM12,M134",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -437,6 +444,7 @@
 			"id": "pjaoJ8yTSvNGodAVH",
 			"name": "Mass Forgetfulness",
 			"reference": "MSMM12,M135",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -485,6 +493,7 @@
 			"id": "pQD-KWGd-CLN81PVG",
 			"name": "Mass Lesser Geas",
 			"reference": "MSMM12,M140",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -533,6 +542,7 @@
 			"id": "pnzUc_f8x8kDbPfji",
 			"name": "Mass Loyalty",
 			"reference": "MSMM12,M136",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -581,6 +591,7 @@
 			"id": "pEWclXTFoFzwxzelx",
 			"name": "Mass Madness",
 			"reference": "MSMM12,M136",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery, Rock and Roll Magic",
 			"tags": [
 				"Mind Control"
@@ -629,6 +640,7 @@
 			"id": "pgW3d3fuSe1dJJL8G",
 			"name": "Mass Mental Stun",
 			"reference": "MSMM12,M135",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery, Rock and Roll Magic",
 			"tags": [
 				"Mind Control"
@@ -677,6 +689,7 @@
 			"id": "piiW7Y0BibxKLoLCS",
 			"name": "Mass Oath",
 			"reference": "MSMM12,M138",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -725,6 +738,7 @@
 			"id": "pRYBb4wP27Zcl0h93",
 			"name": "Mass Persuasion",
 			"reference": "MSMM12,M45",
+			"reference_highlight": "Persuasion",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Communication & Empathy"
@@ -773,6 +787,7 @@
 			"id": "pYagIuLtlMU2SR1az",
 			"name": "Mass Strengthen Will",
 			"reference": "MSMM12,M136",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
@@ -820,6 +835,7 @@
 			"id": "pkxgjnenyPKQz8mKp",
 			"name": "Mass Weaken Will",
 			"reference": "MSMM12,M136",
+			"reference_highlight": "Secret Spells: Mass Mind Control",
 			"local_notes": "Magical Demagoguery",
 			"tags": [
 				"Mind Control"
