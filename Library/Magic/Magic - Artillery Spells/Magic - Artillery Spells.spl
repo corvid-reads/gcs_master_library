@@ -673,6 +673,39 @@
 					}
 				]
 			},
+			"weapons": [
+				{
+					"id": "WXsxaaHK8KeLfR4nG",
+					"sv": 1,
+					"damage": {
+						"type": "cr/2 energy",
+						"base": "1d"
+					},
+					"usage": "Cone",
+					"range": "10",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d cr/2 energy"
+					}
+				}
+			],
 			"points": 1
 		},
 		{
@@ -1021,6 +1054,39 @@
 					}
 				]
 			},
+			"weapons": [
+				{
+					"id": "W0CBSMK8kaTA0Hexj",
+					"sv": 1,
+					"damage": {
+						"type": "burn/2 energy",
+						"base": "1d"
+					},
+					"usage": "Cone",
+					"range": "10",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d burn/2 energy"
+					}
+				}
+			],
 			"points": 1
 		},
 		{
@@ -1789,6 +1855,38 @@
 					}
 				]
 			},
+			"weapons": [
+				{
+					"id": "wUZzCSzcSP2_v5INf",
+					"sv": 1,
+					"damage": {
+						"type": "burn/5 energy",
+						"base": "1d"
+					},
+					"usage": "Jet",
+					"reach": "10",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d burn/5 energy"
+					}
+				}
+			],
 			"points": 1
 		},
 		{
@@ -3338,6 +3436,39 @@
 					}
 				]
 			},
+			"weapons": [
+				{
+					"id": "WRnWMOXdMI_hnWC1w",
+					"sv": 1,
+					"damage": {
+						"type": "burn/2 energy",
+						"base": "1d"
+					},
+					"usage": "Cone",
+					"range": "10",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d burn/2 energy"
+					}
+				}
+			],
 			"points": 1
 		},
 		{
@@ -3389,6 +3520,39 @@
 					}
 				]
 			},
+			"weapons": [
+				{
+					"id": "W1V9V18uepYKgImYx",
+					"sv": 1,
+					"damage": {
+						"type": "cor/2 energy",
+						"base": "1d-1"
+					},
+					"usage": "Cone",
+					"range": "10",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Beam"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d-1 cor/2 energy"
+					}
+				}
+			],
 			"points": 1
 		},
 		{
