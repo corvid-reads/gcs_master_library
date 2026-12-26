@@ -20,6 +20,7 @@
 			"id": "tfdQNVdEeSZYVmbHe",
 			"name": "Extra Option, Secret Material (Cigarettes of Power)",
 			"reference": "MSMM23,TMS24",
+			"reference_highlight": "Secret Material",
 			"local_notes": "Trenchcoat Magic. For 5 minutes +1 to spells without incantations, +2 to Will and +1 to HT to resist spells, +2 to recognize magic items",
 			"tags": [
 				"Magic Perk",
@@ -34,6 +35,7 @@
 			"id": "te3bfgOWVagnJsfrx",
 			"name": "Extra Option, Secret Material (Sympathetic Junk)",
 			"reference": "MSMM14,TMS24",
+			"reference_highlight": "Secret Material",
 			"local_notes": "Punk Magic. +2, and +1 per 2 points of success, to one spell on a chosen subject",
 			"tags": [
 				"Magic Perk",
@@ -48,6 +50,7 @@
 			"id": "t9B3KDQSznCWlEZLA",
 			"name": "Extra Option, Secret Material (The Fog)",
 			"reference": "MSMM19,TMS24",
+			"reference_highlight": "Secret Material",
 			"local_notes": "Rock and Roll Magic. Spectators give 50% more energy, up to 150. -4 to resist Communication & Empathy and Mind Control spells",
 			"tags": [
 				"Magic Perk",
@@ -62,6 +65,7 @@
 			"id": "tfFS2hcdFKNXEM98g",
 			"name": "I'm With the Band",
 			"reference": "MSMM17",
+			"reference_highlight": "I’m With the Band:",
 			"local_notes": "Rock and Roll Magic. Playing on stage, gives a Rocker's ceremony any amount of energy, without Magery or the spell",
 			"tags": [
 				"Magic Perk",
@@ -76,6 +80,7 @@
 			"id": "tGZy3HN2xNQm8tmkd",
 			"name": "Licensed Exorcist (@Spirits@)",
 			"reference": "MSMM22",
+			"reference_highlight": "Magic Perk: Licensed Exorcist",
 			"local_notes": "No -4 to Exorcism on these spirits for lacking Blessed, Power Investiture and True Faith",
 			"tags": [
 				"Magic Perk",
@@ -90,6 +95,7 @@
 			"id": "tEN4uXf9jHi2lvlpC",
 			"name": "Riff of Domination",
 			"reference": "MSMM17,T51",
+			"reference_highlight": "Riff of Domination:",
 			"local_notes": "Singing or Musical Instrument in place of Public Speaking and Ritual Magic for Mass Magic",
 			"tags": [
 				"Mental",
@@ -105,6 +111,7 @@
 			"id": "tXuhCDjq2spaFIQN_",
 			"name": "Song of Purpose",
 			"reference": "MSMM17,T51",
+			"reference_highlight": "Song of Purpose",
 			"local_notes": "Musical Composition in place of Propaganda for Mass Magic",
 			"tags": [
 				"Mental",
