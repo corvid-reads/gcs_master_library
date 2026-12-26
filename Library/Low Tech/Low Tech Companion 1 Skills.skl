@@ -6,7 +6,6 @@
 			"id": "skV-EpzaEmwNOY0d1",
 			"name": "Expert Skill",
 			"reference": "LTC1:29",
-			"local_notes": "Facts learned in verse. Can replace Research to find a simple one",
 			"tags": [
 				"Knowledge",
 				"Scholarly"
@@ -115,7 +114,6 @@
 			"id": "s8Wl4h2LzalAZU_A0",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "A set of large bells",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -228,7 +226,6 @@
 			"id": "swOrzNRjYaMqvSXeV",
 			"name": "Musical Instrument",
 			"reference": "LTC1:17",
-			"local_notes": "Bassoon, oboe, shawm",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -437,7 +434,6 @@
 			"id": "suZ9NWmnMCYV3Jt0D",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Viol, violin, both bowed",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -548,7 +544,6 @@
 			"id": "sq3dGOOwwIWBSQEqN",
 			"name": "Musical Instrument",
 			"reference": "LTC1:17",
-			"local_notes": "Fife, flute, shakuhachi",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -635,7 +630,6 @@
 			"id": "sC0pB5R_57rOg4iSM",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Balalaika, banjo, guitar, shamisen, plucked violin or double bass",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -746,7 +740,6 @@
 			"id": "sxbj1q1IGLp21U-E0",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Harp, kora",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -869,7 +862,6 @@
 			"id": "s4yGXbKztuQLrNPJ5",
 			"name": "Musical Instrument",
 			"reference": "LTC1:17",
-			"local_notes": "Bugle, conch, hunting horn, trumpet",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -980,7 +972,6 @@
 			"id": "s_JyeyhQJrPsMqTS_",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Clavichord, harpsichord, organ, virginal",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1067,7 +1058,7 @@
 			"id": "swEsILKylbZjOW9SB",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Cymbals. Also defaults to IQ-based Small Concussion-3",
+			"local_notes": "Also defaults to IQ-based Small Concussion-3",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1142,7 +1133,6 @@
 			"id": "siz73F7Dia_Bro80S",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Kora, lute, mandolin, oud, sitar",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1363,7 +1353,6 @@
 			"id": "sfH2443MIrTcu1Yne",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Kalimba, mbira",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1476,7 +1465,6 @@
 			"id": "s2SSTuz0x0oLUyg_Q",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Crwth",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1599,7 +1587,7 @@
 			"id": "sdT5a8UoJ-RgXYM-E",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Hand bell, maracas, sistrum, shaken tambourine. Also defaults to IQ-based Small Concussion-3",
+			"local_notes": "Also defaults to IQ-based Small Concussion-3",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1662,7 +1650,6 @@
 			"id": "sMBePCFdgoCE6l9sr",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Rebab, viola da gamba, violoncello, double bass, all bowed",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1847,7 +1834,6 @@
 			"id": "sAwPvNuYOBKaffELJ",
 			"name": "Musical Instrument",
 			"reference": "LTC1:17",
-			"local_notes": "All untuned drums and idiophones, if the GM allows it as one specialty",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1860,7 +1846,7 @@
 			"id": "s2mL2Eqqcm_G7UFfC",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Washboard. Also defaults to IQ-based Small Concussion-4",
+			"local_notes": "Also defaults to IQ-based Small Concussion-4",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -1923,7 +1909,6 @@
 			"id": "sVOMMH1nUan4cV_Uz",
 			"name": "Musical Instrument",
 			"reference": "LTC1:17",
-			"local_notes": "Ophicleide, serpent",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2072,7 +2057,6 @@
 			"id": "sC9DXHVCjuu-gL4Md",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Clarinet, hornpipe",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2147,7 +2131,7 @@
 			"id": "sNjeHX9LXAdCHiuIP",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Castanets, zils. Also defaults to DX-based Large Concussion-3, Rattle-3, Scraper-4, Untuned Drum-4 and Untuned Percussion-4",
+			"local_notes": "Also defaults to DX-based Large Concussion-3, Rattle-3, Scraper-4, Untuned Drum-4 and Untuned Percussion-4",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2170,7 +2154,6 @@
 			"id": "sk5TLsQf1ZPpfJict",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Sackbut, trombone",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2221,7 +2204,6 @@
 			"id": "smpCYUD7NqdOUjOAc",
 			"name": "Musical Instrument",
 			"reference": "LTC1:19",
-			"local_notes": "Bongos, tabla, timpani",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2260,7 +2242,6 @@
 			"id": "sG_JKXIsvkieHV_MU",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Bell lyre, chimes, xylophone",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2335,7 +2316,7 @@
 			"id": "sxAIlYLdU0Q52KaAA",
 			"name": "Musical Instrument",
 			"reference": "LTC1:19",
-			"local_notes": "Bass drum, snare drum, struck tambourine. Also defaults to IQ-based Small Concussion-4",
+			"local_notes": "Also defaults to IQ-based Small Concussion-4",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2410,7 +2391,7 @@
 			"id": "sFDvzXut9j4RflDAB",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Gong, triangle, wood block. Also defaults to IQ-based Small Concussion-4",
+			"local_notes": "Also defaults to IQ-based Small Concussion-4",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2509,7 +2490,6 @@
 			"id": "ssM2ohGk-vwcF0vuM",
 			"name": "Musical Instrument",
 			"reference": "LTC1:18",
-			"local_notes": "Koto, zither",
 			"tags": [
 				"Arts",
 				"Entertainment"
@@ -2632,7 +2612,6 @@
 			"id": "sTujCCKsxxsjVERUl",
 			"name": "Professional Skill",
 			"reference": "LTC1:34",
-			"local_notes": "If the GM allows it",
 			"tags": [
 				"Knowledge"
 			],

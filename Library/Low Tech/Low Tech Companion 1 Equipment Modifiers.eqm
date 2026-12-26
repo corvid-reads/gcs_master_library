@@ -37,7 +37,7 @@
 			"id": "fVKxsGF-27g_Fh4KW",
 			"name": "Fine Quality",
 			"reference": "LTC1:33",
-			"local_notes": "Libraries whose pages are works of art. +2 to reactions from collectors and buyers",
+			"local_notes": "Libraries whose pages are works of art; +2 to reactions from collectors and buyers",
 			"cost_type": "to_base_cost",
 			"cost": "+19 CF"
 		},
@@ -45,7 +45,7 @@
 			"id": "fCezX8hvIHxvARvB8",
 			"name": "Good Quality",
 			"reference": "LTC1:33",
-			"local_notes": "Libraries with calligraphy, or with fine printing and binding. +1 to reactions from collectors and buyers",
+			"local_notes": "Libraries with calligraphy, or with fine printing and binding; +1 to reactions from collectors and buyers",
 			"cost_type": "to_base_cost",
 			"cost": "+4 CF"
 		},
@@ -71,7 +71,7 @@
 			"id": "fCk49ESEFab8pVRmv",
 			"name": "Higher Quality",
 			"reference": "LTC1:21",
-			"local_notes": "Mechanical calculators. +1 to Malf.",
+			"local_notes": "Mechanical calculators; +1 to Malf",
 			"cost_type": "to_base_cost",
 			"cost": "+0.25 CF"
 		},
@@ -79,7 +79,7 @@
 			"id": "fvqWnrkXP76dUscTz",
 			"name": "Higher Quality",
 			"reference": "LTC1:21",
-			"local_notes": "Mechanical calculators. +2 to Malf.",
+			"local_notes": "Mechanical calculators; +2 to Malf",
 			"cost_type": "to_base_cost",
 			"cost": "+1.25 CF"
 		},
