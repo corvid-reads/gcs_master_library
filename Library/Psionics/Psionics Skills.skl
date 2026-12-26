@@ -466,7 +466,7 @@
 				{
 					"id": "snb6_SmAjlIxUyn5e",
 					"name": "Psionic Resistance",
-					"reference": "PSI23",
+					"reference": "PSI26",
 					"tags": [
 						"Anti-Psi",
 						"PsionicSkill:Anti-Psi",
@@ -1622,7 +1622,7 @@
 						{
 							"id": "ske6DZ4vcbaU6rT3x",
 							"name": "Remote Control",
-							"reference": "PSI31",
+							"reference": "PSI32",
 							"tags": [
 								"Cyberpsi",
 								"Ergokinesis",
@@ -2503,7 +2503,7 @@
 						{
 							"id": "qw8yamP6MO4PwvyHI",
 							"name": "Reactive Use",
-							"reference": "PSI36",
+							"reference": "PSI37",
 							"tags": [
 								"Ergokinesis",
 								"Photokinesis",
@@ -2953,7 +2953,7 @@
 						{
 							"id": "sXJs-z3dp02PfeZ1j",
 							"name": "Visions",
-							"reference": "PSI37",
+							"reference": "PSI39",
 							"tags": [
 								"Divination",
 								"ESP",
@@ -3823,7 +3823,7 @@
 		{
 			"id": "q5xw97IZnOJUgYN0x",
 			"name": "Lethal Attack",
-			"reference": "PSI31",
+			"reference": "PSI76",
 			"tags": [
 				"Cinematic",
 				"Psionics",
@@ -3844,7 +3844,7 @@
 		{
 			"id": "qSGYzLM10TTI5S4EA",
 			"name": "Omnicast",
-			"reference": "PSI31",
+			"reference": "PSI76",
 			"tags": [
 				"Cinematic",
 				"Psionics",
@@ -3865,7 +3865,7 @@
 		{
 			"id": "q5f1m3l0PSnWxHfRo",
 			"name": "Permanent Effect",
-			"reference": "PSI31",
+			"reference": "PSI76",
 			"tags": [
 				"Cinematic",
 				"Psionics",
@@ -4418,7 +4418,7 @@
 				{
 					"id": "q9OUpW0ELamU-ebcU",
 					"name": "Delayed Effect",
-					"reference": "PSI47",
+					"reference": "PSI48",
 					"tags": [
 						"Psionics",
 						"Psychic Healing",
@@ -4532,7 +4532,7 @@
 				{
 					"id": "svLxY--EpVISWEVlO",
 					"name": "Life Extension",
-					"reference": "PSI46",
+					"reference": "PSI48",
 					"tags": [
 						"PsionicSkill:Psychic Healing",
 						"Psionics",
@@ -5207,7 +5207,7 @@
 				{
 					"id": "qGkYcXA5QIyNL6RqT",
 					"name": "Far Theft",
-					"reference": "PSI50",
+					"reference": "PSI51",
 					"tags": [
 						"Psionics",
 						"Psychic Vampirism",
@@ -5965,7 +5965,7 @@
 						{
 							"id": "q3gwQnBeQ6ZsBvsv0",
 							"name": "Silencer",
-							"reference": "PSI53",
+							"reference": "PSI54",
 							"tags": [
 								"Psionics",
 								"Psychokinesis",
@@ -7706,7 +7706,7 @@
 						{
 							"id": "sKHznryi7EAmn9StU",
 							"name": "Sleep",
-							"reference": "PSI65",
+							"reference": "PSI66",
 							"tags": [
 								"Offense",
 								"PsionicSkill:Offense",

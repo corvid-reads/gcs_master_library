@@ -630,7 +630,7 @@
 						{
 							"id": "t8fglgoSL-CIymflH",
 							"name": "Interruption (Have Cancellation)",
-							"reference": "PSI24",
+							"reference": "PSI23",
 							"local_notes": "Anti-Psi ability. Interrupt a connection between a psi and his target.",
 							"tags": [
 								"Anti-Psi",
@@ -875,7 +875,7 @@
 						{
 							"id": "tWkIdDnHrE-ZUDhyg",
 							"name": "Psionic Overload",
-							"reference": "PSI23",
+							"reference": "PSI24",
 							"local_notes": "Anti-Psi ability. Overload a psi's abilities, causing them to manifest uncontrollably.",
 							"tags": [
 								"Anti-Psi",
@@ -1111,7 +1111,7 @@
 						{
 							"id": "tEDsCu_y_vpXEl2bt",
 							"name": "True Sight (Anti-Psi)",
-							"reference": "PSI23",
+							"reference": "PSI25",
 							"local_notes": "Anti-Psi ability. Can see through psionic illusions.",
 							"tags": [
 								"Anti-Psi",
@@ -2406,6 +2406,7 @@
 						{
 							"id": "tGg2X3mbY68hUg9Q-",
 							"name": "Dream Control Talent",
+							"reference": "PSI73",
 							"tags": [
 								"Dream Control",
 								"Mental",
@@ -2697,7 +2698,7 @@
 								{
 									"id": "tCysIXbu7MWSrHE-a",
 									"name": "Netrunning",
-									"reference": "PSI30",
+									"reference": "PSI31",
 									"local_notes": "Cyberpsi ability. You can project into and take over computer systems.  ",
 									"tags": [
 										"Cyberpsi",
@@ -2991,6 +2992,7 @@
 								{
 									"id": "tNo2MsSZ1oFuqUOeU",
 									"name": "Static Control",
+									"reference": "PSI35",
 									"local_notes": "Manipulate static electricity within <script>if(entity.exists) {$will} else {\"will-based\"}</script> ft",
 									"base_points": 1,
 									"calc": {
@@ -8328,6 +8330,7 @@
 						{
 							"id": "tDASF3HeYnJJc_iUH",
 							"name": "Psychometabolism Talent",
+							"reference": "PSI75",
 							"tags": [
 								"Mental",
 								"Power",
