@@ -264,7 +264,7 @@
 				},
 				{
 					"id": "eGtEX_z5HSScB-MFM",
-					"description": "Ointment: Fire Risistance",
+					"description": "Ointment: Fire Resistance",
 					"reference": "M216",
 					"tags": [
 						"Ointment"
@@ -349,7 +349,7 @@
 				},
 				{
 					"id": "eOhYZbNGHerHVsmtX",
-					"description": "Ointment: Fustration",
+					"description": "Ointment: Frustration",
 					"reference": "M215",
 					"tags": [
 						"Ointment"
@@ -1127,7 +1127,7 @@
 				},
 				{
 					"id": "e8qBnlznMdTTXk6Xj",
-					"description": "Pastille: Fustration",
+					"description": "Pastille: Frustration",
 					"reference": "M215",
 					"tags": [
 						"Pastille"
@@ -1701,7 +1701,7 @@
 				},
 				{
 					"id": "epl_sfIi9LQ26qr-U",
-					"description": "Potion: Fire Risistance",
+					"description": "Potion: Fire Resistance",
 					"reference": "M216",
 					"tags": [
 						"Potion"
@@ -1803,7 +1803,7 @@
 				},
 				{
 					"id": "e2u8WNHiROmuZU8-i",
-					"description": "Potion: Fustration",
+					"description": "Potion: Frustration",
 					"reference": "M215",
 					"tags": [
 						"Potion"
@@ -2733,7 +2733,7 @@
 				},
 				{
 					"id": "eqYsIH1TC_I5gEQIW",
-					"description": "Powder: Fire Risistance",
+					"description": "Powder: Fire Resistance",
 					"reference": "M216",
 					"tags": [
 						"Powder"
@@ -2818,7 +2818,7 @@
 				},
 				{
 					"id": "eEP4qyQ0wKkQwaYUU",
-					"description": "Powder: Fustration",
+					"description": "Powder: Frustration",
 					"reference": "M215",
 					"tags": [
 						"Powder"
