@@ -4124,6 +4124,74 @@
 					}
 				]
 			},
+			"weapons": [
+				{
+					"id": "WkCcUiUxrRSDL9yqL",
+					"sv": 1,
+					"damage": {
+						"type": "cut",
+						"base": "1d"
+					},
+					"usage": "Cutting",
+					"usage_notes": "+2 damage for 3 energy",
+					"accuracy": "1",
+					"range": "20/40",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d cut"
+					}
+				},
+				{
+					"id": "WhlBuvGkYJZ8ABu2c",
+					"sv": 1,
+					"damage": {
+						"type": "imp",
+						"base": "1d-1"
+					},
+					"usage": "Impaling",
+					"usage_notes": "+2 damage for 3 energy",
+					"accuracy": "1",
+					"range": "20/40",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Projectile"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d-1 imp"
+					}
+				}
+			],
 			"points": 1
 		},
 		{
