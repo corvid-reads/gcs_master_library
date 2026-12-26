@@ -6,6 +6,7 @@
 			"id": "tX0vpKwNuahAqUFXW",
 			"name": "Body Discipline (@DX-Based Skill@)",
 			"reference": "LTC1:16",
+			"reference_highlight": "Body Discipline (Skill)",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -26,6 +27,7 @@
 			"id": "tLyyD5gykaDv3Lv3T",
 			"name": "Can't Read Music",
 			"reference": "LTC1:19",
+			"reference_highlight": "New Quirk: Can’t Read Music",
 			"tags": [
 				"Mental",
 				"Quirk"
@@ -69,6 +71,7 @@
 			"id": "tZVoWw4pBR2MrhxmO",
 			"name": "Shorthand (@Form@)",
 			"reference": "LTC1:33",
+			"reference_highlight": "New Perk: Shorthand",
 			"tags": [
 				"Mental",
 				"Perk"

@@ -4806,6 +4806,7 @@
 			"id": "el5W38bGmDhsss8BQ",
 			"description": "Wizard's Staff",
 			"reference": "DF1:30",
+			"reference_highlight": "Wizard’s Staff",
 			"local_notes": "(Staff)",
 			"tags": [
 				"Melee Weapon"
@@ -4916,6 +4917,7 @@
 			"id": "ebjycV0dv82XPtkbb",
 			"description": "Wizard's Wand",
 			"reference": "DF1:30",
+			"reference_highlight": "Wizard’s Wand",
 			"local_notes": "(Staff)",
 			"tags": [
 				"Melee Weapon"

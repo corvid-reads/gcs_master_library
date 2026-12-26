@@ -2327,6 +2327,7 @@
 			"id": "eGNGoWDsZSBOnFsN7",
 			"description": "Wizard's Staff",
 			"reference": "DF1:30",
+			"reference_highlight": "Wizard’s Staff",
 			"local_notes": "(Staff)",
 			"tags": [
 				"Melee Weapon"
