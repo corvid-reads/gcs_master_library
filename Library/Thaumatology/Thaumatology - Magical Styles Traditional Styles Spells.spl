@@ -1,0 +1,874 @@
+{
+	"file_type": "spell_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "potn-dTM-iucOSACI",
+			"name": "Blasting Cry",
+			"reference": "MSTM6",
+			"local_notes": "Bodily Magic, The Way of the Mystic Assassin. Can't be parried, and does half damage when blocked",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "1 to Magery+1",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "script_prereq",
+								"script": "(entity.exists && [\"Ambidexterity\", \"Armor\", \"Balance\", \"Berserker\", \"Bladeturning\", \"Boost Dexterity\", \"Boost Health\", \"Boost Intelligence\", \"Boost Strength\", \"Catch Missile\", \"Grace\", \"Hide Emotion\", \"Light Tread\", \"Mage-Stealth\", \"Minor Healing\", \"Neutralize Poison\", \"See Invisible\", \"Slow Fall\", \"Stunning Cry\", \"Thunderclap\", \"Vigor\", \"Wallwalker\", \"Weaken\", \"Weightless Running\"].filter(name => entity.findSpells(name).length > 0).length < 8) ? \"Needs 8 third-level spells of Bodily Magic\" : \"\""
+							},
+							{
+								"type": "prereq_list",
+								"all": true,
+								"prereqs": [
+									{
+										"type": "prereq_list",
+										"all": false,
+										"prereqs": [
+											{
+												"type": "trait_prereq",
+												"has": true,
+												"name": {
+													"compare": "is",
+													"qualifier": "magery"
+												},
+												"level": {
+													"compare": "at_least",
+													"qualifier": 1
+												},
+												"notes": {
+													"compare": "does_not_contain",
+													"qualifier": "one college"
+												}
+											}
+										]
+									},
+									{
+										"type": "spell_prereq",
+										"sub_type": "name",
+										"has": true,
+										"qualifier": {
+											"compare": "is",
+											"qualifier": "stun"
+										},
+										"quantity": {
+											"compare": "at_least",
+											"qualifier": 1
+										}
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Blasting Cry)"
+						}
+					}
+				]
+			},
+			"weapons": [
+				{
+					"id": "W9D54IsfMF23C8-wR",
+					"sv": 1,
+					"damage": {
+						"type": "cr/point",
+						"base": "1d"
+					},
+					"accuracy": "5",
+					"range": "20/40",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Breath"
+							}
+						}
+					],
+					"calc": {
+						"damage": "1d cr/point"
+					}
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "pNnOh6IQpYlvpk8kv",
+			"name": "Great Shout",
+			"reference": "MSTM7",
+			"local_notes": "Bodily Magic. 1d cr per 2 points to all in a cone, 1/2D 10, Max 20, 10 yards wide. HT or stunned",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "2-4xMagery",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Ambidexterity\", \"Armor\", \"Balance\", \"Berserker\", \"Bladeturning\", \"Boost Dexterity\", \"Boost Health\", \"Boost Intelligence\", \"Boost Strength\", \"Catch Missile\", \"Grace\", \"Hide Emotion\", \"Light Tread\", \"Mage-Stealth\", \"Minor Healing\", \"Neutralize Poison\", \"See Invisible\", \"Slow Fall\", \"Stunning Cry\", \"Thunderclap\", \"Vigor\", \"Wallwalker\", \"Weaken\", \"Weightless Running\"].filter(name => entity.findSpells(name).length > 0).length < 8) ? \"Needs 8 third-level spells of Bodily Magic\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Great Shout)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pC7cSW-bR_--NP5yW",
+			"name": "Stunning Cry",
+			"reference": "MSTM7",
+			"local_notes": "Bodily Magic. Can only be dodged. Each point above 2 gives another -2 to HT",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "2 to 2+Magery",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "1 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Alertness\", \"Deflect Missile\", \"Detect Magic\", \"Great Haste\", \"Hardiness\", \"Hold Breath\", \"Hold Fast\", \"Know Illusion\", \"Lighten Burden\", \"Mage Sight\", \"Missile Shield\", \"Quick March\", \"Recover Energy\", \"Resist Poison\", \"Sense Foes\", \"Sense Mana\", \"Sense Spirit\", \"Shield\", \"Turn Blade\", \"Ward\"].filter(name => entity.findSpells(name).length > 0).length < 8) ? \"Needs 8 second-level spells of Bodily Magic\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Stunning Cry)"
+						}
+					}
+				]
+			},
+			"weapons": [
+				{
+					"id": "WTxjw0BpGOqzu1X_8",
+					"sv": 1,
+					"damage": {
+						"type": "HT-2 or stunned"
+					},
+					"accuracy": "3",
+					"range": "15/30",
+					"rate_of_fire": "1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -4
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Innate Attack"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Breath"
+							}
+						}
+					],
+					"calc": {
+						"damage": "HT-2 or stunned"
+					}
+				}
+			],
+			"points": 1
+		},
+		{
+			"id": "pb3S9sSYg3VsunEy3",
+			"name": "Weightless Running",
+			"reference": "MSTM7",
+			"local_notes": "Bodily Magic. -5 to be tracked",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Regular",
+			"casting_cost": "3",
+			"maintenance_cost": "1",
+			"casting_time": "1 sec",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Alertness\", \"Deflect Missile\", \"Detect Magic\", \"Great Haste\", \"Hardiness\", \"Hold Breath\", \"Hold Fast\", \"Know Illusion\", \"Lighten Burden\", \"Mage Sight\", \"Missile Shield\", \"Quick March\", \"Recover Energy\", \"Resist Poison\", \"Sense Foes\", \"Sense Mana\", \"Sense Spirit\", \"Shield\", \"Turn Blade\", \"Ward\"].filter(name => entity.findSpells(name).length > 0).length < 8) ? \"Needs 8 second-level spells of Bodily Magic\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Weightless Running)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pHwSpNKb0qMvLYAwY",
+			"name": "Create Dream Bubble",
+			"reference": "MSTM9",
+			"local_notes": "Dream Magic. The caster sleeps for the duration",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "5, +1/2 yd over 10 yd of radius",
+			"maintenance_cost": "Half",
+			"casting_time": "30 sec",
+			"duration": "30 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "dream sending"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "great hallucination"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Create Dream Bubble)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pAcYNBPHSEYfja2pw",
+			"name": "Incepted Dominance",
+			"reference": "MSTM10",
+			"local_notes": "Dream Magic. Up to 6 changes, 1 hour each. -4 to resist in a dream bubble",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"resist": "Will",
+			"casting_cost": "7",
+			"maintenance_cost": "-",
+			"casting_time": "30 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 2
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "dream projection"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Incepted Dominance)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pa9V-SABoZ0QLqxXT",
+			"name": "Shatter Silence",
+			"reference": "MSTM12",
+			"local_notes": "Spoken Word Magic. Range 10 yards",
+			"difficulty": "iq/h",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"resist": "Subject spell-6, +1/yd",
+			"casting_cost": "2",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Permanent",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Command\", \"Dullness\", \"Emotion Control\", \"Heat\", \"Loyalty\", \"Mass Daze\", \"Mental Stun\", \"Silence\", \"Sleep\", \"Undo\"].filter(name => entity.findSpells(name).length > 0).length < 6) ? \"Needs 6 third-level spells of Spoken Word Magic\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Shatter Silence)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p7RNAyzHuCCmqThbG",
+			"name": "Word of Devastation",
+			"reference": "MSTM12",
+			"local_notes": "Spoken Word Magic. Crushing incendiary explosion around the caster. +1 per die for double knockback, +2 per die for each extra level of Explosion, up to 2",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "2/die, at least 6",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Banish\", \"Charm\", \"Cool\", \"Dispel Magic\", \"Great Geas\", \"Knot\", \"Mass Suggestion\", \"Storm\", \"Suspend Magic\", \"Tide\", \"Warm\", \"Word of Stillness\"].filter(name => entity.findSpells(name).length > 0).length < 7) ? \"Needs 7 fifth-level spells of Spoken Word Magic\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Word of Devastation)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "peGNv5IpK0HfolvZM",
+			"name": "Word of Domination",
+			"reference": "MSTM12",
+			"local_notes": "Spoken Word Magic. Everyone within less than 75 yards. After 2d minutes a Will-2 roll every 10 seconds to shake it off",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"resist": "Lower of HT or Will, -5, +1/5 yd",
+			"casting_cost": "50",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "Special",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 3
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Banish\", \"Charm\", \"Cool\", \"Dispel Magic\", \"Great Geas\", \"Knot\", \"Mass Suggestion\", \"Storm\", \"Suspend Magic\", \"Tide\", \"Warm\", \"Word of Stillness\"].filter(name => entity.findSpells(name).length > 0).length < 7) ? \"Needs 7 fifth-level spells of Spoken Word Magic\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Word of Domination)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pqUU8_gxNlWCjBaL0",
+			"name": "Word of Stillness",
+			"reference": "MSTM13",
+			"local_notes": "Spoken Word Magic. Also a Blocking spell at -2",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"resist": "Will",
+			"casting_cost": "3/yd of radius, at least 9",
+			"maintenance_cost": "-",
+			"casting_time": "1 sec",
+			"duration": "1d+9 sec",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Cold\", \"Command Spirit\", \"Glib Tongue\", \"Lockmaster\", \"Magelock\", \"Mass Sleep\", \"Plant Control\", \"Shatter Silence\", \"Strengthen Will\", \"Suggestion\", \"Wind\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 5) ? \"Needs 5 fourth-level spells of Spoken Word Magic\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Word of Stillness)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pVFDGLFQOYlqlThmC",
+			"name": "Divination: Angelic Communion",
+			"reference": "MSTM17,M108",
+			"local_notes": "Theurgy. No modifiers for distance or the past",
+			"tags": [
+				"Knowledge"
+			],
+			"difficulty": "iq/h",
+			"college": [
+				"Knowledge"
+			],
+			"power_source": "Arcane",
+			"spell_class": "Info",
+			"casting_cost": "10",
+			"maintenance_cost": "-",
+			"casting_time": "1 hr",
+			"duration": "Instant",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Philosophy"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 14
+						}
+					},
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Thaumatology"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 14
+						}
+					},
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Theology"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 14
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Aura\", \"Great Ward\", \"Light\", \"Mage Sense\", \"Mage Sight\", \"Scroll\", \"Sense Mana\", \"Sense Spirit\"].filter(name => entity.findSpells(name).length > 0).length < 4) ? \"Needs 4 second-level spells of Theurgy\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Angelic Communion)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "p8QIBMMAyq1OQZURf",
+			"name": "Divine Invocation",
+			"reference": "MSTM17",
+			"local_notes": "Theurgy. Ends illusions, banishes demons and closes gates to hell-realms. Very high sanctity",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Area",
+			"casting_cost": "4",
+			"maintenance_cost": "4",
+			"casting_time": "5 min",
+			"duration": "1 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Theology"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 18
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Counterspell\", \"Detect Magic\", \"Identify Metal\", \"Know Illusion\", \"Scryguard\", \"Suspend Spell\", \"Ward\", \"Aura\", \"Great Ward\", \"Light\", \"Mage Sense\", \"Mage Sight\", \"Scroll\", \"Sense Mana\", \"Sense Spirit\", \"Analyze Magic\", \"Animation\", \"Awaken Craft Spirit\", \"Dispel Illusion\", \"Divination: Angelic Communion\", \"Divination: Astrology\", \"Divination: Numerology\", \"Mage Light\", \"Memorize\", \"Predict Weather\", \"Purify Food\", \"Recover Energy\", \"See Invisible\", \"Truthsayer\", \"Turn Spirit\", \"Animate Object\", \"Astral Vision\", \"Beacon\", \"Command Spirit\", \"Earthquake\", \"Magic Resistance\", \"Message\", \"Phase\", \"Planar Visit\", \"See Secrets\", \"Trace Teleport\", \"Astral Block\", \"Banish\", \"Bind Spirit\", \"Control Gate\", \"Create Gate\", \"Dispel Magic\", \"Drain Mana\", \"Enchant\", \"Entrap Spirit\", \"Golem\", \"Invisible Wizard Eye\", \"Know True Shape\", \"Manastone\", \"Pentagram\", \"Planar Summons\", \"Powerstone\", \"Recall\", \"Remove Curse\", \"Repel Spirits\", \"Restore Mana\", \"Scry Gate\", \"Seek Gate\", \"Suspend Magic\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 64) ? \"Needs 64 spells of the first five levels of Theurgy, all but Greater Summons\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Divine Invocation)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pxqkpe5P48kyy3UGz",
+			"name": "Greater Summons",
+			"reference": "MSTM17",
+			"local_notes": "Theurgy. Reaction roll: 15 or less destroys the casters, 16-18 does no harm, 19+ grants a wish",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "1,000",
+			"maintenance_cost": "-",
+			"casting_time": "5 min",
+			"duration": "Special",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Theology"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 18
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Animate Object\", \"Astral Vision\", \"Beacon\", \"Command Spirit\", \"Earthquake\", \"Magic Resistance\", \"Message\", \"Phase\", \"Planar Visit\", \"See Secrets\", \"Trace Teleport\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 6) ? \"Needs 6 fourth-level spells of Theurgy\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Greater Summons)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pl8NhH1X10bDZEyeS",
+			"name": "Temporary Henosis",
+			"reference": "MSTM18",
+			"local_notes": "Theurgy. +10 to IQ and many traits. Will-3 or mentally stunned at the end",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "8",
+			"maintenance_cost": "4",
+			"casting_time": "5 min",
+			"duration": "10 min",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Theology"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 18
+						}
+					},
+					{
+						"type": "script_prereq",
+						"script": "(entity.exists && [\"Counterspell\", \"Detect Magic\", \"Identify Metal\", \"Know Illusion\", \"Scryguard\", \"Suspend Spell\", \"Ward\", \"Aura\", \"Great Ward\", \"Light\", \"Mage Sense\", \"Mage Sight\", \"Scroll\", \"Sense Mana\", \"Sense Spirit\", \"Analyze Magic\", \"Animation\", \"Awaken Craft Spirit\", \"Dispel Illusion\", \"Divination: Angelic Communion\", \"Divination: Astrology\", \"Divination: Numerology\", \"Mage Light\", \"Memorize\", \"Predict Weather\", \"Purify Food\", \"Recover Energy\", \"See Invisible\", \"Truthsayer\", \"Turn Spirit\", \"Animate Object\", \"Astral Vision\", \"Beacon\", \"Command Spirit\", \"Earthquake\", \"Magic Resistance\", \"Message\", \"Phase\", \"Planar Visit\", \"See Secrets\", \"Trace Teleport\", \"Astral Block\", \"Banish\", \"Bind Spirit\", \"Control Gate\", \"Create Gate\", \"Dispel Magic\", \"Drain Mana\", \"Enchant\", \"Entrap Spirit\", \"Golem\", \"Invisible Wizard Eye\", \"Know True Shape\", \"Manastone\", \"Pentagram\", \"Planar Summons\", \"Powerstone\", \"Recall\", \"Remove Curse\", \"Repel Spirits\", \"Restore Mana\", \"Scry Gate\", \"Seek Gate\", \"Suspend Magic\"].filter(name => entity.findSpells().some(spell => spell.name === name || spell.name.startsWith(name + \" (\"))).length < 64) ? \"Needs 64 spells of the first five levels of Theurgy, all but Greater Summons\" : \"\""
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Temporary Henosis)"
+						}
+					}
+				]
+			},
+			"points": 1
+		},
+		{
+			"id": "pZsfsHwFJG9lrfZxA",
+			"name": "Create Advanced Poison",
+			"reference": "MSTM20",
+			"local_notes": "The Way of the Mystic Assassin. 2 HP, or 1d+2 HP and -4 to skills if HT fails. +2 for blood and digestive agent in one, +3 for contact agent",
+			"difficulty": "iq/vh",
+			"power_source": "Arcane",
+			"spell_class": "Special",
+			"casting_cost": "4 or more/dose",
+			"maintenance_cost": "-",
+			"casting_time": "5 sec",
+			"duration": "1 week",
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "prereq_list",
+						"all": false,
+						"prereqs": [
+							{
+								"type": "trait_prereq",
+								"has": true,
+								"name": {
+									"compare": "is",
+									"qualifier": "magery"
+								},
+								"level": {
+									"compare": "at_least",
+									"qualifier": 1
+								},
+								"notes": {
+									"compare": "does_not_contain",
+									"qualifier": "one college"
+								}
+							}
+						]
+					},
+					{
+						"type": "spell_prereq",
+						"sub_type": "name",
+						"has": true,
+						"qualifier": {
+							"compare": "is",
+							"qualifier": "poison food"
+						},
+						"quantity": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Secret Spell (Create Advanced Poison)"
+						}
+					}
+				]
+			},
+			"points": 1
+		}
+	]
+}
