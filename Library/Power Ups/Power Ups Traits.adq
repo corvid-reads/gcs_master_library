@@ -20538,6 +20538,20 @@
 			}
 		},
 		{
+			"id": "tXLlC2DfHLqe_sNHY",
+			"name": "Alternative Sexuality (@Details@)",
+			"reference": "PU6:26",
+			"tags": [
+				"Mental",
+				"Quirk",
+				"Social"
+			],
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
 			"id": "tKfaEA_-LQO4xUXiV",
 			"name": "Aloof",
 			"reference": "PU6:10",
