@@ -8231,12 +8231,8 @@
 					"amount": -2
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -2
 				},
 				{
@@ -9704,12 +9700,8 @@
 					"amount": -2
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -2
 				},
 				{
@@ -10546,12 +10538,8 @@
 					"amount": -2
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -2
 				},
 				{
@@ -26020,12 +26008,8 @@
 					"amount": -1
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -1
 				},
 				{
@@ -30115,12 +30099,8 @@
 					"amount": -2
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -2
 				},
 				{
@@ -35442,12 +35422,8 @@
 					"amount": -3
 				},
 				{
-					"type": "skill_bonus",
-					"selection_type": "skills_with_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "shadowing"
-					},
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
 					"amount": -3
 				},
 				{
