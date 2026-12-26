@@ -569,6 +569,24 @@
 					}
 				},
 				{
+					"id": "ez9GGBg3Vuo431xaN",
+					"description": "Ointment: Love",
+					"reference": "M219",
+					"tags": [
+						"Ointment"
+					],
+					"base_value": "900",
+					"base_weight": "0.2 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 900,
+						"extended_value": 900,
+						"weight": "0.2 lb",
+						"extended_weight": "0.2 lb"
+					}
+				},
+				{
 					"id": "eYwixSUABhemrIxOl",
 					"description": "Ointment: Luck",
 					"reference": "M216",
@@ -928,9 +946,9 @@
 			],
 			"calc": {
 				"value": 0,
-				"extended_value": 69390,
+				"extended_value": 70290,
 				"weight": "0 lb",
-				"extended_weight": "10.8 lb"
+				"extended_weight": "11 lb"
 			}
 		},
 		{
@@ -1228,6 +1246,24 @@
 					}
 				},
 				{
+					"id": "eScYR00nwa_dtKBbd",
+					"description": "Pastille: Love",
+					"reference": "M219",
+					"tags": [
+						"Pastille"
+					],
+					"base_value": "1800",
+					"base_weight": "0.075 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 1800,
+						"extended_value": 1800,
+						"weight": "0.075 lb",
+						"extended_weight": "0.075 lb"
+					}
+				},
+				{
 					"id": "eY-WBNuoFzutEfTZy",
 					"description": "Pastille: Luck",
 					"reference": "M216",
@@ -1434,9 +1470,9 @@
 			],
 			"calc": {
 				"value": 0,
-				"extended_value": 61940,
+				"extended_value": 63740,
 				"weight": "0 lb",
-				"extended_weight": "2.175 lb"
+				"extended_weight": "2.25 lb"
 			}
 		},
 		{
@@ -2056,6 +2092,24 @@
 					}
 				},
 				{
+					"id": "e-tUzkw-nBXRnjbU0",
+					"description": "Potion: Love",
+					"reference": "M219",
+					"tags": [
+						"Potion"
+					],
+					"base_value": "900",
+					"base_weight": "0.25 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 900,
+						"extended_value": 900,
+						"weight": "0.25 lb",
+						"extended_weight": "0.25 lb"
+					}
+				},
+				{
 					"id": "eORNicFYtlCFqnDxK",
 					"description": "Potion: Luck",
 					"reference": "M216",
@@ -2347,7 +2401,7 @@
 				{
 					"id": "ecaxzyXr_sKMD9x_m",
 					"description": "Potion: Universal Antidote",
-					"reference": "M219",
+					"reference": "M218",
 					"tags": [
 						"Potion"
 					],
@@ -2466,9 +2520,9 @@
 			],
 			"calc": {
 				"value": 0,
-				"extended_value": 117290,
+				"extended_value": 118190,
 				"weight": "0 lb",
-				"extended_weight": "15 lb"
+				"extended_weight": "15.25 lb"
 			}
 		},
 		{
@@ -3004,6 +3058,24 @@
 					}
 				},
 				{
+					"id": "e4ZeBCd3j5A0xOz-E",
+					"description": "Powder: Love",
+					"reference": "M219",
+					"tags": [
+						"Powder"
+					],
+					"base_value": "900",
+					"base_weight": "0.025 lb",
+					"quantity": 1,
+					"equipped": true,
+					"calc": {
+						"value": 900,
+						"extended_value": 900,
+						"weight": "0.025 lb",
+						"extended_weight": "0.025 lb"
+					}
+				},
+				{
 					"id": "e-hVtejXeh3zZ9IHa",
 					"description": "Powder: Luck",
 					"reference": "M216",
@@ -3278,7 +3350,7 @@
 				{
 					"id": "eIMn7xb3ZDTEYDTXP",
 					"description": "Powder: Universal Antidote",
-					"reference": "M219",
+					"reference": "M218",
 					"tags": [
 						"Powder"
 					],
@@ -3363,9 +3435,9 @@
 			],
 			"calc": {
 				"value": 0,
-				"extended_value": 57770,
+				"extended_value": 58670,
 				"weight": "0 lb",
-				"extended_weight": "1.3 lb"
+				"extended_weight": "1.325 lb"
 			}
 		},
 		{
