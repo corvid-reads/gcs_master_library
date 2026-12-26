@@ -12,6 +12,7 @@
 			"id": "mBBjYJsJc950bbsYl",
 			"name": "Sorcery",
 			"reference": "TSOR13",
+			"reference_highlight": "Sorcery:",
 			"local_notes": "Costs 1 FP to cast",
 			"cost_adj": "-15%"
 		}
