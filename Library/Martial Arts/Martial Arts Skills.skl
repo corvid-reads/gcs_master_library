@@ -4517,6 +4517,7 @@
 			"id": "qpfDO2rBZdkFCrPW4",
 			"name": "Wrench @Limb@",
 			"reference": "MA82,B334",
+			"reference_highlight": "Wrench (Limb)",
 			"tags": [
 				"Combat",
 				"Melee Combat",
