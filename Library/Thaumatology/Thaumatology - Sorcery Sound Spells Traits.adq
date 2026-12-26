@@ -656,6 +656,8 @@
 				{
 					"id": "MUB9GAjkFUuDVEAg9",
 					"name": "DR",
+					"reference": "SSS8",
+					"reference_highlight": "Mass Resist Sound",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -675,6 +677,7 @@
 							"id": "mW0XiEH0nuzwJnLPS",
 							"name": "DR 20",
 							"reference": "SSS8",
+							"reference_highlight": "DR Full Cost",
 							"cost_adj": "+40",
 							"disabled": true
 						},
@@ -682,6 +685,7 @@
 							"id": "mXbB3uCM2ZB-WW_Rz",
 							"name": "DR 30",
 							"reference": "SSS8",
+							"reference_highlight": "DR Full Cost",
 							"cost_adj": "+80",
 							"disabled": true
 						}
