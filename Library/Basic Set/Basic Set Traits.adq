@@ -22411,6 +22411,7 @@
 					"id": "mpdPfVA253BuoCirw",
 					"name": "Metal Armor Problems",
 					"reference": "T28",
+					"reference_highlight": "penalty for nearby metal",
 					"cost_adj": "-20%",
 					"affects": "levels_only",
 					"disabled": true
