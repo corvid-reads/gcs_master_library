@@ -155,6 +155,7 @@
 			"id": "mf7i7z44Gqp0HzqYE",
 			"name": "Cosmic",
 			"reference": "PU4:9",
+			"reference_highlight": "Cosmic, Complete maneuverability",
 			"local_notes": "Complete maneuverability, for Enhanced Move",
 			"cost_adj": "+50%"
 		},
@@ -162,6 +163,7 @@
 			"id": "mCVUoZjKvcJHZTO6R",
 			"name": "Cosmic",
 			"reference": "PU4:9",
+			"reference_highlight": "Cosmic, Instantaneous acceleration",
 			"local_notes": "Instantaneous acceleration, for Enhanced Move",
 			"cost_adj": "+50%"
 		},
@@ -169,6 +171,7 @@
 			"id": "moOCW2WbuwE679xNM",
 			"name": "Cosmic",
 			"reference": "PU4:9",
+			"reference_highlight": "Cosmic, Retained speed",
 			"local_notes": "Retained speed, for Enhanced Move",
 			"cost_adj": "+50%"
 		},
