@@ -610,9 +610,35 @@
 			}
 		},
 		{
+			"id": "tEh5OPH3MCcY7enoT",
+			"name": "Talent Perk (@Talent@)",
+			"reference": "PU3:19",
+			"local_notes": "No more levels than you have of the Talent. If the GM allows such perks",
+			"tags": [
+				"Mental",
+				"Perk"
+			],
+			"points_per_level": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "@Benefit@",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
+			}
+		},
+		{
 			"id": "tYlO9kaWNe9Dd5wT1",
 			"name": "Talent (Widget-Worker)",
-			"reference": "PU3:16",
+			"reference": "PU3:17",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -658,7 +684,7 @@
 							"features": [
 								{
 									"type": "conditional_modifier",
-									"situation": "Success at an appropriate covered skill lets you scround equipment for another skill and eliminates level of the penalty for improvised equipment. Shift rolls by level to avoid harm from tampering with mundane mechanisms.",
+									"situation": "Success at an appropriate covered skill lets you scrounge equipment for another skill and eliminates level of the penalty for improvised equipment. Shift rolls by level to avoid harm from tampering with mundane mechanisms.",
 									"amount": 1,
 									"per_level": true
 								}
@@ -829,7 +855,7 @@
 		{
 			"id": "tR-2MIwV5VyhQ3LDF",
 			"name": "Talent (Truth-Seeker)",
-			"reference": "PU3:16",
+			"reference": "PU3:17",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -2993,7 +3019,7 @@
 							"features": [
 								{
 									"type": "conditional_modifier",
-									"situation": "Bonus to resist seasicknes and reduce unfamiliarity penalties for system on an appropriate boat or ship. Bonus to Carousing and Streetwise in port towns.",
+									"situation": "Bonus to resist seasickness and reduce unfamiliarity penalties for system on an appropriate boat or ship. Bonus to Carousing and Streetwise in port towns.",
 									"amount": 1,
 									"per_level": true
 								}
@@ -3533,7 +3559,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "Popular Cultura"
+						"qualifier": "Popular Culture"
 					},
 					"amount": 1,
 					"per_level": true
@@ -4101,7 +4127,7 @@
 							"features": [
 								{
 									"type": "reaction_bonus",
-									"situation": "From psis and beleivers.",
+									"situation": "From psis and believers.",
 									"amount": 1,
 									"per_level": true
 								}
@@ -6118,7 +6144,7 @@
 							"features": [
 								{
 									"type": "conditional_modifier",
-									"situation": "Bonus to resist seasicknes",
+									"situation": "Bonus to resist seasickness",
 									"amount": 1,
 									"per_level": true
 								}
@@ -8013,7 +8039,7 @@
 		{
 			"id": "tgoqCmyodrzzAtV2l",
 			"name": "Talent (Forensics Whiz Kid)",
-			"reference": "PU3:16",
+			"reference": "PU3:17",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -11072,7 +11098,8 @@
 								{
 									"type": "conditional_modifier",
 									"situation": "Counteracts Familiarity for spacecraft.",
-									"amount": 1
+									"amount": 1,
+									"per_level": true
 								}
 							],
 							"disabled": true
@@ -11222,7 +11249,7 @@
 							"features": [
 								{
 									"type": "reaction_bonus",
-									"situation": "From those you serve with or command.",
+									"situation": "From other soldiers.",
 									"amount": 1,
 									"per_level": true
 								}
@@ -12057,7 +12084,7 @@
 			"reference": "PU3:6",
 			"tags": [
 				"Advantage",
-				"Physical",
+				"Mental",
 				"Talent"
 			],
 			"modifiers": [
@@ -12094,7 +12121,7 @@
 							"features": [
 								{
 									"type": "conditional_modifier",
-									"situation": "Counteract Time penalties (p. B176) when dealing with old sruff",
+									"situation": "Counteract Time penalties (p. B176) when dealing with old stuff",
 									"amount": 1,
 									"per_level": true
 								}
@@ -12195,7 +12222,7 @@
 			"reference": "PU3:6",
 			"tags": [
 				"Advantage",
-				"Physical",
+				"Mental",
 				"Talent"
 			],
 			"modifiers": [
@@ -12290,7 +12317,7 @@
 			"reference": "PU3:6",
 			"tags": [
 				"Advantage",
-				"Physical",
+				"Mental",
 				"Talent"
 			],
 			"points_per_level": 5,
@@ -15549,6 +15576,36 @@
 			"base_points": -1,
 			"calc": {
 				"points": -1
+			}
+		},
+		{
+			"id": "ttYfzL3L9Hx2TBAW1",
+			"name": "Job Training (@Job@)",
+			"reference": "PU3:25",
+			"local_notes": "+1 per level to the skills on the template of this job, while you work in it full-time",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Talent"
+			],
+			"modifiers": [
+				{
+					"id": "mBl2RCtcndoYMlXix",
+					"name": "Skills on the Template",
+					"reference": "PU3:26",
+					"local_notes": "One level for every two skills, rounded up",
+					"cost_adj": "+1",
+					"affects": "levels_only",
+					"levels": 1
+				}
+			],
+			"max_levels": "4",
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 1,
+				"level": 1,
+				"current_level": 1
 			}
 		},
 		{
