@@ -13706,6 +13706,20 @@
 				"Quirk",
 				"Supernatural"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Magery"
+						}
+					}
+				]
+			},
 			"base_points": -1,
 			"calc": {
 				"points": -1
@@ -15586,6 +15600,24 @@
 				"Quirk",
 				"Social"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Diplomacy"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
 			"base_points": -1,
 			"calc": {
 				"points": -1
@@ -15600,6 +15632,24 @@
 				"Quirk",
 				"Social"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Streetwise"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
 			"base_points": -1,
 			"calc": {
 				"points": -1
@@ -15614,6 +15664,24 @@
 				"Quirk",
 				"Social"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Sex Appeal"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
 			"base_points": -1,
 			"calc": {
 				"points": -1
@@ -15628,6 +15696,24 @@
 				"Quirk",
 				"Social"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Intimidation"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
 			"base_points": -1,
 			"calc": {
 				"points": -1
@@ -15642,6 +15728,24 @@
 				"Quirk",
 				"Social"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Fast-Talk"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
 			"base_points": -1,
 			"calc": {
 				"points": -1
@@ -15656,6 +15760,28 @@
 				"Quirk",
 				"Social"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Savoir-Faire"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						},
+						"specialization": {
+							"compare": "is",
+							"qualifier": "High Society"
+						}
+					}
+				]
+			},
 			"base_points": -1,
 			"calc": {
 				"points": -1
@@ -18210,6 +18336,36 @@
 				"Mental",
 				"Quirk"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": false,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Singing"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Musical Instrument"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
 			"base_points": -1,
 			"calc": {
 				"points": -1
