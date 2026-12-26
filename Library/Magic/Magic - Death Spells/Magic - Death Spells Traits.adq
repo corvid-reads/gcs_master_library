@@ -14,6 +14,8 @@
 				{
 					"id": "Mv2R8Q7cpLv76__yR",
 					"name": "Degree of Resistance",
+					"reference": "MDS6",
+					"reference_highlight": "Resistant to Death Curses",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -34,6 +36,7 @@
 							"id": "mYNgrUcbmhk9gOfel",
 							"name": "+8 to all rolls to resist",
 							"reference": "MDS6",
+							"reference_highlight": "Resistant to Death Curses (+8)",
 							"cost_adj": "+5",
 							"features": [
 								{
@@ -48,6 +51,7 @@
 							"id": "mwspAH-HIdaDCyLa6",
 							"name": "+3 to all rolls to resist",
 							"reference": "MDS6",
+							"reference_highlight": "Resistant to Death Curses (+3)",
 							"cost_adj": "+3",
 							"features": [
 								{
@@ -85,6 +89,8 @@
 				{
 					"id": "Mfh33axEeOGb_bwlE",
 					"name": "Degree of Resistance",
+					"reference": "MDS6",
+					"reference_highlight": "Resistant to Death Spells",
 					"choice": {
 						"type": "count",
 						"qualifier": {
@@ -105,6 +111,7 @@
 							"id": "mk1euv4jK7eM2NX5n",
 							"name": "+8 to all rolls to resist",
 							"reference": "MDS6",
+							"reference_highlight": "Resistant to Death Curses (+8)",
 							"cost_adj": "+2",
 							"features": [
 								{
@@ -119,6 +126,7 @@
 							"id": "mUgN-ZH_0qGozpsc0",
 							"name": "+3 to all rolls to resist",
 							"reference": "MDS6",
+							"reference_highlight": "Resistant to Death Curses (+3)",
 							"cost_adj": "+1",
 							"features": [
 								{
