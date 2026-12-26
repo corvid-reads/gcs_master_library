@@ -22197,7 +22197,7 @@
 					"id": "mULdZajXDTi7_0tqT",
 					"name": "Cyclical Magery (Astrological)",
 					"reference": "T23",
-					"reference_highlight": "Ceremonial Magery",
+					"reference_highlight": "Astrological:",
 					"cost_adj": "-80%",
 					"affects": "levels_only",
 					"disabled": true
@@ -23033,7 +23033,7 @@
 				{
 					"id": "mhIjjSLymmoPQZkiq",
 					"name": "One College",
-					"reference": "T61,B67",
+					"reference": "B67,T61",
 					"local_notes": "@College@",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -23041,7 +23041,7 @@
 				{
 					"id": "m7ne7ZwQkP2izejjb",
 					"name": "Limited Colleges (2 Colleges)",
-					"reference": "T61,T25",
+					"reference": "T25,T61",
 					"reference_highlight": "Limited Colleges",
 					"local_notes": "@Colleges@",
 					"cost_adj": "-30%",
@@ -23050,7 +23050,7 @@
 				{
 					"id": "mlPwTAak8sCMWTchn",
 					"name": "Limited Colleges (3 Colleges)",
-					"reference": "T61,T25",
+					"reference": "T25,T61",
 					"reference_highlight": "Limited Colleges",
 					"local_notes": "@Colleges@",
 					"cost_adj": "-20%",
@@ -23059,7 +23059,7 @@
 				{
 					"id": "mpyA3QnElU0Qyme8z",
 					"name": "Limited Colleges (4 Colleges)",
-					"reference": "T61,T25",
+					"reference": "T25,T61",
 					"reference_highlight": "Limited Colleges",
 					"local_notes": "@Colleges@",
 					"cost_adj": "-10%",
@@ -23110,7 +23110,7 @@
 				{
 					"id": "mk4eD_AwLG20sV4bD",
 					"name": "One College",
-					"reference": "T61,B67",
+					"reference": "B67,T61",
 					"local_notes": "@College@",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -23118,7 +23118,7 @@
 				{
 					"id": "mb_dBmxMdggzfF7RY",
 					"name": "Limited Colleges (2 Colleges)",
-					"reference": "T61,T25",
+					"reference": "T25,T61",
 					"reference_highlight": "Limited Colleges",
 					"local_notes": "@Colleges@",
 					"cost_adj": "-30%",
@@ -23127,7 +23127,7 @@
 				{
 					"id": "my4mQCZJhHjPibSDq",
 					"name": "Limited Colleges (3 Colleges)",
-					"reference": "T61,T25",
+					"reference": "T25,T61",
 					"reference_highlight": "Limited Colleges",
 					"local_notes": "@Colleges@",
 					"cost_adj": "-20%",
@@ -23136,7 +23136,7 @@
 				{
 					"id": "m8wSx_TQ7Mwg7h3A4",
 					"name": "Limited Colleges (4 Colleges)",
-					"reference": "T61,T25",
+					"reference": "T25,T61",
 					"reference_highlight": "Limited Colleges",
 					"local_notes": "@Colleges@",
 					"cost_adj": "-10%",
