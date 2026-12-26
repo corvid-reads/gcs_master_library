@@ -3521,7 +3521,7 @@
 					},
 					"specialization": {
 						"compare": "is",
-						"qualifier": "Popular Cultura"
+						"qualifier": "Popular Culture"
 					},
 					"amount": 1,
 					"per_level": true
@@ -11060,7 +11060,8 @@
 								{
 									"type": "conditional_modifier",
 									"situation": "Counteracts Familiarity for spacecraft.",
-									"amount": 1
+									"amount": 1,
+									"per_level": true
 								}
 							],
 							"disabled": true
@@ -11210,7 +11211,7 @@
 							"features": [
 								{
 									"type": "reaction_bonus",
-									"situation": "From those you serve with or command.",
+									"situation": "From other soldiers.",
 									"amount": 1,
 									"per_level": true
 								}
