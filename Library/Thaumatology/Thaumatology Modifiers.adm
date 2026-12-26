@@ -6,35 +6,32 @@
 			"id": "mwNdXI2QpUJHxbcZl",
 			"name": "Bardic Arts",
 			"reference": "T204",
-			"local_notes": "Only while you sing or play, and on those who hear it",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "m174oh-PeImzLXAT7",
 			"name": "Can Be Wielded",
 			"reference": "T119",
-			"local_notes": "Needs Compartmentalized Mind (Dedicated Controls). You can attack by yourself, too",
 			"cost_adj": "+20%"
 		},
 		{
 			"id": "m2DZK279k9DysTQq6",
 			"name": "Elemental Command",
 			"reference": "T204",
-			"local_notes": "Requires elemental power",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mI3dKklsk992xT9nJ",
 			"name": "Must Be Wielded",
 			"reference": "T119",
-			"local_notes": "Needs Compartmentalized Mind (Dedicated Controls). You can hold back your attack from the wielder",
+			"local_notes": "You can hold back your attack from the wielder",
 			"cost_adj": "-20%"
 		},
 		{
 			"id": "mlD2BzbGqlnLclAmQ",
 			"name": "Must Be Wielded",
 			"reference": "T119",
-			"local_notes": "Needs Compartmentalized Mind (Dedicated Controls). Anyone can wield you at full power",
+			"local_notes": "Anyone can wield you at full power",
 			"cost_adj": "-30%"
 		},
 		{
@@ -48,14 +45,12 @@
 			"id": "mysKm46l3BdFcaESi",
 			"name": "Plane-Walking",
 			"reference": "T206",
-			"local_notes": "Special countermeasures",
 			"cost_adj": "-5%"
 		},
 		{
 			"id": "mj9OStVuJh0ws3eZR",
 			"name": "Reincarnate",
 			"reference": "T206",
-			"local_notes": "Only what you can recall from past lives",
 			"cost_adj": "-10%"
 		},
 		{

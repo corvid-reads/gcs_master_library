@@ -6,7 +6,7 @@
 			"id": "eMRfHzxMNiGNq62yt",
 			"description": "Laboratory, Excellent (Alchemy)",
 			"reference": "T102",
-			"local_notes": "+TL/2 to Alchemy. Fills 200 square feet",
+			"local_notes": "+TL/2 to Alchemy",
 			"tags": [
 				"Tools"
 			],
@@ -24,7 +24,6 @@
 			"id": "eLbtJeKS02S_fHxQ1",
 			"description": "Laboratory, Home (Alchemy)",
 			"reference": "T102",
-			"local_notes": "Fills a sturdy table",
 			"tags": [
 				"Tools"
 			],
@@ -42,7 +41,7 @@
 			"id": "eNJcH-ewrByFW5YLY",
 			"description": "Laboratory, Professional-Grade (Alchemy)",
 			"reference": "T102",
-			"local_notes": "+1 to Alchemy. Fills 100 square feet",
+			"local_notes": "+1 to Alchemy",
 			"tags": [
 				"Tools"
 			],
