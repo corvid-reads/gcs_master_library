@@ -4861,7 +4861,7 @@
 								},
 								{
 									"id": "mzCOocuUd3pqsoXfp",
-									"name": "Psychic Hunches_4",
+									"name": "Spirit Communication_4",
 									"local_notes": "Others can see the spirits you're speaking with.",
 									"cost_adj": "28",
 									"disabled": true
@@ -5275,7 +5275,7 @@
 							"modifiers": [
 								{
 									"id": "m60396mQ1c5TRHGYh",
-									"name": "Astral Projection",
+									"name": "Probability Alteration",
 									"cost_adj": "-10%"
 								}
 							],
@@ -6882,13 +6882,14 @@
 								{
 									"id": "mhgZqF09mZrNNsUcp",
 									"name": "Steal Energy_4",
+									"local_notes": "4 seconds",
 									"cost_adj": "39",
 									"disabled": true
 								},
 								{
 									"id": "mHPxoUgu12MBFs58E",
 									"name": "Steal Energy_5",
-									"local_notes": "4 seconds",
+									"local_notes": "2 seconds",
 									"cost_adj": "42",
 									"disabled": true
 								},
@@ -8588,7 +8589,7 @@
 									"id": "t6KaDenNI5G5lLm_U",
 									"name": "Telesend",
 									"reference": "PSI60",
-									"local_notes": "Communication ability. You can read project your thoughts into another's mind. ",
+									"local_notes": "Communication ability. You can project your thoughts into another's mind.",
 									"tags": [
 										"Communication",
 										"Mental",
@@ -9203,8 +9204,8 @@
 										{
 											"id": "mL2Y-wGx-Xj8UU8Rc",
 											"name": "Suggestion_5",
-											"reference": "B241",
-											"local_notes": "Use long-distance modifiers p. B241",
+											"reference": "BX550",
+											"local_notes": "Use range penalties p. B550",
 											"cost_adj": "50",
 											"disabled": true
 										},
@@ -9564,7 +9565,7 @@
 										{
 											"id": "m5vmV4tDqjHlYX8VL",
 											"name": "Mental Stab_3",
-											"local_notes": "Mental Blow at range; -1 penalty/yard distance",
+											"local_notes": "Mental Stab at range; -1 penalty/yard distance",
 											"cost_adj": "52",
 											"disabled": true
 										},
@@ -10519,7 +10520,7 @@
 								{
 									"id": "mBYnIb4VGpkZ_gxsW",
 									"name": "Portersense_4",
-									"local_notes": "Passively know the direction and distance to the teleportation activity. ",
+									"local_notes": "You know the direction, distance and ability of the teleportation activity.",
 									"cost_adj": "16",
 									"disabled": true
 								}

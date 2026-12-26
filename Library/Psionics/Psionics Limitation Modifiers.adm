@@ -14,7 +14,7 @@
 			"name": "Immediate Preparation Required",
 			"reference": "PSI20",
 			"local_notes": "1 hour, Weakened without preparation",
-			"cost_adj": "-36%"
+			"cost_adj": "-38%"
 		},
 		{
 			"id": "mZdZgTCgbI3NPJ_Vo",
@@ -46,14 +46,14 @@
 		},
 		{
 			"id": "mNTyAK4XjZkRNxGpw",
-			"name": "Preparation Required",
+			"name": "Immediate Preparation Required",
 			"reference": "PSI20",
 			"local_notes": "10 minutes",
 			"cost_adj": "-45%"
 		},
 		{
 			"id": "mbCxwwHK8UUlb787_",
-			"name": "Preparation Required",
+			"name": "Immediate Preparation Required",
 			"reference": "PSI20",
 			"local_notes": "10 minutes, Weakened without preparation",
 			"cost_adj": "-23%"
