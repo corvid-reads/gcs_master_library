@@ -480,6 +480,7 @@
 			"id": "t3VJc4m4DymGy1nR1",
 			"name": "Timid",
 			"reference": "PU6:18",
+			"reference_highlight": "Timid:",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -12713,6 +12714,7 @@
 			"id": "tYhROw4Bspo-WULOX",
 			"name": "Susceptible to @Item@",
 			"reference": "PU6:24",
+			"reference_highlight": "Susceptible to (Item)",
 			"tags": [
 				"Physical",
 				"Quirk"
@@ -12931,6 +12933,7 @@
 			"id": "t-vFZE_C0bKelTeAy",
 			"name": "Substance Intolerance (@Subject@)",
 			"reference": "PU6:25",
+			"reference_highlight": "Substance Intolerance",
 			"tags": [
 				"Physical",
 				"Quirk"
@@ -13223,6 +13226,7 @@
 			"id": "t9evrAEGzC8MJkqBv",
 			"name": "Spell Susceptibility (@Spell@)",
 			"reference": "PU6:34",
+			"reference_highlight": "Spell Susceptibility",
 			"tags": [
 				"Quirk",
 				"Supernatural"
@@ -16322,6 +16326,7 @@
 			"id": "ty7_RrNFxnC_5l2y6",
 			"name": "Inappropriate Manner (Wishy-Washy)",
 			"reference": "PU6:15",
+			"reference_highlight": "Wishy-Washy",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -16354,6 +16359,7 @@
 			"id": "tm4gvmsWpMRqq1Zkm",
 			"name": "Inappropriate Manner (Scummy)",
 			"reference": "PU6:15",
+			"reference_highlight": "Scummy",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -16386,6 +16392,7 @@
 			"id": "tf_k0-pbDVRFaA3eR",
 			"name": "Inappropriate Manner (Salacious)",
 			"reference": "PU6:15",
+			"reference_highlight": "Salacious",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -16418,6 +16425,7 @@
 			"id": "t6nJfTp3DPQ1qz8gQ",
 			"name": "Inappropriate Manner (Pushy)",
 			"reference": "PU6:15",
+			"reference_highlight": "Pushy",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -16450,6 +16458,7 @@
 			"id": "tqfs2Wpu7CIXY8H8f",
 			"name": "Inappropriate Manner (Oily)",
 			"reference": "PU6:15",
+			"reference_highlight": "Oily",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -16482,6 +16491,7 @@
 			"id": "tE6fRz4FvQRKz7Gyi",
 			"name": "Inappropriate Manner (Aristocratic)",
 			"reference": "PU6:15",
+			"reference_highlight": "Aristocratic",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -17123,6 +17133,7 @@
 			"id": "tGHsMElCLWWNd9CPD",
 			"name": "Hated by @Group@",
 			"reference": "PU6:33",
+			"reference_highlight": "Hated by (Group)",
 			"tags": [
 				"Quirk",
 				"Social"
@@ -18151,6 +18162,7 @@
 			"id": "tLiJCOadxUCJd8a0r",
 			"name": "Dull Taste and Smell",
 			"reference": "PU6:22",
+			"reference_highlight": "Dull Taste or Smell",
 			"tags": [
 				"Physical",
 				"Quirk"
@@ -18191,6 +18203,7 @@
 			"id": "tXBvj8ebqsxafApBa",
 			"name": "Dull Smell",
 			"reference": "PU6:22",
+			"reference_highlight": "Dull Smell:",
 			"tags": [
 				"Physical",
 				"Quirk"
@@ -21102,6 +21115,7 @@
 			"id": "tXLlC2DfHLqe_sNHY",
 			"name": "Alternative Sexuality (@Details@)",
 			"reference": "PU6:26",
+			"reference_highlight": "Alternative Sexuality Quirks",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -21408,6 +21422,7 @@
 			"id": "twn6xi1oPbjOgPip_",
 			"name": "@Mitigated Disadvantage@",
 			"reference": "PU6:11",
+			"reference_highlight": "Mitigated Disadvantage",
 			"local_notes": "Mitigated @Disadvantage@",
 			"tags": [
 				"Quirk"
@@ -21421,6 +21436,7 @@
 			"id": "t22BmBtcIvbGV0tnb",
 			"name": "@Missing Disadvantage@",
 			"reference": "PU6:15",
+			"reference_highlight": "Missing Disadvantage",
 			"tags": [
 				"Mental",
 				"Quirk",
@@ -21442,6 +21458,7 @@
 			"id": "tHDET5sg-WQArNt_X",
 			"name": "@Mirror-Image Disadvantages@",
 			"reference": "PU6:11",
+			"reference_highlight": "Mirror-Image Disadvantages",
 			"local_notes": "Mirror-Image @Disadvantage@ and @Opposite Disadvantage@",
 			"tags": [
 				"Quirk"
@@ -21455,6 +21472,7 @@
 			"id": "tyhmUcBjZ_bY73prZ",
 			"name": "@Extremely Limited Disadvantage@",
 			"reference": "PU6:10",
+			"reference_highlight": "Extremely Limited Disadvantage",
 			"local_notes": "Extremely Limited @Disadvantage@",
 			"tags": [
 				"Quirk"
@@ -21483,6 +21501,7 @@
 			"id": "t5Cze8vFh5l5NDjSn",
 			"name": "@Disadvantage Embellishment@",
 			"reference": "PU6:9",
+			"reference_highlight": "Disadvantage Embellishment",
 			"local_notes": "Embellishment of @Disadvantage@",
 			"tags": [
 				"Quirk"
