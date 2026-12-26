@@ -13,11 +13,14 @@
 			"id": "T9VKz_UdRiDbKosF8",
 			"name": "Meta-Trait: Body of Leaves",
 			"reference": "MPS11",
+			"reference_highlight": "Body of Leaves Meta-Trait",
 			"container_type": "meta_trait",
 			"children": [
 				{
 					"id": "tf9CWEinq-yC6I9we",
 					"name": "Affected by Plant Spells",
+					"reference": "MPS11",
+					"reference_highlight": "Body of Leaves Meta-Trait",
 					"tags": [
 						"Disadvantage",
 						"Supernatural"
@@ -35,6 +38,7 @@
 					},
 					"name": "Cannot Speak (Mute)",
 					"reference": "B125",
+					"reference_highlight": "Cannot Speak:",
 					"tags": [
 						"Disadvantage",
 						"Language",
@@ -94,6 +98,7 @@
 							},
 							"name": "Controllable",
 							"reference": "P43",
+							"reference_highlight": "Controllable:",
 							"cost_adj": "20%",
 							"disabled": true
 						},
@@ -113,6 +118,7 @@
 							"id": "mA37i0F0qrwspUmn_",
 							"name": "Accessibility",
 							"reference": "MPS11",
+							"reference_highlight": "Chameleon 6",
 							"local_notes": "Only where a pile of leaves could be found",
 							"cost_adj": "-60%"
 						}
@@ -135,6 +141,7 @@
 					},
 					"name": "Decreased Basic Move",
 					"reference": "B17",
+					"reference_highlight": "±5 points per ±1 yard/second",
 					"tags": [
 						"Attribute",
 						"Disadvantage",
@@ -166,6 +173,7 @@
 					},
 					"name": "Decreased Strength",
 					"reference": "B14",
+					"reference_highlight": "Strength (ST)",
 					"tags": [
 						"Attribute",
 						"Disadvantage",
@@ -197,6 +205,7 @@
 					},
 					"name": "Doesn't Breathe",
 					"reference": "B49",
+					"reference_highlight": "Doesn’t Breathe P X",
 					"tags": [
 						"Advantage",
 						"Exotic",
@@ -212,6 +221,7 @@
 							},
 							"name": "Gills",
 							"reference": "B49",
+							"reference_highlight": "Gills:",
 							"cost_adj": "-50%",
 							"disabled": true
 						},
@@ -224,6 +234,7 @@
 							},
 							"name": "Gills",
 							"reference": "B49",
+							"reference_highlight": "Gills:",
 							"local_notes": "Suffocates in air",
 							"cost_adj": "-20",
 							"disabled": true
@@ -237,6 +248,7 @@
 							},
 							"name": "Oxygen Absorption",
 							"reference": "B49",
+							"reference_highlight": "Oxygen Absorption:",
 							"cost_adj": "-25%",
 							"disabled": true
 						},
@@ -332,6 +344,7 @@
 					},
 					"name": "Extra Hit Points",
 					"reference": "B16",
+					"reference_highlight": "Hit Points (HP)",
 					"tags": [
 						"Advantage",
 						"Attribute",
@@ -346,6 +359,8 @@
 								"id": "mqEqL_Dr0_K5dpADa"
 							},
 							"name": "Size",
+							"reference": "B16",
+							"reference_highlight": "Hit Points (HP)",
 							"cost_adj": "-10%",
 							"levels": 1,
 							"disabled": true
@@ -377,6 +392,7 @@
 					},
 					"name": "Flexibility (Double-Jointed)",
 					"reference": "B56",
+					"reference_highlight": "Double-Jointed",
 					"tags": [
 						"Advantage",
 						"Physical"
@@ -429,6 +445,7 @@
 					},
 					"name": "Fragile (Combustible)",
 					"reference": "B136",
+					"reference_highlight": "Combustible",
 					"tags": [
 						"Disadvantage",
 						"Exotic",
@@ -463,6 +480,7 @@
 							},
 							"name": "Diffuse",
 							"reference": "B60",
+							"reference_highlight": "Diffuse:",
 							"local_notes": "Immune to crippling injuries. Brain, Vitals and Groin cannot be targeted. Most foes cannot slam or grapple you (GM's decision). Do not bleed. Unaffected by blood-borne toxins. Immune to attacks that rely on cutting off blood to part of your body. Impaling and piercing attacks of any size never do more than 1 HP of injury, regardless of penetrating damage. Other attacks never do more than 2 HP of injury. Exception: Area-effect, cone, and explosion attacks cause normal injury",
 							"cost_adj": "100"
 						},
@@ -475,6 +493,7 @@
 							},
 							"name": "Homogenous",
 							"reference": "B60",
+							"reference_highlight": "Homogenous:",
 							"local_notes": "Altered wound modifiers: imp & pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
 							"cost_adj": "40",
 							"disabled": true
@@ -501,6 +520,7 @@
 							},
 							"name": "No Brain",
 							"reference": "B61",
+							"reference_highlight": "No Brain:",
 							"local_notes": "Brain cannot be targeted. Blows to the skull or eye are treated like blows to the face, except that eye injury can still cripple the eye",
 							"cost_adj": "5",
 							"disabled": true
@@ -514,6 +534,7 @@
 							},
 							"name": "No Eyes",
 							"reference": "B61",
+							"reference_highlight": "No Eyes:",
 							"local_notes": "Eyes may not be targeted. Immune to blinding attacks",
 							"cost_adj": "5",
 							"disabled": true
@@ -540,6 +561,7 @@
 							},
 							"name": "No Neck",
 							"reference": "B61",
+							"reference_highlight": "No Neck:",
 							"local_notes": "Neck may not be targeted and cannot be decapitated, choked or strangled",
 							"cost_adj": "5",
 							"disabled": true
@@ -566,6 +588,7 @@
 							},
 							"name": "Unliving",
 							"reference": "B61",
+							"reference_highlight": "Unliving:",
 							"local_notes": "Altered wound modifiers: imp & pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
 							"cost_adj": "20",
 							"disabled": true
@@ -584,6 +607,7 @@
 					},
 					"name": "No Fine Manipulators",
 					"reference": "B145",
+					"reference_highlight": "No Fine Manipulators:",
 					"tags": [
 						"Disadvantage",
 						"Exotic",
@@ -615,6 +639,7 @@
 					},
 					"name": "No Legs (Slithers)",
 					"reference": "B145",
+					"reference_highlight": "Bounces, Rolls, or Slithers:",
 					"tags": [
 						"Disadvantage",
 						"Exotic",
@@ -675,6 +700,8 @@
 								"id": "MGyIDWYhCz-5AW2gB"
 							},
 							"name": "Rarity",
+							"reference": "B81",
+							"reference_highlight": "Very Common:",
 							"choice": {
 								"type": "count",
 								"qualifier": {
@@ -692,6 +719,7 @@
 									},
 									"name": "Very Common",
 									"reference": "B81",
+									"reference_highlight": "Very Common:",
 									"local_notes": "Metabolic Hazards, etc.",
 									"cost_adj": "30",
 									"hide_notes": true
@@ -705,6 +733,7 @@
 									},
 									"name": "Common",
 									"reference": "B81",
+									"reference_highlight": "Common:",
 									"local_notes": "Poison, Sickness, etc.",
 									"cost_adj": "15",
 									"hide_notes": true,
@@ -719,6 +748,7 @@
 									},
 									"name": "Occasional",
 									"reference": "B81",
+									"reference_highlight": "Occasional:",
 									"local_notes": "Disease, Ingested Poison, etc.",
 									"cost_adj": "10",
 									"hide_notes": true,
@@ -733,6 +763,7 @@
 									},
 									"name": "Rare",
 									"reference": "B81",
+									"reference_highlight": "Rare:",
 									"local_notes": "Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.",
 									"cost_adj": "5",
 									"hide_notes": true,
@@ -748,6 +779,8 @@
 								"id": "Mc2JdY_D7kro2JsLp"
 							},
 							"name": "Degree of Resistance",
+							"reference": "B81",
+							"reference_highlight": "Immunity",
 							"choice": {
 								"type": "count",
 								"qualifier": {
@@ -883,6 +916,7 @@
 					},
 					"name": "Taboo Trait (@Trait@)",
 					"reference": "B261",
+					"reference_highlight": "Taboo Trait",
 					"tags": [
 						"Exotic",
 						"Mental",
@@ -922,6 +956,8 @@
 								"id": "MmwqWrfMAqRDdavTi"
 							},
 							"name": "Rarity",
+							"reference": "B161",
+							"reference_highlight": "Vulnerability",
 							"choice": {
 								"type": "count",
 								"qualifier": {
@@ -1073,6 +1109,8 @@
 								"id": "MamCAhXrCzdeu1OTV"
 							},
 							"name": "Wounding Multiplier",
+							"reference": "B161",
+							"reference_highlight": "Vulnerability",
 							"choice": {
 								"type": "count",
 								"qualifier": {
@@ -1090,6 +1128,7 @@
 									},
 									"name": "x2",
 									"reference": "B161",
+									"reference_highlight": "Wounding Multiplier",
 									"cost_adj": "x2",
 									"show_in_title": true
 								},
@@ -1102,6 +1141,7 @@
 									},
 									"name": "x3",
 									"reference": "B161",
+									"reference_highlight": "Wounding Multiplier",
 									"cost_adj": "x3",
 									"show_in_title": true,
 									"disabled": true
@@ -1115,6 +1155,7 @@
 									},
 									"name": "x4",
 									"reference": "B161",
+									"reference_highlight": "Wounding Multiplier",
 									"cost_adj": "x4",
 									"show_in_title": true,
 									"disabled": true

@@ -28144,6 +28144,7 @@
 					"id": "m4sm_dvxU43NntUOy",
 					"name": "Specialized",
 					"reference": "P77,MPS8",
+					"reference_highlight": "Specialized:",
 					"local_notes": "All terrestrial plants",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -28152,6 +28153,7 @@
 					"id": "mSugr4MFaytLymB1i",
 					"name": "Specialized",
 					"reference": "P77,MPS8",
+					"reference_highlight": "Specialized:",
 					"local_notes": "All aquatic plants",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -28160,6 +28162,7 @@
 					"id": "mc5I--zNxvxpMF72m",
 					"name": "Specialized",
 					"reference": "P77,MPS8",
+					"reference_highlight": "Specialized:",
 					"local_notes": "@Large Subset: Herbs, Trees@",
 					"cost_adj": "-50%",
 					"disabled": true
@@ -28168,6 +28171,7 @@
 					"id": "mirzqtzRf11pTbHFv",
 					"name": "Specialized",
 					"reference": "P77,MPS8",
+					"reference_highlight": "Specialized:",
 					"local_notes": "@Small Subset: Evergreens, Medicinals@",
 					"cost_adj": "-60%",
 					"disabled": true

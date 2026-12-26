@@ -19,6 +19,7 @@
 			"id": "t0zgT11t7s8SJ5hiy",
 			"name": "Code of Honor (Forest Protector)",
 			"reference": "MPS9",
+			"reference_highlight": "Forest Protector:",
 			"local_notes": "Defend the woods, keep their secrets, and respect the mages who serve them.",
 			"tags": [
 				"Disadvantage",
@@ -46,6 +47,7 @@
 			"id": "tO9NtBedM0nA505TB",
 			"name": "Disciplines of Faith (Deep Ecologist)",
 			"reference": "MPS9",
+			"reference_highlight": "Deep Ecologist:",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -59,6 +61,7 @@
 			"id": "tOVdHkfgFIMA5wCs6",
 			"name": "Druid's Tight Grasp",
 			"reference": "MPS8",
+			"reference_highlight": "Druid’s Tight Grasp",
 			"local_notes": "+1 per level to the ST or Binding of Capturing Vines, Grasping Branch, and Undergrowth Ambush. Maximum level is 5",
 			"tags": [
 				"Mental",
@@ -212,6 +215,7 @@
 			"id": "te6snQa8eRHctDcR-",
 			"name": "Sympathetic Species @Species@",
 			"reference": "MPS8",
+			"reference_highlight": "Sympathetic Species",
 			"local_notes": "Maximum level is 3",
 			"tags": [
 				"Mental",
