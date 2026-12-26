@@ -945,7 +945,7 @@
 			"tags": [
 				"Earth"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Earth"
 			],
@@ -3555,7 +3555,7 @@
 				"Gate",
 				"Movement"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Gate",
 				"Movement"
@@ -3957,7 +3957,7 @@
 				"Air",
 				"Weather"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Air",
 				"Weather"
@@ -4095,7 +4095,7 @@
 				"Metal",
 				"Technological"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Technological"
 			],
@@ -4174,7 +4174,7 @@
 				"Plastic",
 				"Technological"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Technological"
 			],
@@ -4434,7 +4434,7 @@
 			"tags": [
 				"Earth"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Earth"
 			],
@@ -5033,6 +5033,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Area",
+			"resist": "Will-1",
 			"casting_cost": "2",
 			"maintenance_cost": "-",
 			"casting_time": "1 sec",
@@ -5243,7 +5244,7 @@
 				"Radiation",
 				"Technological"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Technological"
 			],
@@ -5320,7 +5321,7 @@
 			"tags": [
 				"Water"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Water"
 			],
@@ -10789,12 +10790,13 @@
 			"tags": [
 				"Body Control"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Body Control"
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
+			"resist": "HT+2",
 			"casting_cost": "4",
 			"maintenance_cost": "-",
 			"casting_time": "2 sec",
@@ -15325,7 +15327,7 @@
 			"tags": [
 				"Water"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Water"
 			],
@@ -16377,7 +16379,7 @@
 				"Radiation",
 				"Technological"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Technological"
 			],
@@ -19039,7 +19041,7 @@
 			"tags": [
 				"Body Control"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Body Control"
 			],
@@ -19156,7 +19158,7 @@
 			"tags": [
 				"Water"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Water"
 			],
@@ -22178,7 +22180,7 @@
 			"tags": [
 				"Water"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Water"
 			],
@@ -25527,7 +25529,7 @@
 				"Air",
 				"Weather"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Air",
 				"Weather"
@@ -28294,7 +28296,7 @@
 			"tags": [
 				"Earth"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Earth"
 			],
@@ -42442,7 +42444,7 @@
 				"Energy",
 				"Technological"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Technological"
 			],
@@ -42954,7 +42956,7 @@
 			"tags": [
 				"Water"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Water"
 			],
@@ -47998,7 +48000,7 @@
 			"tags": [
 				"Gate"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Gate"
 			],
@@ -50397,7 +50399,7 @@
 			"tags": [
 				"Making & Breaking"
 			],
-			"difficulty": "iq/h",
+			"difficulty": "iq/vh",
 			"college": [
 				"Making & Breaking"
 			],
