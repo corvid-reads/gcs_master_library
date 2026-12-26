@@ -175,7 +175,7 @@
 			"spell_class": "Regular",
 			"casting_cost": "2/1 yard moved",
 			"maintenance_cost": "-",
-			"casting_time": "1 sec/2 base cost",
+			"casting_time": "1 sec",
 			"duration": "Special",
 			"prereqs": {
 				"type": "prereq_list",
@@ -268,7 +268,7 @@
 								"has": true,
 								"qualifier": {
 									"compare": "is",
-									"qualifier": "Beast-Summoning"
+									"qualifier": "Beast Summoning"
 								},
 								"quantity": {
 									"compare": "at_least",
@@ -281,7 +281,7 @@
 								"has": true,
 								"qualifier": {
 									"compare": "is",
-									"qualifier": "Vermin Control"
+									"qualifier": "Animal Control (Vermin)"
 								},
 								"quantity": {
 									"compare": "at_least",
@@ -343,7 +343,7 @@
 			"resist": "HT",
 			"casting_cost": "2/1d",
 			"casting_time": "1/2 base cost",
-			"duration": "Intantaneous",
+			"duration": "Instantaneous",
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -485,6 +485,7 @@
 			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "3/yard radius",
+			"maintenance_cost": "Same",
 			"casting_time": "1 sec/yard radius",
 			"duration": "10 secs",
 			"prereqs": {
@@ -522,7 +523,7 @@
 						"has": true,
 						"qualifier": {
 							"compare": "is",
-							"qualifier": "Communications & Empathy"
+							"qualifier": "Communication & Empathy"
 						},
 						"quantity": {
 							"compare": "at_least",
@@ -706,7 +707,7 @@
 						},
 						"quantity": {
 							"compare": "at_least",
-							"qualifier": 1
+							"qualifier": 10
 						}
 					},
 					{
@@ -741,7 +742,7 @@
 		{
 			"id": "p-3OiiG6Mh1Yb1buD",
 			"name": "Doom Wish",
-			"reference": "MAS14",
+			"reference": "MAS13",
 			"reference_highlight": "Doom Wish",
 			"tags": [
 				"Artillery",
@@ -785,7 +786,7 @@
 											"compare": "at_least",
 											"qualifier": 17
 										},
-										"which": "st"
+										"which": "iq"
 									}
 								]
 							},
@@ -812,7 +813,7 @@
 											"compare": "at_least",
 											"qualifier": 18
 										},
-										"which": "st"
+										"which": "iq"
 									}
 								]
 							},
@@ -1213,7 +1214,7 @@
 			"spell_class": "Area",
 			"casting_cost": "10",
 			"maintenance_cost": "Half",
-			"casting_time": "1/2 base cost",
+			"casting_time": "3 sec",
 			"duration": "10 secs",
 			"prereqs": {
 				"type": "prereq_list",
@@ -1520,7 +1521,7 @@
 						},
 						"quantity": {
 							"compare": "at_least",
-							"qualifier": 1
+							"qualifier": 10
 						}
 					},
 					{
@@ -1729,7 +1730,7 @@
 			"power_source": "Arcane",
 			"spell_class": "Regular",
 			"casting_cost": "5/1d",
-			"casting_time": "1-3 sec",
+			"casting_time": "1 sec",
 			"duration": "Instantaneous",
 			"prereqs": {
 				"type": "prereq_list",
@@ -1805,8 +1806,8 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
-			"casting_cost": "4/1d",
-			"casting_time": "1-3 sec",
+			"casting_cost": "2-4×Magery",
+			"casting_time": "1 sec",
 			"duration": "1 minute or triggered",
 			"prereqs": {
 				"type": "prereq_list",
@@ -1923,7 +1924,7 @@
 			"casting_cost": "3",
 			"maintenance_cost": "Same",
 			"casting_time": "1 sec/yard",
-			"duration": "10",
+			"duration": "10 secs",
 			"prereqs": {
 				"type": "prereq_list",
 				"all": true,
@@ -2523,64 +2524,6 @@
 				"prereqs": [
 					{
 						"type": "spell_prereq",
-						"sub_type": "name",
-						"has": true,
-						"qualifier": {
-							"compare": "is",
-							"qualifier": "Explode"
-						},
-						"quantity": {
-							"compare": "at_least",
-							"qualifier": 1
-						}
-					},
-					{
-						"type": "prereq_list",
-						"all": false,
-						"prereqs": [
-							{
-								"type": "spell_prereq",
-								"sub_type": "college",
-								"has": true,
-								"qualifier": {
-									"compare": "is",
-									"qualifier": "Fire"
-								},
-								"quantity": {
-									"compare": "at_least",
-									"qualifier": 10
-								}
-							},
-							{
-								"type": "spell_prereq",
-								"sub_type": "college",
-								"has": true,
-								"qualifier": {
-									"compare": "is",
-									"qualifier": "Meta"
-								},
-								"quantity": {
-									"compare": "at_least",
-									"qualifier": 10
-								}
-							},
-							{
-								"type": "spell_prereq",
-								"sub_type": "college",
-								"has": true,
-								"qualifier": {
-									"compare": "is",
-									"qualifier": "Necromancy"
-								},
-								"quantity": {
-									"compare": "at_least",
-									"qualifier": 10
-								}
-							}
-						]
-					},
-					{
-						"type": "spell_prereq",
 						"sub_type": "college_count",
 						"has": true,
 						"qualifier": {
@@ -2689,6 +2632,7 @@
 			"power_source": "Arcane",
 			"spell_class": "Area",
 			"casting_cost": "1",
+			"maintenance_cost": "Same",
 			"casting_time": "1 sec/yard",
 			"duration": "1 minute",
 			"prereqs": {
@@ -2905,11 +2849,13 @@
 			"reference": "MAS25",
 			"reference_highlight": "Improved Concussion",
 			"tags": [
+				"Air",
 				"Artillery",
 				"Sound"
 			],
 			"difficulty": "iq/vh",
 			"college": [
+				"Air",
 				"Sound"
 			],
 			"power_source": "Arcane",
@@ -3023,6 +2969,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Area",
+			"resist": "HT",
 			"casting_cost": "5",
 			"maintenance_cost": "Same",
 			"casting_time": "3 sec",
@@ -3101,7 +3048,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Regular",
-			"casting_cost": "2/1d",
+			"casting_cost": "2/1d×Radius",
 			"casting_time": "1 sec/1d",
 			"duration": "Instantaneous",
 			"prereqs": {
@@ -3278,10 +3225,10 @@
 				"Technological"
 			],
 			"power_source": "Arcane",
-			"spell_class": "Missile",
+			"spell_class": "Area",
 			"casting_cost": "2",
 			"maintenance_cost": "Half",
-			"casting_time": "1-3 sec",
+			"casting_time": "1 sec",
 			"duration": "1 minute",
 			"prereqs": {
 				"type": "prereq_list",
@@ -3523,6 +3470,7 @@
 			],
 			"power_source": "Arcane",
 			"spell_class": "Area",
+			"resist": "HT",
 			"casting_cost": "2/1d",
 			"casting_time": "1 sec/1d",
 			"duration": "Instantaneous",
@@ -3640,7 +3588,7 @@
 					"id": "WGDShOJLpCu0u0r6T",
 					"sv": 1,
 					"damage": {
-						"type": "burn sur",
+						"type": "burn sur/2 energy",
 						"base": "1d",
 						"modifier_per_die": -1
 					},
@@ -3665,7 +3613,7 @@
 						}
 					],
 					"calc": {
-						"damage": "1d (-1 per die) burn sur"
+						"damage": "1d (-1 per die) burn sur/2 energy"
 					}
 				}
 			],
