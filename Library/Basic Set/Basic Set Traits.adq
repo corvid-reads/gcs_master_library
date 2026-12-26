@@ -1994,7 +1994,6 @@
 					"id": "mD9hJ2aKMqS-XS17F",
 					"name": "Defensive",
 					"reference": "MT22",
-					"local_notes": "One extra defense without penalty per level",
 					"cost_adj": "+20%",
 					"disabled": true
 				},
@@ -10816,7 +10815,6 @@
 					"id": "mRCPNdATOZr1Yye4s",
 					"name": "Inspired",
 					"reference": "MT25",
-					"local_notes": "Spend a character point to be a Quick Gadgeteer for one invention",
 					"cost_adj": "+5",
 					"disabled": true
 				}
@@ -11695,7 +11693,6 @@
 					"id": "mzXB_e6O-9AhxxUGZ",
 					"name": "No Penalty",
 					"reference": "MT25",
-					"local_notes": "No penalty for repeated healing",
 					"cost_adj": "+100%",
 					"disabled": true
 				},
@@ -27541,7 +27538,6 @@
 					"id": "mb6FFVGN8ZAK-PESq",
 					"name": "Static",
 					"reference": "MT26",
-					"local_notes": "Capacity doesn't depend on ST",
 					"cost_adj": "+0%",
 					"disabled": true
 				},
@@ -27557,7 +27553,7 @@
 					"id": "mpatSZ4lVpcJgCxkt",
 					"name": "Cosmic",
 					"reference": "MT27",
-					"local_notes": "Summonable, requires Extradimensional",
+					"local_notes": "Summonable",
 					"cost_adj": "+50%",
 					"disabled": true
 				},
@@ -38162,7 +38158,6 @@
 					"id": "me2zyPNbgAN4m30-I",
 					"name": "Preset",
 					"reference": "MT28",
-					"local_notes": "Up to 1, 9, 99, 999, etc. locations by level",
 					"cost_adj": "+5%",
 					"levels": 1,
 					"disabled": true

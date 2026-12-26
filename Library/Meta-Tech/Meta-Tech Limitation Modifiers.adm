@@ -41,7 +41,6 @@
 			"id": "mvH7yXsxszli96Ysq",
 			"name": "Costs Fatigue, ER",
 			"reference": "MT24",
-			"local_notes": "1 ER per level",
 			"cost_adj": "-10%",
 			"levels": 1
 		},
@@ -49,7 +48,6 @@
 			"id": "myp0Y-mTRQon_nrRZ",
 			"name": "Extra Bulk",
 			"reference": "MT30",
-			"local_notes": "Bulk is 1 worse per level",
 			"cost_adj": "-5%",
 			"levels": 1
 		},
@@ -79,7 +77,7 @@
 			"id": "m8Dzq3A8n803qefD4",
 			"name": "Hard to Use",
 			"reference": "MT30",
-			"local_notes": "Ranged attack without a resistance roll, -3 per level, up to -12",
+			"local_notes": "Ranged attack without a resistance roll. Up to 4 levels",
 			"cost_adj": "-10%",
 			"levels": 1
 		},
@@ -283,7 +281,6 @@
 			"id": "mVXNSpbb7P7D11BrV",
 			"name": "Melee Attack (Lighter)",
 			"reference": "MT33",
-			"local_notes": "-20% weight per level when parrying",
 			"cost_adj": "-5%",
 			"levels": 1
 		},
@@ -333,14 +330,13 @@
 			"id": "mYQLDW-Mj5TqEX9og",
 			"name": "Single-Use",
 			"reference": "MT31",
-			"local_notes": "One use, then the ability is gone",
 			"cost_adj": "x1/5"
 		},
 		{
 			"id": "mPihBE5ycqIgbqpL8",
 			"name": "Weaponized",
 			"reference": "MT35",
-			"local_notes": "In addition, -1 to the resistance roll per level, up to -5",
+			"local_notes": "In addition, up to 5 levels",
 			"cost_adj": "+10%",
 			"levels": 1
 		}
