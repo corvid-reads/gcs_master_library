@@ -6,6 +6,7 @@
 			"id": "sBos52FNQMZuk-9Mu",
 			"name": "Expert Skill",
 			"reference": "MTLOS20",
+			"reference_highlight": "Folk Magic:",
 			"tags": [
 				"Knowledge",
 				"Magical",
@@ -20,6 +21,7 @@
 			"id": "sVTUj2LY3F7uwj979",
 			"name": "Savoir-Faire",
 			"reference": "MTLOS20",
+			"reference_highlight": "Wise Folk:",
 			"local_notes": "Defaults to and from the wizards' Savoir-Faire, if there is one, at -2",
 			"tags": [
 				"Knowledge",
