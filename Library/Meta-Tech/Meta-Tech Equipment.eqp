@@ -6,6 +6,7 @@
 			"id": "etwbvKCsokrWr7sqT",
 			"description": "Aja's Healing Paste",
 			"reference": "MT36",
+			"reference_highlight": "Aja’s Healing Paste",
 			"local_notes": "Heals 3d HP after 1d minutes, then 1 HP per hour and immunity to poison and sickness for 48 hours. Single use.",
 			"tech_level": "0^",
 			"legality_class": "4",
