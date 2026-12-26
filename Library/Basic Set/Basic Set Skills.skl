@@ -7563,6 +7563,7 @@
 			"id": "slXlqD4FNReNHmsov",
 			"name": "Electronics Operation",
 			"reference": "B189",
+			"reference_highlight": "Security:",
 			"tags": [
 				"Criminal",
 				"Spy",
@@ -8689,6 +8690,7 @@
 			"id": "sE5fV7wjBmakBWvj6",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Artillery:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -8805,6 +8807,7 @@
 			"id": "s10pC5SG3-DVJxORd",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Civil:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -8859,6 +8862,7 @@
 			"id": "sUMX5WJHqMbYwXdJG",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Clockwork:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -8917,6 +8921,7 @@
 			"id": "ss6-XDMsx8WBWJA0q",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Combat:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -8975,6 +8980,7 @@
 			"id": "s1tGkNec9Plmq9fGX",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Electrical:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9029,6 +9035,7 @@
 			"id": "sMIEoVTEXT8J2IGwj",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Electronics:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9083,6 +9090,7 @@
 			"id": "sZw3_uJOvM4h4PoT9",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Materials:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9173,6 +9181,7 @@
 			"id": "s6g8fwcE1Y2_vqPaG",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Microtechnology:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9231,6 +9240,7 @@
 			"id": "s127ReUqoqfkVY1LS",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Mining:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9297,6 +9307,7 @@
 			"id": "szdZRfRZfxPJZ7Mlc",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Nanotechnology:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9355,6 +9366,7 @@
 			"id": "s8Nohgm_Mmc34THir",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Parachronic:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9427,6 +9439,7 @@
 			"id": "sQxvmbBr8Rf_iu37S",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Psychotronics:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9485,6 +9498,7 @@
 			"id": "sm0SBaOMUXyix9RSy",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Robotics:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9601,6 +9615,7 @@
 			"id": "sA6P5KJBe3XByGYc9",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Small Arms:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -9717,6 +9732,7 @@
 			"id": "sZvOeqDNrMkgHxC87",
 			"name": "Engineer",
 			"reference": "B190",
+			"reference_highlight": "Temporal:",
 			"tags": [
 				"Design",
 				"Engineer",
@@ -13815,6 +13831,7 @@
 			"id": "sivwyfAWBlyiQSQdm",
 			"name": "Hazardous Materials",
 			"reference": "B199",
+			"reference_highlight": "Biological",
 			"tags": [
 				"Technical"
 			],
@@ -13857,6 +13874,7 @@
 			"id": "sY2uk2fBNQBcdx6jV",
 			"name": "Hazardous Materials",
 			"reference": "B199",
+			"reference_highlight": "Chemical",
 			"tags": [
 				"Technical"
 			],
@@ -15740,6 +15758,7 @@
 			"id": "sGgBbCTe-AwY1nu3W",
 			"name": "Mathematics",
 			"reference": "B207",
+			"reference_highlight": "Applied:",
 			"tags": [
 				"Natural Science"
 			],
@@ -15782,6 +15801,7 @@
 			"id": "sC4i1u83C2BZjqIDe",
 			"name": "Mathematics",
 			"reference": "B207",
+			"reference_highlight": "Computer Science:",
 			"tags": [
 				"Natural Science"
 			],
@@ -15816,6 +15836,7 @@
 			"id": "sGj0s0Ofs7NkYOFsy",
 			"name": "Mathematics",
 			"reference": "B207",
+			"reference_highlight": "Cryptology:",
 			"tags": [
 				"Natural Science"
 			],
@@ -15850,6 +15871,7 @@
 			"id": "sIjMNo0yR2zZYXW5m",
 			"name": "Mathematics",
 			"reference": "B207",
+			"reference_highlight": "Pure:",
 			"tags": [
 				"Natural Science"
 			],
@@ -15902,6 +15924,7 @@
 			"id": "sfEeCYUklRS22i1NA",
 			"name": "Mathematics",
 			"reference": "B207",
+			"reference_highlight": "Statistics:",
 			"tags": [
 				"Natural Science"
 			],
@@ -15928,6 +15951,7 @@
 			"id": "sx62SUlbcnPwj3FHT",
 			"name": "Mathematics",
 			"reference": "B207",
+			"reference_highlight": "Surveying:",
 			"tags": [
 				"Natural Science",
 				"Technical"
@@ -17757,6 +17781,7 @@
 			"id": "sVuGoSbiFyJafZc3A",
 			"name": "Mechanic",
 			"reference": "B207",
+			"reference_highlight": "Rockets",
 			"tags": [
 				"Maintenance",
 				"Repair"
@@ -20561,6 +20586,7 @@
 			"id": "sDNmi1xNdiJG1jiZz",
 			"name": "Piloting",
 			"reference": "B214",
+			"reference_highlight": "High-Performance Airplane:",
 			"tags": [
 				"Vehicle"
 			],
@@ -20867,6 +20893,7 @@
 			"id": "sWEQ-QuxqSQyZdCRU",
 			"name": "Piloting",
 			"reference": "B214",
+			"reference_highlight": "Ultralight:",
 			"tags": [
 				"Vehicle"
 			],
@@ -22831,6 +22858,7 @@
 			"id": "sxg-_yrzuGL19d-m8",
 			"name": "Shield",
 			"reference": "B220",
+			"reference_highlight": "Buckler:",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -22874,6 +22902,7 @@
 			"id": "sg7WcFNx7krnGuD2H",
 			"name": "Shield",
 			"reference": "B220",
+			"reference_highlight": "Force:",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -22917,6 +22946,7 @@
 			"id": "sHxw81LQLjwvQNyP9",
 			"name": "Shield",
 			"reference": "B220",
+			"reference_highlight": "Shield:",
 			"tags": [
 				"Combat",
 				"Melee Combat",
@@ -23666,6 +23696,7 @@
 			"id": "sY3BnNFwh6AfULK78",
 			"name": "Smith",
 			"reference": "B221",
+			"reference_highlight": "Copper:",
 			"tags": [
 				"Craft"
 			],
@@ -27069,6 +27100,7 @@
 			"id": "srVjaLyr4BDOXaytJ",
 			"name": "Teamster",
 			"reference": "B225",
+			"reference_highlight": "Equines",
 			"tags": [
 				"Animal",
 				"Vehicle"

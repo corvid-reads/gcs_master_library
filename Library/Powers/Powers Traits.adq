@@ -2038,6 +2038,7 @@
 			"id": "t4CteYktOAm0aCbOE",
 			"name": "Injury Tolerance (Damage Reduction)",
 			"reference": "P53,B325",
+			"reference_highlight": "Damage Reduction:",
 			"tags": [
 				"Advantage",
 				"Exotic",

@@ -2013,6 +2013,7 @@
 			"id": "tQgVET2udCDwVMLRW",
 			"name": "Amnesia (Partial)",
 			"reference": "B123",
+			"reference_highlight": "Partial Amnesia:",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -2026,6 +2027,7 @@
 			"id": "t-HJW7ResgvheHfbL",
 			"name": "Amnesia (Total)",
 			"reference": "B123",
+			"reference_highlight": "Total Amnesia:",
 			"tags": [
 				"Disadvantage",
 				"Mental"
@@ -3060,6 +3062,7 @@
 					"id": "mMU8_aE9STxIgSKkX",
 					"name": "Environmental (@Environment@)",
 					"reference": "B40",
+					"reference_highlight": "Environmental",
 					"local_notes": "Easy to come by, such as the ground",
 					"cost_adj": "-20%",
 					"disabled": true
@@ -3068,6 +3071,7 @@
 					"id": "meJOdUenk7liqbVGE",
 					"name": "Environmental (@Environment@)",
 					"reference": "B40",
+					"reference_highlight": "Environmental",
 					"local_notes": "Hard to come by, such as dense vegetation",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -5798,6 +5802,7 @@
 			"id": "toXBQ8q4Nek5lsLPF",
 			"name": "Cultural Familiarity (@Culture@)",
 			"reference": "B23",
+			"reference_highlight": "Cultural Familiarity",
 			"local_notes": "Do not suffer the normal -3 penalty for unfamiliarity",
 			"tags": [
 				"Advantage",
@@ -6501,6 +6506,7 @@
 					"id": "mqGJ-nl1aJ-9AfgsU",
 					"name": "ESP",
 					"reference": "B47",
+					"reference_highlight": "ESP:",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -7259,6 +7265,7 @@
 			"id": "tL8SmaiHeI7AHymFs",
 			"name": "Destiny (@Advantage@)",
 			"reference": "B48",
+			"reference_highlight": "Destiny M Su",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -7295,6 +7302,7 @@
 			"id": "t_gTxjGXAEkv9wZ45",
 			"name": "Destiny (@Disadvantage@)",
 			"reference": "B131",
+			"reference_highlight": "Destiny M Su",
 			"tags": [
 				"Disadvantage",
 				"Mental",
@@ -10128,6 +10136,7 @@
 			"id": "tyADT41shzXQcmrhX",
 			"name": "Flat-Cost Signature Gear (@Item@)",
 			"reference": "B342",
+			"reference_highlight": "Flat-Cost Signature Gear",
 			"tags": [
 				"Perk",
 				"Social"
@@ -10318,6 +10327,7 @@
 			"id": "t0Slje9kHsZNRoac3",
 			"name": "Foresight (@Type of Action or Situation@)",
 			"reference": "B326",
+			"reference_highlight": "Foresight",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -11649,6 +11659,7 @@
 			"id": "tv7bDjPB_5Noifly6",
 			"name": "Higher Purpose (@Purpose@)",
 			"reference": "B59",
+			"reference_highlight": "Higher Purpose M Su",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -23267,6 +23278,7 @@
 					"id": "mtlrX0wA6DWy5ROQU",
 					"name": "Telepathic",
 					"reference": "B70",
+					"reference_highlight": "Telepathic:",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -23304,6 +23316,7 @@
 					"id": "mjK_ZcQzqVPTFJ6ki",
 					"name": "Telepathic",
 					"reference": "B70",
+					"reference_highlight": "Telepathic:",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -23613,6 +23626,7 @@
 			"id": "tAQpYqSlWIREPGAIY",
 			"name": "Modular Abilities (Chip Slots)",
 			"reference": "B71,P62",
+			"reference_highlight": "Chip Slots:",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -23631,6 +23645,7 @@
 					"id": "mpCxJONfZrn8NvPVA",
 					"name": "Physical Only",
 					"reference": "B71",
+					"reference_highlight": "Physical:",
 					"cost_adj": "+50%",
 					"disabled": true
 				},
@@ -23705,6 +23720,7 @@
 			"id": "tUkJDBUuBmpW2ysrS",
 			"name": "Modular Abilities (Computer Brain)",
 			"reference": "B71,P62",
+			"reference_highlight": "Computer Brain",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -23723,6 +23739,7 @@
 					"id": "mVWZyrNakuj3nWXJ4",
 					"name": "Physical Only",
 					"reference": "B71",
+					"reference_highlight": "Physical:",
 					"cost_adj": "+50%",
 					"disabled": true
 				},
@@ -23797,6 +23814,7 @@
 			"id": "t5jPPcX40hzIZNQlq",
 			"name": "Modular Abilities (Cosmic Power)",
 			"reference": "B71,P62",
+			"reference_highlight": "Cosmic Power",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -23888,6 +23906,7 @@
 			"id": "tB9zxdN88JI74g2wU",
 			"name": "Modular Abilities (Super-Memorization)",
 			"reference": "B71,P62",
+			"reference_highlight": "Super-Memorization",
 			"tags": [
 				"Advantage",
 				"Exotic",
@@ -23913,6 +23932,7 @@
 					"id": "mmIX7oi9hNgVwczVR",
 					"name": "Physical Only",
 					"reference": "B71",
+					"reference_highlight": "Physical:",
 					"cost_adj": "+50%",
 					"disabled": true
 				},
@@ -25843,6 +25863,7 @@
 			"id": "tI288sOj7ORhOGf31",
 			"name": "Omnilingual",
 			"reference": "B327",
+			"reference_highlight": "Omnilingual:",
 			"tags": [
 				"Advantage",
 				"Language",
@@ -27073,6 +27094,7 @@
 					"id": "mIfJJ4rIMmDxWZgNM",
 					"name": "Telepathic",
 					"reference": "B76",
+					"reference_highlight": "Telepathic:",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -27242,6 +27264,7 @@
 					"id": "m1KXvShLdF4vlR3aR",
 					"name": "ESP",
 					"reference": "B77",
+					"reference_highlight": "ESP:",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -27401,6 +27424,7 @@
 					"id": "mKWpNgkNP_jvut4qV",
 					"name": "ESP",
 					"reference": "B78",
+					"reference_highlight": "ESP:",
 					"cost_adj": "-10%",
 					"disabled": true
 				},
@@ -28795,6 +28819,7 @@
 			"id": "tr50dTLVYH7iPjw-8",
 			"name": "Secret Identity (@Secret ID@)",
 			"reference": "B153",
+			"reference_highlight": "Secret Identity So",
 			"tags": [
 				"Disadvantage",
 				"Social"
@@ -33462,6 +33487,7 @@
 			"id": "tNxhI7CrefYdy90UI",
 			"name": "Talent (Musical Ability)",
 			"reference": "B91,PU3:13",
+			"reference_highlight": "Musical Ability",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -33542,6 +33568,7 @@
 			"id": "tVSvpNDA9zcfsWNA0",
 			"name": "Talent (Outdoorsman)",
 			"reference": "B91,PU3:14",
+			"reference_highlight": "Outdoorsman",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -33653,6 +33680,7 @@
 			"id": "tQ3xiqvixTRB9d7zT",
 			"name": "Talent (Smooth Operator)",
 			"reference": "B91,PU3:15",
+			"reference_highlight": "Smooth Operator",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -34191,6 +34219,7 @@
 					"id": "mCqITVNfXP-HIiW4T",
 					"name": "Psychokinetic",
 					"reference": "B92",
+					"reference_highlight": "Psychokinetic:",
 					"cost_adj": "-10%",
 					"disabled": true
 				},

@@ -20,6 +20,7 @@
 			"id": "tEZdqelJmsl7LDkOF",
 			"name": "Weapon Bond (@Specific Weapon@)",
 			"reference": "PU2:9,B329",
+			"reference_highlight": "Weapon Bond",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -346,6 +347,7 @@
 			"id": "tdyXiN5BxLbYfbKUb",
 			"name": "Transporter (@Vehicle Skill@)",
 			"reference": "PU2:16,B329",
+			"reference_highlight": "Transporter",
 			"local_notes": "No rolls for some vehicle tasks.",
 			"tags": [
 				"Cinematic",
@@ -1902,6 +1904,7 @@
 			"id": "t38NUKAg9HgkKyT-K",
 			"name": "Talent (Street-Smart)",
 			"reference": "PU3:16,B326",
+			"reference_highlight": "Street-Smart",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -2524,6 +2527,7 @@
 			"id": "tvAcOzT6RjJSTfUeP",
 			"name": "Talent (Social Scientist)",
 			"reference": "PU3:15,B326",
+			"reference_highlight": "Social Scientist",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -4596,6 +4600,7 @@
 			"id": "ttrmORiWbD1uv2rpD",
 			"name": "Talent (Natural Scientist)",
 			"reference": "PU3:13,B326",
+			"reference_highlight": "Natural Scientist",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -5086,6 +5091,7 @@
 			"id": "tGZcvz8fk6n1SOdBK",
 			"name": "Talent (Natural Athlete)",
 			"reference": "PU3:13,B326",
+			"reference_highlight": "Natural Athlete",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -6203,6 +6209,7 @@
 			"id": "t9xtkYUx0xMrWAdxY",
 			"name": "Talent (Jack of All Trades)",
 			"reference": "PU3:11,B327",
+			"reference_highlight": "Jack of All Trades",
 			"local_notes": "Bonus to all defaults from attributes",
 			"tags": [
 				"Advantage",
@@ -8799,6 +8806,7 @@
 			"id": "tbuB7BPvGOpinxuTY",
 			"name": "Talent (Driver's Reflexes)",
 			"reference": "PU3:10,B326",
+			"reference_highlight": "Driver’s Reflexes",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -9296,6 +9304,7 @@
 			"id": "tkyUH0OJQtpJKsApK",
 			"name": "Talent (Craftiness)",
 			"reference": "PU3:9,B326",
+			"reference_highlight": "Craftiness",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -10074,6 +10083,7 @@
 			"id": "tqoCYR-O1ke1yxxex",
 			"name": "Talent (Circuit Sense)",
 			"reference": "PU3:8, ACT1:19, B326",
+			"reference_highlight": "Circuit Sense",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -10573,6 +10583,7 @@
 			"id": "tgnQFo-hK7YwexD2S",
 			"name": "Talent (Born War-Leader)",
 			"reference": "PU3:12, BS184, DF1:14, MH1:25, B325",
+			"reference_highlight": "Born War-Leader",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -10682,6 +10693,7 @@
 			"id": "tpefZX7zoFMtZULZj",
 			"name": "Talent (Born to Be Wired)",
 			"reference": "PU3:8,B325",
+			"reference_highlight": "Born to Be Wired",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -11440,6 +11452,7 @@
 			"id": "t35XbJJDsVnUJc2KR",
 			"name": "Talent (Born Entertainer)",
 			"reference": "PU3:6,B325",
+			"reference_highlight": "Born Entertainer",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -14259,6 +14272,7 @@
 			"id": "tC8gw02YEB4JLCkb-",
 			"name": "Permit (@Type@)",
 			"reference": "PU2:18,B329",
+			"reference_highlight": "Permit",
 			"tags": [
 				"Perk",
 				"Social"
@@ -14602,6 +14616,7 @@
 			"id": "tGrfQ-RriNpPjb4sy",
 			"name": "Office (@Type@)",
 			"reference": "PU2:18,B329",
+			"reference_highlight": "Office",
 			"tags": [
 				"Perk",
 				"Social"
@@ -14615,6 +14630,7 @@
 			"id": "tNWhSSuVam51hU753",
 			"name": "Off-Hand Training (@Skill@)",
 			"reference": "PU2:16,B329",
+			"reference_highlight": "Off-Hand Training",
 			"tags": [
 				"Mental",
 				"Perk",
@@ -14761,6 +14777,7 @@
 			"id": "tjenPY9UH9hT0q5tz",
 			"name": "No Nuisance Rolls (@Task@)",
 			"reference": "PU2:16,B329",
+			"reference_highlight": "No Nuisance Rolls",
 			"tags": [
 				"Cinematic",
 				"Mental",
@@ -15287,6 +15304,7 @@
 			"id": "ts9hOD5V9mQFk64hc",
 			"name": "License (@Type@)",
 			"reference": "PU2:18,B329",
+			"reference_highlight": "License†",
 			"tags": [
 				"Perk",
 				"Social"
@@ -15693,6 +15711,7 @@
 			"id": "thTt3LRKQC_jYPEW-",
 			"name": "Improvised Weapons (@Combat Skill@)",
 			"reference": "PU2:6,B328",
+			"reference_highlight": "Improvised Weapons",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -16845,6 +16864,7 @@
 			"id": "tmRvpanq8GmkkkB_w",
 			"name": "Equipment Bond (@Specific Non-Combat Tool@)",
 			"reference": "PU2:9,B328",
+			"reference_highlight": "Equipment Bond",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -17662,6 +17682,7 @@
 			"id": "t-fZMUi0t0mEONQuz",
 			"name": "Courtesy Title (@Title@)",
 			"reference": "PU2:18,B329",
+			"reference_highlight": "Courtesy Title",
 			"tags": [
 				"Perk",
 				"Social"
@@ -17736,6 +17757,7 @@
 			"id": "tHLd_4QinELGXjXPK",
 			"name": "Controllable Disadvantage (@Disadvantage@)",
 			"reference": "PU2:12,B328",
+			"reference_highlight": "Controllable Disadvantage",
 			"tags": [
 				"Mental",
 				"Perk"
@@ -17749,6 +17771,7 @@
 			"id": "ttLKldJusYLybAXmd",
 			"name": "Controllable Disadvantage (@Disadvantage@)",
 			"reference": "PU2:13,B328",
+			"reference_highlight": "Controllable Disadvantage",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -18023,6 +18046,7 @@
 			"id": "tJiTC1gyA93TufIul",
 			"name": "Classic Features (@Features@)",
 			"reference": "PU2:4,B328",
+			"reference_highlight": "Classic Features",
 			"tags": [
 				"Perk",
 				"Physical"
@@ -18036,6 +18060,7 @@
 			"id": "tv_lWOExClpXt4_He",
 			"name": "Citizenship (@State@)",
 			"reference": "PU2:17,B329",
+			"reference_highlight": "Citizenship",
 			"tags": [
 				"Perk",
 				"Social"

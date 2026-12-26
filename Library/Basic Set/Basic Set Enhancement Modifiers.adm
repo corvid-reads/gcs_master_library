@@ -1302,6 +1302,7 @@
 			"id": "md0iavn_lCSnS1Xkf",
 			"name": "Symptoms (@HP Threshold and Effect@)",
 			"reference": "B109",
+			"reference_highlight": "Symptoms A",
 			"local_notes": "1 point per level",
 			"cost_adj": "1%",
 			"hide_notes": true,
