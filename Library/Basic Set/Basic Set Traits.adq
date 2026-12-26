@@ -21153,7 +21153,6 @@
 					"id": "mLBbQb2LRRTDTr1FU",
 					"name": "Wildcard Language",
 					"reference": "PU7:20",
-					"local_notes": "A family of languages, or all of a region or group",
 					"cost_adj": "x3",
 					"disabled": true
 				}
@@ -21228,7 +21227,6 @@
 					"id": "moM09YChnH6sgFffV",
 					"name": "Wildcard Language",
 					"reference": "PU7:20",
-					"local_notes": "A family of languages, or all of a region or group",
 					"cost_adj": "x3",
 					"disabled": true
 				}
