@@ -653,7 +653,6 @@
 			"id": "tEh5OPH3MCcY7enoT",
 			"name": "Talent Perk (@Talent@)",
 			"reference": "PU3:19",
-			"local_notes": "No more levels than you have of the Talent. If the GM allows such perks",
 			"tags": [
 				"Mental",
 				"Perk"
@@ -15892,7 +15891,6 @@
 			"id": "ttYfzL3L9Hx2TBAW1",
 			"name": "Job Training (@Job@)",
 			"reference": "PU3:25",
-			"local_notes": "+1 per level to the skills on the template of this job, while you work in it full-time",
 			"tags": [
 				"Advantage",
 				"Mental",
