@@ -6,7 +6,6 @@
 			"id": "tt9c3WeBTabWWDQmn",
 			"name": "Detect Plant Sapience",
 			"reference": "MPS8",
-			"local_notes": "Maximum level is 5",
 			"tags": [
 				"Mental",
 				"Perk"
@@ -20,44 +19,13 @@
 			"id": "tOVdHkfgFIMA5wCs6",
 			"name": "Druid's Tight Grasp",
 			"reference": "MPS8",
-			"local_notes": "Maximum level is 5",
+			"local_notes": "+1 per level to the ST or Binding of Capturing Vines, Grasping Branch, and Undergrowth Ambush. Maximum level is 5",
 			"tags": [
 				"Mental",
 				"Perk"
 			],
 			"points_per_level": 1,
-			"features": [
-				{
-					"type": "spell_bonus",
-					"match": "spell_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "Capturing Vines"
-					},
-					"amount": 1,
-					"per_level": true
-				},
-				{
-					"type": "spell_bonus",
-					"match": "spell_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "Grasping Branch"
-					},
-					"amount": 1,
-					"per_level": true
-				},
-				{
-					"type": "spell_bonus",
-					"match": "spell_name",
-					"name": {
-						"compare": "is",
-						"qualifier": "Undergrowth Ambush"
-					},
-					"amount": 1,
-					"per_level": true
-				}
-			],
+			"max_levels": "5",
 			"can_level": true,
 			"levels": 1,
 			"calc": {
@@ -126,6 +94,20 @@
 			"tags": [
 				"Perk"
 			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": true,
+				"prereqs": [
+					{
+						"type": "trait_prereq",
+						"has": false,
+						"name": {
+							"compare": "contains",
+							"qualifier": "Green Thumb"
+						}
+					}
+				]
+			},
 			"points_per_level": 1,
 			"can_level": true,
 			"levels": 1,
@@ -179,6 +161,7 @@
 				"Social"
 			],
 			"points_per_level": 1,
+			"max_levels": "3",
 			"can_level": true,
 			"levels": 1,
 			"calc": {
@@ -227,17 +210,8 @@
 						}
 					},
 					{
-						"type": "spell_prereq",
-						"sub_type": "college",
-						"has": true,
-						"qualifier": {
-							"compare": "is",
-							"qualifier": "Plant"
-						},
-						"quantity": {
-							"compare": "at_least",
-							"qualifier": 5
-						}
+						"type": "script_prereq",
+						"script": "(entity.exists && entity.findSpells().filter(spell => spell.college.some(name => name.includes(\"Plant\"))).reduce((sum, spell) => sum + spell.points, 0) < 5) ? \"Needs 5 points in Plant spells\" : \"\""
 					}
 				]
 			},
