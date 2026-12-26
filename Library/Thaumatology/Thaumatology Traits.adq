@@ -61,13 +61,13 @@
 			"id": "tDQ_-YO8U7DuobjBH",
 			"name": "Fractional Magery 0 (Path/Book)",
 			"reference": "T123",
-			"local_notes": "Removes 1 per level of a non-mage's -5 to rituals, up to 4 levels",
 			"tags": [
 				"Advantage",
 				"Mental",
 				"Supernatural"
 			],
 			"points_per_level": 1,
+			"max_levels": "4",
 			"can_level": true,
 			"levels": 1,
 			"calc": {
@@ -80,7 +80,7 @@
 			"id": "tERbIoMdmRXrkmXND",
 			"name": "High Craft Talent",
 			"reference": "T205",
-			"local_notes": "@Craft@. Needs the craft skill at 15",
+			"local_notes": "@Craft@",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -99,7 +99,6 @@
 			"id": "tZlRxAc7mlgfm_FIL",
 			"name": "Holiness",
 			"reference": "T205",
-			"local_notes": "Talent for Personal Holiness",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -128,7 +127,7 @@
 					"id": "mtomFyBpo5cFEpzU9",
 					"name": "One Path/Book Only",
 					"reference": "T123",
-					"local_notes": "@Path or Book@, for Magery 0",
+					"local_notes": "@Path or Book@",
 					"cost_adj": "-60%",
 					"disabled": true
 				},
@@ -136,7 +135,7 @@
 					"id": "mzKH1DGOfy8WThY8z",
 					"name": "One Ritual Only",
 					"reference": "T123",
-					"local_notes": "@Ritual@, for Magery 0",
+					"local_notes": "@Ritual@",
 					"cost_adj": "-80%",
 					"disabled": true
 				}
@@ -177,7 +176,6 @@
 			"id": "tsHUYaZyUTytO7lZe",
 			"name": "No-Mana Shutdown",
 			"reference": "T119",
-			"local_notes": "Comatose where there is no mana",
 			"tags": [
 				"Disadvantage",
 				"Exotic",
@@ -302,7 +300,6 @@
 			"id": "tul9qpkxE265wInTx",
 			"name": "Raw Magic Store",
 			"reference": "T228",
-			"local_notes": "Holds 1 point of Raw Magic per level",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -321,7 +318,6 @@
 			"id": "tKixw4_-ZjWDACgZ2",
 			"name": "Reincarnate Talent",
 			"reference": "T207",
-			"local_notes": "Not for skills from Modular Abilities or Wild Talent",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -384,13 +380,13 @@
 			"id": "t7JrV7G5i7SUXXPdi",
 			"name": "Spiritual Distortion",
 			"reference": "T93,T94",
-			"local_notes": "Up to 10 levels",
 			"tags": [
 				"Disadvantage",
 				"Mental",
 				"Supernatural"
 			],
 			"points_per_level": -3,
+			"max_levels": "10",
 			"features": [
 				{
 					"type": "conditional_modifier",
@@ -425,7 +421,7 @@
 			"id": "tNC07YpAbPUMFbcS3",
 			"name": "Twisted Mana Generator",
 			"reference": "T61",
-			"local_notes": "Twists magic by you and on you. 0 points where magic is extremely rare",
+			"local_notes": "Twists magic by you and on you",
 			"tags": [
 				"Disadvantage",
 				"Mental",
@@ -458,7 +454,6 @@
 					"id": "m6myRFS1RH_NBtZHy",
 					"name": "Increased Area",
 					"reference": "T62",
-					"local_notes": "Doubles the radius per level",
 					"cost_adj": "+50%",
 					"levels": 1,
 					"disabled": true
@@ -487,7 +482,6 @@
 			"id": "tpBueBipSWKyYazbd",
 			"name": "Unknown True Name",
 			"reference": "T245",
-			"local_notes": "No bonus for your True Name when casting on yourself",
 			"tags": [
 				"Mental",
 				"Quirk"
@@ -519,7 +513,7 @@
 			"id": "tU8E84QNFN1qiUCNX",
 			"name": "Unusual Background (Supernatural Ancestry)",
 			"reference": "T197",
-			"local_notes": "One level for each nonhuman great-grandparent. Each allows one exotic or supernatural advantage",
+			"local_notes": "One level for each nonhuman great-grandparent",
 			"tags": [
 				"Advantage",
 				"Mental"

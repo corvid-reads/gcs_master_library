@@ -354,7 +354,6 @@
 			"id": "tBcxSHl38eHV7REON",
 			"name": "Unusual Background (Emergency Threshold Casting)",
 			"reference": "T80",
-			"local_notes": "For fatigue-based mages, with Threshold 0, where not everyone can do it",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -368,7 +367,6 @@
 			"id": "t7MlRgTSclsRuaNIC",
 			"name": "Variable Energy Access",
 			"reference": "T79",
-			"local_notes": "Casts the same spells with FP or with Tally",
 			"tags": [
 				"Advantage",
 				"Mental",
