@@ -6,7 +6,7 @@
 			"id": "pmJa55fPVq628v1mb",
 			"name": "Annihilation",
 			"reference": "TMS36",
-			"local_notes": "The Onyx Path. Destroys a living being if 1d to 4d come to its HT and HP. Otherwise that much injury",
+			"local_notes": "The Onyx Path",
 			"tags": [
 				"Making & Breaking"
 			],
@@ -83,7 +83,7 @@
 			"id": "pb-LChzPgOigNTCs-",
 			"name": "Glimpse of Hell",
 			"reference": "TMS36",
-			"local_notes": "The Onyx Path. Fright Check at -5, without help from advantages or combat",
+			"local_notes": "The Onyx Path",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -116,7 +116,7 @@
 			"id": "px-1lkGmi1zEz3YFS",
 			"name": "Rift to Hell",
 			"reference": "TMS36",
-			"local_notes": "The Onyx Path. The subject must stand on something solid. Remove Curse at the site undoes it",
+			"local_notes": "The Onyx Path",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
