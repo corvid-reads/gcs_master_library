@@ -65,6 +65,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from those whom your idol has wronged",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -310,6 +317,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from a specialized group of people",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -395,6 +409,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to play by ear, tune an instrument, or conduct",
+					"amount": -4
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -436,6 +457,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist Intimidation",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Intimidation against you",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -540,6 +573,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from those you taunt",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -12540,6 +12580,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to tasks that involve abstract images and symbols",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -12582,6 +12629,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist @Item@",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -12716,6 +12770,18 @@
 				"Supernatural"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from those who notice them",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' rolls to deduce your secret",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -12781,6 +12847,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist @Subject@",
+					"amount": -2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -13053,6 +13126,13 @@
 				"Supernatural"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist @Spell@",
+					"amount": -5
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -13179,6 +13259,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Basic Speed for the turn sequence",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -13244,6 +13331,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to IQ to notice a disturbance and wake up",
+					"amount": -4
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -13358,6 +13452,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from the few whom it shocks",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -13397,6 +13498,22 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Fast-Draw"
+					},
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to DX-based rolls for fine work",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -13439,6 +13556,17 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Carousing"
+					},
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14144,6 +14272,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist Savoir-Faire",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Savoir-Faire against you",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14157,6 +14297,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Vision when darkness gives -4 to -8",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14212,6 +14359,18 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist dazzling effects",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Vision in bright light that gives a penalty already",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14482,6 +14641,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist torture, and to Will rolls for pain",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14495,6 +14661,36 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Disguise"
+					},
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Shadowing in a crowd",
+					"amount": -1
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Swimming"
+					},
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to ST to resist knockback",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14738,6 +14934,18 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to unfamiliar items, places and procedures, besides the usual penalty",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to sell others on familiar things",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14822,6 +15030,23 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Hearing to eavesdrop on you",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Hearing to make out your cries for help",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Intimidation, Leadership, Public Speaking and the like where it's noisy",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14848,6 +15073,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to avoid illness from rich or spicy food, strong drink and the like",
+					"amount": -3
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14929,6 +15161,13 @@
 				"Supernatural"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist magic that uses your true name",
+					"amount": -5
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -14956,6 +15195,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to DX for fine work with your feet, besides the usual penalty",
+					"amount": -5
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -15035,6 +15281,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to tasks that involve text",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -15061,6 +15314,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to quantitative tasks",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -15130,6 +15390,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Hearing for low sounds",
+					"amount": -2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -15157,6 +15424,23 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Hearing rolls to make you out over noise",
+					"amount": 3
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Stealth while you coordinate with allies by voice",
+					"amount": -2
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Hearing rolls to overhear your conversation",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -15197,6 +15481,18 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' attempts to make you look unsophisticated or dumb",
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Acting, Savoir-Faire, Sex Appeal and the like to seem suave",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -15511,6 +15807,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to impress interviewers, and to find a job",
+					"amount": -2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -15811,6 +16114,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Diplomacy, Fast-Talk, Propaganda and the like to sell an idea to those who don't share your background",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -15837,6 +16147,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to boring tasks, such as negotiating or planning",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16049,6 +16366,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from those who share your ideals",
+					"amount": 1
+				},
+				{
+					"type": "reaction_bonus",
+					"situation": "from those who hold the opposite view",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16140,6 +16469,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to the penalties after a night of heavy drinking",
+					"amount": -3
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16206,6 +16542,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Hearing against background noise, or for high sounds",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16219,6 +16562,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to rolls for your body to accept an implant or transplant",
+					"amount": -3
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16300,6 +16650,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from @Group@",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16532,6 +16889,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to self-control rolls in the presence of drink",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16692,6 +17056,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to the task at hand near someone who attracts you",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16776,6 +17147,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Administration, Leadership and the like to give complex instructions",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' rolls to understand you",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -16790,6 +17173,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "where it matters to dress nicely, without a uniform or help",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17219,6 +17609,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Per and skill rolls for taste or smell",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17232,6 +17629,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Per and skill rolls for taste",
+					"amount": -2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17245,6 +17649,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Per and skill rolls for smell",
+					"amount": -2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17311,6 +17722,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to long tasks",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17382,6 +17800,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to long tasks",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17397,6 +17822,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to pass as someone else if you have to speak",
+					"amount": -2
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' attempts to identify you by your speech",
+					"amount": 2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17412,6 +17849,31 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Disguise"
+					},
+					"amount": -1
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Shadowing"
+					},
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' attempts to identify or follow you",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17480,6 +17942,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Acting to seem innocent",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17549,6 +18018,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist Sex Appeal",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Sex Appeal against you",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17766,6 +18247,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist Fast-Talk",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Fast-Talk against you",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17839,6 +18332,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist Diplomacy",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Diplomacy against you",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -17990,6 +18495,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to initiative as the leader, and to recover from mental stun",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18062,6 +18574,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to DX and DX-based skills to keep your footing or do stunts while running",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18141,6 +18660,18 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist contact disease",
+					"amount": 1
+				},
+				{
+					"type": "reaction_bonus",
+					"situation": "from those who do dirty work, are untidy, or are sick",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18246,6 +18777,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from thin-skinned people, now and then",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18449,6 +18987,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to fit or squeeze into something, as by Escape",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18476,6 +19021,23 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Fright Checks when you meet strange creatures",
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' rolls to manipulate you if they seem foreign or alien",
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Per, Detect Lies, Empathy and the like to see through them",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18489,6 +19051,22 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "Jumping"
+					},
+					"amount": -1
+				},
+				{
+					"type": "reaction_bonus",
+					"situation": "from those who think it looks funny",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18503,6 +19081,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist Streetwise",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to others' Streetwise against you",
+					"amount": 1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18585,6 +19175,18 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to most uses of Sex Appeal",
+					"amount": -1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to Acrobatics, Dancing, Sports and the like to impress others",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18653,6 +19255,18 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to lengthy tasks",
+					"amount": 1
+				},
+				{
+					"type": "conditional_modifier",
+					"situation": "to notice an important interruption",
+					"amount": -3
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -18667,6 +19281,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from people whose traits suggest faith",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -19843,6 +20464,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from those whose traits favor faith or tradition",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -19910,6 +20538,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT rolls related to drinking",
+					"amount": -2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -19966,6 +20601,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to resist Influence by the one you admire, and to self-control rolls where he is concerned",
+					"amount": -2
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -20059,6 +20701,13 @@
 				"Quirk"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to HT to resist extreme acceleration",
+					"amount": -3
+				}
+			],
 			"calc": {
 				"points": -1
 			}
@@ -20115,6 +20764,13 @@
 				"Social"
 			],
 			"base_points": -1,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from your peers",
+					"amount": -1
+				}
+			],
 			"calc": {
 				"points": -1
 			}
