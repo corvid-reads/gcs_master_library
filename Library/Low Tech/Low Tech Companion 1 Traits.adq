@@ -1,0 +1,84 @@
+{
+	"file_type": "trait_list",
+	"version": 5,
+	"rows": [
+		{
+			"id": "tX0vpKwNuahAqUFXW",
+			"name": "Body Discipline (@DX-Based Skill@)",
+			"reference": "LTC1:16",
+			"local_notes": "For Erotic Art, the bonus goes to your partner",
+			"tags": [
+				"Perk",
+				"Physical"
+			],
+			"base_points": 1,
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to attain trance, after a successful @DX-Based Skill@ roll",
+					"amount": 2
+				}
+			],
+			"calc": {
+				"points": 1
+			}
+		},
+		{
+			"id": "tLyyD5gykaDv3Lv3T",
+			"name": "Can't Read Music",
+			"reference": "LTC1:19",
+			"tags": [
+				"Mental",
+				"Quirk"
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": false,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Singing"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					},
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "Musical Instrument"
+						},
+						"level": {
+							"compare": "at_least",
+							"qualifier": 1
+						}
+					}
+				]
+			},
+			"base_points": -1,
+			"calc": {
+				"points": -1
+			}
+		},
+		{
+			"id": "tZVoWw4pBR2MrhxmO",
+			"name": "Shorthand (@Form@)",
+			"reference": "LTC1:33",
+			"local_notes": "Write down speech as fast as it is spoken",
+			"tags": [
+				"Mental",
+				"Perk"
+			],
+			"base_points": 1,
+			"calc": {
+				"points": 1
+			}
+		}
+	]
+}
