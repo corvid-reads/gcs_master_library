@@ -616,7 +616,7 @@
 			"id": "pcq-yi8KB6ZqK7bu6",
 			"name": "Infiltrate",
 			"reference": "MSDM9",
-			"local_notes": "Fluidism. -1 per yard of thickness",
+			"local_notes": "Fluidism",
 			"difficulty": "iq/vh",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -658,7 +658,7 @@
 			"id": "paqWdyHxh5wkw9bSJ",
 			"name": "Great Deflect Missile",
 			"reference": "MSDM13",
-			"local_notes": "Iron Magic. Base cost, minimum radius 2 yards",
+			"local_notes": "Iron Magic",
 			"tags": [
 				"Movement",
 				"Protection & Warning"
@@ -707,7 +707,7 @@
 			"id": "pZsHVQh0Ydz9OfL6b",
 			"name": "Mass Resist Acid",
 			"reference": "MSDM13,M190",
-			"local_notes": "Iron Magic. Minimum radius 2 yards",
+			"local_notes": "Iron Magic",
 			"tags": [
 				"Protection & Warning",
 				"Water"
@@ -765,7 +765,7 @@
 			"id": "pW4O2kd39Arzdya5v",
 			"name": "Mass Resist Cold",
 			"reference": "MSDM13,M74",
-			"local_notes": "Iron Magic. Minimum radius 2 yards. Cost doubles or triples for extremes",
+			"local_notes": "Iron Magic",
 			"tags": [
 				"Fire"
 			],
@@ -821,7 +821,7 @@
 			"id": "pu0at1QGJuzwSEvZT",
 			"name": "Mass Resist Fire",
 			"reference": "MSDM13,M74",
-			"local_notes": "Iron Magic. Minimum radius 2 yards. Cost doubles or triples for extremes",
+			"local_notes": "Iron Magic",
 			"tags": [
 				"Fire"
 			],
@@ -877,7 +877,7 @@
 			"id": "p2d4Gr9jrn13wnqUl",
 			"name": "Mass Resist Lightning",
 			"reference": "MSDM13,M196",
-			"local_notes": "Iron Magic. Minimum radius 2 yards",
+			"local_notes": "Iron Magic",
 			"tags": [
 				"Air",
 				"Protection & Warning",
@@ -937,7 +937,7 @@
 			"id": "pThiyzvfh3s3A8i-C",
 			"name": "Mass Resist Pressure",
 			"reference": "MSDM13,M169",
-			"local_notes": "Iron Magic. Minimum radius 2 yards. Costs for Pressure Support 1, 2 or 3; Vacuum Support as 2",
+			"local_notes": "Iron Magic",
 			"tags": [
 				"Protection & Warning"
 			],
@@ -993,7 +993,7 @@
 			"id": "pl8OhZLbdlgzpEc9Z",
 			"name": "Mass Resist Sound",
 			"reference": "MSDM13,M173",
-			"local_notes": "Iron Magic. Minimum radius 2 yards",
+			"local_notes": "Iron Magic",
 			"tags": [
 				"Protection & Warning",
 				"Sound"
@@ -1051,7 +1051,7 @@
 			"id": "pQPuKKlVkNcgh1L8O",
 			"name": "Mass Resist Water",
 			"reference": "MSDM13,M186",
-			"local_notes": "Iron Magic. Minimum radius 2 yards",
+			"local_notes": "Iron Magic",
 			"tags": [
 				"Protection & Warning",
 				"Water"
@@ -1312,7 +1312,7 @@
 			"id": "pY51u79fVYapbrvu5",
 			"name": "Blast Ball",
 			"reference": "MSDM19",
-			"local_notes": "Thaumaturgetics. Damage is divided by the distance in yards",
+			"local_notes": "Thaumaturgetics",
 			"tags": [
 				"Fire"
 			],
@@ -1383,7 +1383,7 @@
 			"id": "pZ1V8UTvfr-WWDkmR",
 			"name": "Stroke of Lightning",
 			"reference": "MSDM19",
-			"local_notes": "Thaumaturgetics. Also attacks everyone behind the target, at -1 per die",
+			"local_notes": "Thaumaturgetics",
 			"tags": [
 				"Air",
 				"Weather"
@@ -1456,7 +1456,7 @@
 			"id": "pJzFBFKSYpNzhuy5D",
 			"name": "Transference Bolt",
 			"reference": "MSDM19",
-			"local_notes": "Thaumaturgetics. High skill doesn't reduce the cost",
+			"local_notes": "Thaumaturgetics",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Missile",
@@ -1520,7 +1520,7 @@
 			"id": "pYYCPyTyG0Hfjhl4A",
 			"name": "Disrupt",
 			"reference": "MSDM23",
-			"local_notes": "Way of Echoes. 1 yard of range per die",
+			"local_notes": "Way of Echoes",
 			"tags": [
 				"Sound"
 			],
@@ -1650,7 +1650,7 @@
 			"id": "p9RcwRNDZ5AKSuThQ",
 			"name": "Mind-Whip",
 			"reference": "MSDM24",
-			"local_notes": "Way of Echoes. 1d HP of injury per energy point",
+			"local_notes": "Way of Echoes",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -1727,7 +1727,7 @@
 			"id": "pAGbYkhopZmjKT6Kw",
 			"name": "Pacify",
 			"reference": "MSDM24",
-			"local_notes": "Way of Echoes. Minimum radius 2 yards",
+			"local_notes": "Way of Echoes",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Area",
@@ -1804,7 +1804,7 @@
 			"id": "pr3SAV47RgPzqXrZu",
 			"name": "Mana Vortex",
 			"reference": "MSDM27",
-			"local_notes": "Pentaclism. HP of injury equal to your Magery",
+			"local_notes": "Pentaclism",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -1894,7 +1894,7 @@
 			"id": "pb18srLoakLaFRtPp",
 			"name": "Mind over Matter",
 			"reference": "MSDM27",
-			"local_notes": "Pentaclism. Per replaces DX",
+			"local_notes": "Pentaclism",
 			"difficulty": "iq/h",
 			"power_source": "Arcane",
 			"spell_class": "Regular",
@@ -2246,7 +2246,7 @@
 			"id": "pLZtvqGOV80_tWJxv",
 			"name": "Mass Charm",
 			"reference": "MSDM31",
-			"local_notes": "The Mirrored Gaze. Minimum radius 2 yards",
+			"local_notes": "The Mirrored Gaze",
 			"tags": [
 				"Mind Control"
 			],
@@ -2341,7 +2341,7 @@
 			"id": "pO3YQFwgjDRZmwRvM",
 			"name": "Mass Hallucination",
 			"reference": "MSDM32",
-			"local_notes": "The Mirrored Gaze. Minimum radius 2 yards",
+			"local_notes": "The Mirrored Gaze",
 			"tags": [
 				"Mind Control"
 			],
@@ -2436,7 +2436,7 @@
 			"id": "pwBJp0EfV5qKE3Dgb",
 			"name": "Mass Invisibility",
 			"reference": "MSDM32",
-			"local_notes": "The Mirrored Gaze. Minimum radius 2 yards",
+			"local_notes": "The Mirrored Gaze",
 			"tags": [
 				"Light & Darkness"
 			],
