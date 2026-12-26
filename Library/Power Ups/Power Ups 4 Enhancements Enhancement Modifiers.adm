@@ -6,6 +6,7 @@
 			"id": "m2NfIMmT_Jlux93pB",
 			"name": "Affects Insubstantial, Selective",
 			"reference": "PU4:12,P99",
+			"reference_highlight": "Selective",
 			"cost_adj": "30%"
 		},
 		{
@@ -19,12 +20,14 @@
 			"id": "m61Ke12nQIvpNUg7y",
 			"name": "Affects Substantial, Selective",
 			"reference": "PU4:12,P99",
+			"reference_highlight": "Selective",
 			"cost_adj": "50%"
 		},
 		{
 			"id": "maIUDUUSBai04nlbA",
 			"name": "Alternative Enhancements (@Enhancements@)",
 			"reference": "PU4:13",
+			"reference_highlight": "Alternative Enhancements",
 			"local_notes": "Level is the highest cost plus 1/5 of the others",
 			"cost_adj": "+1%",
 			"levels": 5
@@ -33,6 +36,7 @@
 			"id": "mJ4fxQ_hJHsqPgccX",
 			"name": "Based on @Different Attribute@, Own Roll",
 			"reference": "PU4:12,P100",
+			"reference_highlight": "Based on (Different Attribute), Own Roll",
 			"cost_adj": "20%"
 		},
 		{
@@ -114,6 +118,7 @@
 			"id": "mAhlwPrxGuFJnBG-6",
 			"name": "Cosmic",
 			"reference": "PU4:8,P101",
+			"reference_highlight": "No die roll required",
 			"local_notes": "No die roll required",
 			"cost_adj": "+100%"
 		},
@@ -135,6 +140,7 @@
 			"id": "mBxC2zWgIXVo0nsv1",
 			"name": "Cosmic",
 			"reference": "PU4:8,P101",
+			"reference_highlight": "No active defense allowed",
 			"local_notes": "No active defense allowed",
 			"cost_adj": "+300%"
 		},
@@ -295,6 +301,7 @@
 			"id": "mbr99sToUa0OIDmcE",
 			"name": "Low Signature, Variable",
 			"reference": "PU4:15,P103",
+			"reference_highlight": "Low Signature, Variable",
 			"cost_adj": "5%",
 			"levels": 1
 		},
@@ -339,18 +346,21 @@
 			"id": "mwAoLlippnK1Tr097",
 			"name": "Time-Spanning (@Past OR Future@)",
 			"reference": "PU4:17,P109",
+			"reference_highlight": "Time-Spanning",
 			"cost_adj": "50%"
 		},
 		{
 			"id": "mkFgJH_yJyYcq12CD",
 			"name": "Time-Spanning (Past & Future)",
 			"reference": "PU4:17,P109",
+			"reference_highlight": "Time-Spanning",
 			"cost_adj": "100%"
 		},
 		{
 			"id": "mgshYqaHCvU3ASyCo",
 			"name": "Time-Spanning (Past & Future)",
 			"reference": "PU4:17,P109",
+			"reference_highlight": "Time-Spanning",
 			"local_notes": "No Function in the Present",
 			"cost_adj": "50%"
 		},
@@ -358,6 +368,7 @@
 			"id": "mScDjZ0MiPvBEgHt3",
 			"name": "Time-Spanning (@Past OR Future@)",
 			"reference": "PU4:17,P109",
+			"reference_highlight": "Time-Spanning",
 			"local_notes": "No Function in the Present"
 		},
 		{
@@ -378,6 +389,7 @@
 			"id": "mVFTCZjNBE3JG9BXV",
 			"name": "World Spanning",
 			"reference": "PU4:18,P109",
+			"reference_highlight": "World-Spanning",
 			"local_notes": "Only other Worlds or Planes",
 			"cost_adj": "50%"
 		},
@@ -385,6 +397,7 @@
 			"id": "mXxBxWWJbiCbPz47G",
 			"name": "World Spanning",
 			"reference": "PU4:18,P109",
+			"reference_highlight": "World-Spanning",
 			"local_notes": "Other Worlds & Current World",
 			"cost_adj": "100%"
 		},
@@ -457,12 +470,14 @@
 					"id": "mnFB2IxrfJKo49dXm",
 					"name": "Delay, Supernatural (@Fixed Trigger@)",
 					"reference": "PU4:18,P102",
+					"reference_highlight": "Delay",
 					"cost_adj": "50%"
 				},
 				{
 					"id": "m9qOgPD28mVVOwVHb",
 					"name": "Delay, Supernatural",
 					"reference": "PU4:18,P102",
+					"reference_highlight": "Delay",
 					"local_notes": "Variable Trigger",
 					"cost_adj": "100%"
 				},
@@ -495,6 +510,7 @@
 					"id": "m9-xKxo6meE3CDfA1",
 					"name": "Fragmentation, Cutting",
 					"reference": "PU4:19,B104",
+					"reference_highlight": "Fragmentation, Cutting",
 					"cost_adj": "15%",
 					"levels": 1
 				},
@@ -502,6 +518,7 @@
 					"id": "ms4oHyYfSpVxKsrON",
 					"name": "Fragmentation, Hot",
 					"reference": "PU4:19,B104",
+					"reference_highlight": "Hot Fragments",
 					"cost_adj": "15%",
 					"levels": 1
 				},
@@ -509,6 +526,7 @@
 					"id": "mgyW2HN8y5KV0RTWO",
 					"name": "Fragmentation, Impaling",
 					"reference": "PU4:19,P102",
+					"reference_highlight": "Fragmentation, Impaling",
 					"cost_adj": "20%",
 					"levels": 1
 				},
@@ -516,6 +534,7 @@
 					"id": "mEf8IUQQ5bpfYksTT",
 					"name": "Fragmentation, Large Piercing",
 					"reference": "PU4:19,P102",
+					"reference_highlight": "Fragmentation, Large Piercing",
 					"cost_adj": "15%",
 					"levels": 1
 				},
@@ -529,6 +548,7 @@
 					"id": "mjsU0VRktfBQca7eG",
 					"name": "Incendiary, Burning Attack",
 					"reference": "PU4:19",
+					"reference_highlight": "For Burning Attack, this enhancement",
 					"local_notes": "Levels 2, 3, and 4 also need Cosmic at +50%, +100%, and +300%",
 					"cost_adj": "+10%",
 					"levels": 1
@@ -537,6 +557,7 @@
 					"id": "mQ9boQ3GquCiY46xX",
 					"name": "Melee Capable",
 					"reference": "PU4:19",
+					"reference_highlight": "Melee-Capable",
 					"local_notes": "Plus the cost of Melee Attack for its reach",
 					"cost_adj": "40%"
 				},
@@ -556,6 +577,7 @@
 					"id": "mqINdzHXCI4hNWle6",
 					"name": "ST Based",
 					"reference": "PU4:20,P103",
+					"reference_highlight": "ST-Based",
 					"cost_adj": "100%"
 				},
 				{
