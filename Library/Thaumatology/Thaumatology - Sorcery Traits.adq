@@ -99,7 +99,6 @@
 			"id": "tz35OH5TWZNSdQzvm",
 			"name": "Air Jet",
 			"reference": "TSOR12",
-			"local_notes": "Jet, Obvious, 20 yards. Knocks back without injury, but hurts gaseous beings and swarms",
 			"tags": [
 				"Air",
 				"Mental",
@@ -130,7 +129,7 @@
 						"base_leveled": "1d"
 					},
 					"usage": "Beam",
-					"usage_notes": "Add Sorcery Talent. Can't be parried. Full damage, doubled, to Diffuse targets",
+					"usage_notes": "Add Sorcery Talent",
 					"reach": "1-20",
 					"defaults": [
 						{
@@ -174,7 +173,6 @@
 			"id": "taeOCJlhlglpNea3S",
 			"name": "Animal Control",
 			"reference": "TSOR13",
-			"local_notes": "Resisted by Will, casting roll IQ, any range. General orders to one animal or a square yard of a swarm, with IQ 5 or less. Lasts while you concentrate, then 1 min per point of victory",
 			"tags": [
 				"Animal",
 				"Mental",
@@ -204,7 +202,6 @@
 			"id": "tt5Wi24LMbOWeefJB",
 			"name": "Awaken Computer",
 			"reference": "TSOR24",
-			"local_notes": "By touch, 1 hr. A helpful spirit in the computer has skill 12 with it, +3 per level after the first",
 			"tags": [
 				"Mental",
 				"Sorcery",
@@ -239,7 +236,6 @@
 			"id": "tSeETECxn94NKHhk8",
 			"name": "Blight",
 			"reference": "TSOR23",
-			"local_notes": "Area, resisted by the best HT+SM of a plant there, casting roll Will, any range, permanent. 2 yards, doubled by each level after the first. Plants grow and yield half as much and have -2 to HT",
 			"tags": [
 				"Mental",
 				"Plant",
@@ -274,7 +270,6 @@
 			"id": "tXEx3W7AbunwCg_ws",
 			"name": "Body of Wood",
 			"reference": "TSOR23",
-			"local_notes": "Buff, 100 yards, 30 min. The meta-trait Body of Wood. Gear of up to BL changes, too",
 			"tags": [
 				"Mental",
 				"Plant",
@@ -304,7 +299,6 @@
 			"id": "t_5kaMRw0t8uyoazM",
 			"name": "Cancel Spells",
 			"reference": "TSOR20",
-			"local_notes": "On yourself, casting roll Will. Ends any of your own spells",
 			"tags": [
 				"Mental",
 				"Sorcery",
@@ -333,7 +327,6 @@
 			"id": "t8CRdA7PmOVP7RSOK",
 			"name": "Complex Illusion",
 			"reference": "TSOR18",
-			"local_notes": "Area, 100 yards, maintained. 2 yards, doubled by each level after the first. Sight and sound, IQ or Artist (Illusion) against Per to fool someone",
 			"tags": [
 				"Illusion & Creation",
 				"Mental",
@@ -368,7 +361,6 @@
 			"id": "tkGx53A7jtbnOOtmz",
 			"name": "Cool",
 			"reference": "TSOR26",
-			"local_notes": "Area, 100 yards, maintained. 2 yards, doubled by each level after the first. Lowers the temperature",
 			"tags": [
 				"Mental",
 				"Sorcery",
@@ -453,7 +445,6 @@
 			"id": "tPt63n1FYqDexMNjB",
 			"name": "Create Object",
 			"reference": "TSOR18",
-			"local_notes": "Casting roll IQ, 10 sec to cast, maintained. Puts a simple, common object of up to 3 lbs. into your hand, or 5, 7, 10, 15, 20, 30 lbs. and so on at higher levels",
 			"tags": [
 				"Illusion & Creation",
 				"Mental",
@@ -488,7 +479,6 @@
 			"id": "tqpNdQsGeBUu7nUwB",
 			"name": "Delayed Message",
 			"reference": "TSOR24,SSS5",
-			"local_notes": "Area, casting roll IQ, any range, lasts until triggered. Leaves a spoken message for someone who will come there",
 			"tags": [
 				"Mental",
 				"Sorcery",
@@ -518,7 +508,6 @@
 			"id": "txxVvD24PCu82eoip",
 			"name": "Detect Magic",
 			"reference": "TSOR19",
-			"local_notes": "Information, casting roll IQ, any range. Whether something that you see or touch is under a spell or enchanted",
 			"tags": [
 				"Knowledge",
 				"Mental",
@@ -548,7 +537,6 @@
 			"id": "tZEo84k4yH8OHOdO4",
 			"name": "Disintegrate",
 			"reference": "TSOR20",
-			"local_notes": "Resisted by HT+SM, casting roll Will, any range. Destroys an inanimate object if you win by 5 or more, else gives it -5 to HT and -10 to DR for 3 min",
 			"tags": [
 				"Making & Breaking",
 				"Mental",
@@ -578,7 +566,6 @@
 			"id": "tVRutHEvIA_sILa50",
 			"name": "Dispel Magic",
 			"reference": "TSOR21",
-			"local_notes": "Area, resisted by each spell, casting roll Will, any range. 2 yards, doubled by each level after the first. Ends all spells on what is there",
 			"tags": [
 				"Mental",
 				"Meta",
@@ -613,7 +600,6 @@
 			"id": "t8fXBxv03_OHvcS7k",
 			"name": "Divination",
 			"reference": "TSOR19",
-			"local_notes": "Information, casting roll IQ, by touch, 10 min to cast. A vision of the subject's future about your question",
 			"tags": [
 				"Knowledge",
 				"Mental",
@@ -653,7 +639,6 @@
 			"id": "tpMMkSk7nGtSI_DwN",
 			"name": "Enchant",
 			"reference": "TSOR15",
-			"local_notes": "Obvious, casting roll IQ, by touch, truly permanent. Puts spells that you know into items",
 			"tags": [
 				"Enchantment",
 				"Mental",
@@ -683,7 +668,6 @@
 			"id": "tJ1ymxUt4VBUeng14",
 			"name": "Flesh to Stone",
 			"reference": "TSOR15",
-			"local_notes": "Resisted by HT, casting roll Will, any range, permanent. Turns a living subject with all it carries into stone. Immune to Dispel Magic",
 			"tags": [
 				"Earth",
 				"Mental",
@@ -713,7 +697,6 @@
 			"id": "tnOqXRyHnEiO8BRfw",
 			"name": "Gift of Tongues",
 			"reference": "TSOR14",
-			"local_notes": "Buff, 100 yards, 30 min. The subject speaks and understands one spoken language, which you choose as you cast",
 			"tags": [
 				"Communication & Empathy",
 				"Mental",
@@ -743,7 +726,6 @@
 			"id": "tXgOD7IDfg8cx_MPy",
 			"name": "Grease",
 			"reference": "TSOR22",
-			"local_notes": "Area, casting roll IQ, 100 yards, 30 sec. 2 yards, +1 yard per level after the first. -2 to DX there, and those who move roll DX-2 each turn or fall",
 			"tags": [
 				"Mental",
 				"Movement",
@@ -778,7 +760,6 @@
 			"id": "tG0575TE19FF_52Th",
 			"name": "Haircut",
 			"reference": "TSOR14",
-			"local_notes": "Resisted by HT, casting roll DX or Professional Skill (Barber), 10 yards. Trims hair, beard or fur as you like",
 			"tags": [
 				"Body Control",
 				"Mental",
@@ -808,7 +789,6 @@
 			"id": "t1hVFgd1Xaho2ycap",
 			"name": "Icy Weapon",
 			"reference": "TSOR25",
-			"local_notes": "Weapon Buff, 100 yards, 3 min. The weapon does 1d burning damage from cold as a follow-up",
 			"tags": [
 				"Mental",
 				"Sorcery",
@@ -838,7 +818,6 @@
 			"id": "tan9ZRQT0xAaRe9fn",
 			"name": "Ignite Fire",
 			"reference": "TSOR16",
-			"local_notes": "By touch, while you stare at it. Sets fire to anything from Super-Flammable to Resistant",
 			"tags": [
 				"Fire",
 				"Mental",
@@ -878,7 +857,6 @@
 			"id": "tQalWLRTgiEqqUTyy",
 			"name": "Inspired Creation",
 			"reference": "TSOR20",
-			"local_notes": "Buff, 100 yards, once a day per level. A mundane work that you watched being made is a critical success, which costs its maker 6 FP. Levels after the first need the GM's approval",
 			"tags": [
 				"Making & Breaking",
 				"Mental",
@@ -913,7 +891,6 @@
 			"id": "tSTC966DtOrMNvl81",
 			"name": "Lesser Geas",
 			"reference": "TSOR21",
-			"local_notes": "Resisted by Will, casting roll Will, any range, lasts until fulfilled. A feasible task becomes the subject's first priority. Immune to Dispel Magic",
 			"tags": [
 				"Mental",
 				"Mind Control",
@@ -943,7 +920,6 @@
 			"id": "tCUHjK5lmA9AEZs18",
 			"name": "Light",
 			"reference": "TSOR19",
-			"local_notes": "Casting roll IQ, 100 yards, 1 min. Daylight in a 10-yard radius. Concentrate to move it by 1 yard per level each second",
 			"tags": [
 				"Light & Darkness",
 				"Mental",
@@ -978,7 +954,6 @@
 			"id": "tJX0rVld0PGRDH0tL",
 			"name": "Locksmith",
 			"reference": "TSOR22",
-			"local_notes": "10 yards, maintained. Open a lock that you see, with Lockpicking+4 or IQ-1. +2 or +4 to other fine work",
 			"tags": [
 				"Mental",
 				"Movement",
@@ -1008,7 +983,6 @@
 			"id": "tPT5IAntImBCXt09A",
 			"name": "Magelock",
 			"reference": "TSOR23,SPWS7",
-			"local_notes": "By touch, 5 hrs. Locks a door, window or the like. +5 DR per level after the first against breaking it open",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1043,7 +1017,6 @@
 			"id": "tsIWnZ-TVplsZgwC0",
 			"name": "Minor Healing",
 			"reference": "TSOR17",
-			"local_notes": "Casting roll IQ, by touch. Heals 1d HP and stops bleeding, at -3 for each success with the same subject that day. A failure costs 1d FP",
 			"tags": [
 				"Healing",
 				"Mental",
@@ -1073,7 +1046,6 @@
 			"id": "tZT6vuTGAjgtbyyVf",
 			"name": "No-Smell",
 			"reference": "TSOR13",
-			"local_notes": "Buff, 100 yards, 30 min. The subject and its gear have no scent",
 			"tags": [
 				"Air",
 				"Mental",
@@ -1103,7 +1075,6 @@
 			"id": "tQ5Xsp0wo00MLotV_",
 			"name": "Penetrating Weapon",
 			"reference": "TSOR16",
-			"local_notes": "Weapon Buff, 100 yards, 3 min. Armor divisor (2), (3), (5), (10) and (100) at levels 1 to 5, ignores DR at level 6",
 			"tags": [
 				"Enchantment",
 				"Mental",
@@ -1139,7 +1110,6 @@
 			"id": "t75fzOOGdbCPmxN6v",
 			"name": "Planar Visit",
 			"reference": "TSOR16",
-			"local_notes": "On yourself, casting roll IQ, 10 sec to cast, maintained. Your spirit visits another plane, visible but insubstantial, while your body lies unconscious",
 			"tags": [
 				"Gate",
 				"Mental",
@@ -1200,7 +1170,6 @@
 			"id": "tN1rLF1gdrvVHpVxj",
 			"name": "Predict Weather",
 			"reference": "TSOR26",
-			"local_notes": "Information, casting roll IQ, 10 min to cast. The local weather of the next day, +1 day for every 2 points of success, or hours instead of days",
 			"tags": [
 				"Mental",
 				"Sorcery",
@@ -1240,7 +1209,6 @@
 			"id": "tQ4xoIfpHR_zg-v-f",
 			"name": "Preserve Fuel",
 			"reference": "TSOR25",
-			"local_notes": "Area, casting roll Will, 100 yards, 2 months. 2 yards, doubled by each level after the first. Fuel doesn't spoil, evaporate or decay",
 			"tags": [
 				"Mental",
 				"Sorcery",
@@ -1275,7 +1243,6 @@
 			"id": "tyQKOzkJOQYURsL6Q",
 			"name": "Relieve Madness",
 			"reference": "TSOR17",
-			"local_notes": "Resisted by Will, casting roll IQ, any range, 3 days. Removes mental disadvantages that count as insanity, by a second contest with IQ or Brainwashing at -1 per -5 points",
 			"tags": [
 				"Healing",
 				"Mental",
@@ -1305,7 +1272,6 @@
 			"id": "t6d8o-MYSh3O9ykTK",
 			"name": "Remove Curse",
 			"reference": "TSOR21",
-			"local_notes": "Resisted by the spell, casting roll Will, any range. Ends one spell, even if it is immune to Dispel Magic",
 			"tags": [
 				"Mental",
 				"Meta",
@@ -1335,7 +1301,6 @@
 			"id": "t1DjgCtfgAbCTKJdP",
 			"name": "Repel Animals",
 			"reference": "TSOR14",
-			"local_notes": "Area, resisted by IQ, casting roll Will, any range, 50 min. 2 yards, doubled by each level after the first. Animals leave and stay out, except those you exclude",
 			"tags": [
 				"Animal",
 				"Mental",
@@ -1370,7 +1335,6 @@
 			"id": "ttc11s6_CNcL2W1hp",
 			"name": "Reverse Missiles",
 			"reference": "TSOR24,SPWS11",
-			"local_notes": "Buff, 100 yards, 3 min. Ranged attacks with a basic damage of up to 2d per level hit the attacker instead",
 			"tags": [
 				"Mental",
 				"Protection & Warning",
@@ -1405,7 +1369,6 @@
 			"id": "tIt7-iKI-JxVfhv-X",
 			"name": "Scryguard",
 			"reference": "TSOR21",
-			"local_notes": "Buff, 100 yards, 5 hrs. Information spells that look for the subject lose 10 points of their margin of success",
 			"tags": [
 				"Mental",
 				"Meta",
@@ -1435,7 +1398,6 @@
 			"id": "tXk1QEdf3fnl5EAyW",
 			"name": "Sense Life",
 			"reference": "TSOR15",
-			"local_notes": "Information, casting roll Per, any range. The directions to all living beings nearby, and what they are with an IQ roll",
 			"tags": [
 				"Communication & Empathy",
 				"Mental",
@@ -1475,7 +1437,6 @@
 			"id": "todyNgvrL1-TI7Pc0",
 			"name": "Shape Fire",
 			"reference": "TSOR16",
-			"local_notes": "Casting roll IQ, 100 yards, maintained. Shapes a fire with a radius of up to 1 yard per level, and walks it with a Move of 1 per level",
 			"tags": [
 				"Fire",
 				"Mental",
@@ -1509,7 +1470,6 @@
 			"id": "tto2lAgqHP2EtRcYV",
 			"name": "Steal Vitality",
 			"reference": "TSOR22",
-			"local_notes": "By touch, maintained. A willing or helpless subject loses 1 HP per level every 2 sec, and you regain 1 HP for every 3",
 			"tags": [
 				"Mental",
 				"Necromancy",
@@ -1544,7 +1504,6 @@
 			"id": "tDWyuPMNLQbe281J7",
 			"name": "Sunbolt",
 			"reference": "TSOR19",
-			"local_notes": "Missile, Obvious, 100 yards. A beam of sunlight, which a mirror can turn away",
 			"tags": [
 				"Light & Darkness",
 				"Mental",
@@ -1575,7 +1534,7 @@
 						"base_leveled": "1d"
 					},
 					"usage": "Beam",
-					"usage_notes": "Add Sorcery Talent. Tight beam. +1d injury to beings with a Weakness to sunlight",
+					"usage_notes": "Add Sorcery Talent",
 					"accuracy": "3",
 					"range": "10/100",
 					"rate_of_fire": "1",
@@ -1622,7 +1581,6 @@
 			"id": "tWUo7jJSm_fHKW5Bo",
 			"name": "Suspend Time",
 			"reference": "TSOR17",
-			"local_notes": "Area, resisted by the best Will there, casting roll Will, any range, 30 min. 2 yards, doubled by each level after the first. Nothing there moves or can be harmed. Immune to Dispel Magic",
 			"tags": [
 				"Gate",
 				"Mental",
@@ -1657,7 +1615,6 @@
 			"id": "tVhrfsjDe2IXIAZ-d",
 			"name": "Tanglefoot",
 			"reference": "TSOR14",
-			"local_notes": "Resisted by DX, casting roll Will, any range. The subject falls over",
 			"tags": [
 				"Body Control",
 				"Mental",
@@ -1687,7 +1644,6 @@
 			"id": "ta9RC0eWESk5f6zCF",
 			"name": "Terror",
 			"reference": "TSOR22",
-			"local_notes": "Area, 100 yards. A Fright Check for all within 10 yards, at -1 per level after the first",
 			"tags": [
 				"Mental",
 				"Mind Control",
@@ -1722,7 +1678,6 @@
 			"id": "tUYRHaaZm20f2SlwI",
 			"name": "Thunderclap",
 			"reference": "TSOR24,SSS11",
-			"local_notes": "Area, resisted by HT, casting roll Will, any range. 2 yards, doubled by each level after the first. Deafens for 10 min per point of failure",
 			"tags": [
 				"Mental",
 				"Sorcery",
@@ -1757,7 +1712,6 @@
 			"id": "tFQpKy6LWEeBOcKvQ",
 			"name": "Turn Zombie",
 			"reference": "TSOR22",
-			"local_notes": "Area, 100 yards. 2 yards, doubled by each level after the first. Hurts mindless undead, which flee you for 15 hrs. if they fail a roll against HT+DR",
 			"tags": [
 				"Mental",
 				"Necromancy",
@@ -1789,7 +1743,7 @@
 						"base": "1d"
 					},
 					"usage": "Gaze",
-					"usage_notes": "Add Sorcery Talent, and 4 for aiming at an area. Hits every zombie there, ignores DR",
+					"usage_notes": "Add Sorcery Talent, and 4 for aiming at an area",
 					"range": "100",
 					"rate_of_fire": "1",
 					"defaults": [
@@ -1834,7 +1788,6 @@
 			"id": "t8hYvwrnQQi38Wjlx",
 			"name": "Walk Through Earth",
 			"reference": "TSOR15",
-			"local_notes": "Buff, 100 yards, 9 min. The subject walks through dirt, clay, mud and sand, with up to Light encumbrance",
 			"tags": [
 				"Earth",
 				"Mental",
@@ -1874,7 +1827,6 @@
 			"id": "t6wVzkVHVQCzRjk9h",
 			"name": "Whirlpool",
 			"reference": "TSOR25",
-			"local_notes": "Area, casting roll IQ, 100 yards, maintained. At least 4 levels. 1 yard per level. Swimming and boating there at -1 per level, +1 per yard from the center, or be pulled in",
 			"tags": [
 				"Mental",
 				"Sorcery",
