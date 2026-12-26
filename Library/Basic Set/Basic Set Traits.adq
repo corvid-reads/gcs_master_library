@@ -1147,6 +1147,7 @@
 							"id": "mUIQcwX5_q5D9pVXZ",
 							"name": "Negates @Disadvantage@",
 							"reference": "P41",
+							"reference_highlight": "Negated Disadvantage",
 							"local_notes": "1 point per level",
 							"cost_adj": "+10%",
 							"levels": 1,
@@ -1156,6 +1157,7 @@
 							"id": "mcUTsjCMO5s9pd0dn",
 							"name": "Secondary Negates @Disadvantage@",
 							"reference": "P41",
+							"reference_highlight": "Negated Disadvantage",
 							"local_notes": "1 point per level",
 							"cost_adj": "+2%",
 							"levels": 1,
@@ -4567,6 +4569,7 @@
 					"id": "mr-9_2waSNaDYg1x2",
 					"name": "Projection",
 					"reference": "P44",
+					"reference_highlight": "Projection:",
 					"local_notes": "Only affects insubstantial world",
 					"disabled": true
 				},
@@ -13351,6 +13354,7 @@
 					"id": "mKZ1UP_ktI_7yVh9l",
 					"name": "Infiltration",
 					"reference": "P53",
+					"reference_highlight": "Infiltration:",
 					"cost_adj": "+40%",
 					"disabled": true
 				},
@@ -13358,6 +13362,7 @@
 					"id": "m-PctE-Ki7Ic5jfWa",
 					"name": "Swarm",
 					"reference": "P53",
+					"reference_highlight": "Swarm:",
 					"local_notes": "Can't affect the material world while scattered",
 					"cost_adj": "+80%",
 					"disabled": true
@@ -13366,6 +13371,7 @@
 					"id": "mXM2uCwvXoY-zVj9o",
 					"name": "Swarm",
 					"reference": "P53",
+					"reference_highlight": "Swarm:",
 					"local_notes": "Can affect the material world while scattered",
 					"cost_adj": "+160%",
 					"disabled": true
@@ -21117,6 +21123,7 @@
 					"id": "msGBgiInj5_T0ts2k",
 					"name": "Fringe",
 					"reference": "P57",
+					"reference_highlight": "Fringe:",
 					"cost_adj": "-10%",
 					"disabled": true
 				}
@@ -28404,6 +28411,7 @@
 					"id": "mtY4cUxi3mzNGr-88",
 					"name": "Specialized",
 					"reference": "P68",
+					"reference_highlight": "Specialized:",
 					"local_notes": "@Basis: Carbon Based@",
 					"cost_adj": "-10%",
 					"disabled": true
@@ -28412,6 +28420,7 @@
 					"id": "msdVo96-lwklhRGNH",
 					"name": "Specialized",
 					"reference": "P68",
+					"reference_highlight": "Specialized:",
 					"local_notes": "@Planet of Origin: Terran@",
 					"cost_adj": "-20%",
 					"disabled": true
@@ -28420,6 +28429,7 @@
 					"id": "mOuLSb6bfqrMxCv34",
 					"name": "Specialized",
 					"reference": "P68",
+					"reference_highlight": "Specialized:",
 					"local_notes": "@Kingdom: Animalia@",
 					"cost_adj": "-25%",
 					"disabled": true
@@ -28428,6 +28438,7 @@
 					"id": "moDInHVznBPytTLtw",
 					"name": "Specialized",
 					"reference": "P68",
+					"reference_highlight": "Specialized:",
 					"local_notes": "@Class: Mammalia@",
 					"cost_adj": "-30%",
 					"disabled": true
@@ -28436,6 +28447,7 @@
 					"id": "mRmsWOCf-5wqAc3D1",
 					"name": "Specialized",
 					"reference": "P68",
+					"reference_highlight": "Specialized:",
 					"local_notes": "@Species: Canis Lupus@",
 					"cost_adj": "-40%",
 					"disabled": true
@@ -36145,6 +36157,7 @@
 					"id": "mCvipetVKbkkakoXk",
 					"name": "Active",
 					"reference": "P83",
+					"reference_highlight": "Active:",
 					"cost_adj": "300%",
 					"disabled": true
 				}

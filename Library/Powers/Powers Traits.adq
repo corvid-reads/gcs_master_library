@@ -1709,6 +1709,7 @@
 			"id": "tANykeguQvHuHo2Y-",
 			"name": "Force Construct Talent",
 			"reference": "P128",
+			"reference_highlight": "Force Constructs Talent",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -2131,6 +2132,7 @@
 					"id": "mOMSdlNapPhZ-GxbZ",
 					"name": "Independence",
 					"reference": "P95",
+					"reference_highlight": "Independence:",
 					"cost_adj": "+40%",
 					"disabled": true
 				},
@@ -2385,6 +2387,7 @@
 					"id": "mSFBoDxwnm2Y6dprJ",
 					"name": "Heals FP",
 					"reference": "P96",
+					"reference_highlight": "Heals FP:",
 					"local_notes": "After HP",
 					"cost_adj": "30%",
 					"disabled": true
@@ -2393,6 +2396,7 @@
 					"id": "m7zGVd3yQWnH9ahZG",
 					"name": "Heals FP",
 					"reference": "P96",
+					"reference_highlight": "Heals FP:",
 					"local_notes": "Player Chooses",
 					"cost_adj": "60%",
 					"disabled": true
@@ -2408,6 +2412,7 @@
 					"id": "m0u4_tFp3ths3GtLy",
 					"name": "Steal FP then HP",
 					"reference": "P96",
+					"reference_highlight": "Steal FP",
 					"cost_adj": "50%",
 					"disabled": true
 				},
@@ -2429,6 +2434,7 @@
 					"id": "mLp5803NJx_aNyp02",
 					"name": "Steal DX",
 					"reference": "P96",
+					"reference_highlight": "Steal (Other Score):",
 					"cost_adj": "300%",
 					"disabled": true
 				},
@@ -2436,6 +2442,7 @@
 					"id": "mmsxCtGaOy4zRIY_k",
 					"name": "Steal IQ",
 					"reference": "P96",
+					"reference_highlight": "Steal (Other Score):",
 					"cost_adj": "300%",
 					"disabled": true
 				},
@@ -2459,6 +2466,7 @@
 					"id": "mO06Wza1l_rXuwvZ5",
 					"name": "Only Heals FP",
 					"reference": "P96",
+					"reference_highlight": "Only Heals FP:",
 					"cost_adj": "-20%",
 					"disabled": true
 				},
@@ -3273,6 +3281,7 @@
 			"id": "tTj1bAQl8ssfTKYfS",
 			"name": "Protected Power (@Power@)",
 			"reference": "P69",
+			"reference_highlight": "Protected Power:",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -4013,6 +4022,7 @@
 					"id": "mudfXS7elzqUsdzRg",
 					"name": "Physical Only",
 					"reference": "B71",
+					"reference_highlight": "Physical:",
 					"cost_adj": "+50%",
 					"disabled": true
 				},
