@@ -1450,6 +1450,7 @@
 			"id": "qi6_m0H7T1HItJntU",
 			"name": "Gambler's Token",
 			"reference": "T153",
+			"reference_highlight": "Gambler’s Token",
 			"local_notes": "20 min, or 3 energy",
 			"tags": [
 				"Magical",
@@ -1778,6 +1779,7 @@
 			"id": "qBdkmDNUOtoaJzOl-",
 			"name": "Hunter's Blessing",
 			"reference": "T156",
+			"reference_highlight": "Hunter’s Blessing",
 			"local_notes": "1dx10 min, or 9+ energy",
 			"tags": [
 				"Magical",
@@ -1800,6 +1802,7 @@
 			"id": "qsRjtgVYHIIkcbTYt",
 			"name": "Hunter's Blessing",
 			"reference": "T156",
+			"reference_highlight": "Hunter’s Blessing",
 			"local_notes": "1dx10 min, or 9+ energy",
 			"tags": [
 				"Magical",
@@ -1866,6 +1869,7 @@
 			"id": "qpTEXA1lbarMzaaCt",
 			"name": "Journeyman's Blessing",
 			"reference": "T153",
+			"reference_highlight": "Journeyman’s Blessing",
 			"local_notes": "1 hr, or 8 energy",
 			"tags": [
 				"Magical",
@@ -1888,6 +1892,7 @@
 			"id": "qnVnS-8ArqFNeuAq0",
 			"name": "Journeyman's Blessing",
 			"reference": "T153",
+			"reference_highlight": "Journeyman’s Blessing",
 			"local_notes": "1 hr, or 8 energy",
 			"tags": [
 				"Magical",
@@ -1910,6 +1915,7 @@
 			"id": "qYlTaDqPXm0gXsxbc",
 			"name": "Journeyman's Curse",
 			"reference": "T153",
+			"reference_highlight": "Journeyman’s Curse",
 			"local_notes": "1 hr, or 8 energy",
 			"tags": [
 				"Magical",
@@ -1932,6 +1938,7 @@
 			"id": "qvTLep0Ahz8zBTRWa",
 			"name": "Journeyman's Curse",
 			"reference": "T153",
+			"reference_highlight": "Journeyman’s Curse",
 			"local_notes": "1 hr, or 8 energy",
 			"tags": [
 				"Magical",
@@ -2019,6 +2026,7 @@
 			"id": "qxnLfaH2KEs3Yohao",
 			"name": "Liar's Charm",
 			"reference": "T141",
+			"reference_highlight": "Liar’s Charm",
 			"local_notes": "20 min, or 3+ energy",
 			"tags": [
 				"Magical",
@@ -3466,6 +3474,7 @@
 			"id": "qaUyXgMvAnl_Z25MK",
 			"name": "Warrior's Blessing",
 			"reference": "T150",
+			"reference_highlight": "Warrior’s Blessing",
 			"local_notes": "1 hr, or 11 energy",
 			"tags": [
 				"Magical",

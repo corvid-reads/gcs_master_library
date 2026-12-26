@@ -39,6 +39,7 @@
 					"id": "mmH1aQHfMKXgLcZEX",
 					"name": "Seriously Calamity-Prone",
 					"reference": "T79",
+					"reference_highlight": "Calamity- Prone",
 					"local_notes": "Each level reduces the number of Excess Points (default: 5) which give a +1 bonus on Calamity rolls by 1.",
 					"tags": [
 						"Limitation",
@@ -84,6 +85,7 @@
 					"id": "m-mtZOR5dZTA5MoUy",
 					"name": "Threshold-based magic",
 					"reference": "T76",
+					"reference_highlight": "LIMITED MAGIC",
 					"local_notes": "Needs Threshold Magic Attributes File!"
 				},
 				{
@@ -354,6 +356,7 @@
 			"id": "tBcxSHl38eHV7REON",
 			"name": "Unusual Background (Emergency Threshold Casting)",
 			"reference": "T80",
+			"reference_highlight": "Unusual Background",
 			"tags": [
 				"Advantage",
 				"Mental"

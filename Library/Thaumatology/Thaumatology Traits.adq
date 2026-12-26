@@ -61,6 +61,7 @@
 			"id": "tDQ_-YO8U7DuobjBH",
 			"name": "Fractional Magery 0 (Path/Book)",
 			"reference": "T123",
+			"reference_highlight": "Magery 0 that partly",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -176,6 +177,7 @@
 			"id": "tsHUYaZyUTytO7lZe",
 			"name": "No-Mana Shutdown",
 			"reference": "T119",
+			"reference_highlight": "No- Mana Shutdown",
 			"tags": [
 				"Disadvantage",
 				"Exotic",
@@ -253,6 +255,7 @@
 			"id": "tNafCYiQHREkUHADw",
 			"name": "Plane-Walking Talent",
 			"reference": "T206",
+			"reference_highlight": "Walking Talent",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -271,6 +274,7 @@
 			"id": "tIVszCVwzH0Kb2AzS",
 			"name": "Power Investiture (Shamanic)",
 			"reference": "T66,B77",
+			"reference_highlight": "Power Investiture",
 			"tags": [
 				"Advantage",
 				"Mental",
@@ -407,6 +411,7 @@
 			"id": "tw-IPZOfV917cOhlW",
 			"name": "Trademark (Spell Signature)",
 			"reference": "T25,B159",
+			"reference_highlight": "Trademark",
 			"local_notes": "@Side Effect@",
 			"tags": [
 				"Disadvantage",
@@ -443,6 +448,7 @@
 			"id": "tAU7StjEQhZEeb6ZT",
 			"name": "Twisted Mana Generator",
 			"reference": "T62",
+			"reference_highlight": "twisted mana zone",
 			"local_notes": "Twists all magic within 2 yards",
 			"tags": [
 				"Advantage",
@@ -454,6 +460,7 @@
 					"id": "m6myRFS1RH_NBtZHy",
 					"name": "Increased Area",
 					"reference": "T62",
+					"reference_highlight": "Increased Area:",
 					"cost_adj": "+50%",
 					"levels": 1,
 					"disabled": true
@@ -482,6 +489,7 @@
 			"id": "tpBueBipSWKyYazbd",
 			"name": "Unknown True Name",
 			"reference": "T245",
+			"reference_highlight": "take this as a quirk",
 			"tags": [
 				"Mental",
 				"Quirk"
@@ -541,6 +549,7 @@
 					"id": "mT5OPFj_mSgOo9Qtq",
 					"name": "Area Effect",
 					"reference": "T61",
+					"reference_highlight": "Area Effect:",
 					"local_notes": "1 yard, doubled by each level after the first",
 					"cost_adj": "+50%",
 					"levels": 1,
@@ -550,6 +559,7 @@
 					"id": "mr8oJtfTlrWI3-RbS",
 					"name": "Switchable",
 					"reference": "T61",
+					"reference_highlight": "Switchable:",
 					"cost_adj": "+100%",
 					"disabled": true
 				}
@@ -563,6 +573,7 @@
 			"id": "tcV5fsMPHKE9Nik_q",
 			"name": "Word of Power (@Word@)",
 			"reference": "T179",
+			"reference_highlight": "Word of Power",
 			"tags": [
 				"Advantage",
 				"Mental",

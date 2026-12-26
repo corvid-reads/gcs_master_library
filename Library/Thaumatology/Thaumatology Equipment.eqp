@@ -6,6 +6,7 @@
 			"id": "eMRfHzxMNiGNq62yt",
 			"description": "Laboratory, Excellent (Alchemy)",
 			"reference": "T102",
+			"reference_highlight": "Alchemy as a Spiritual Discipline",
 			"local_notes": "+TL/2 to Alchemy",
 			"tags": [
 				"Tools"
@@ -24,6 +25,7 @@
 			"id": "eLbtJeKS02S_fHxQ1",
 			"description": "Laboratory, Home (Alchemy)",
 			"reference": "T102",
+			"reference_highlight": "Alchemy as a Spiritual Discipline",
 			"tags": [
 				"Tools"
 			],
@@ -41,6 +43,7 @@
 			"id": "eNJcH-ewrByFW5YLY",
 			"description": "Laboratory, Professional-Grade (Alchemy)",
 			"reference": "T102",
+			"reference_highlight": "Grade Lab:",
 			"local_notes": "+1 to Alchemy",
 			"tags": [
 				"Tools"
