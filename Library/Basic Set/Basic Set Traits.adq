@@ -10611,7 +10611,6 @@
 			"id": "teAq0a5EV_KsbRl5A",
 			"name": "Foresight",
 			"reference": "B326",
-			"local_notes": "One retroactive action per level in each game session",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -10629,7 +10628,6 @@
 			"id": "t0Slje9kHsZNRoac3",
 			"name": "Foresight (@Type of Action or Situation@)",
 			"reference": "B326",
-			"local_notes": "One retroactive action per level in each game session",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -12650,7 +12648,6 @@
 			"id": "tJMJGrklPVw2uYU2W",
 			"name": "Impulse Points",
 			"reference": "B327",
-			"local_notes": "1 point per level to spend in play in place of character points, regain 1 per game session",
 			"tags": [
 				"Advantage",
 				"Mental"
@@ -27029,7 +27026,6 @@
 			"id": "tI288sOj7ORhOGf31",
 			"name": "Omnilingual",
 			"reference": "B327",
-			"local_notes": "Accented in every language you meet, or Native with Language Talent",
 			"tags": [
 				"Advantage",
 				"Language",
@@ -38627,7 +38623,6 @@
 			"id": "tcX99RjFUF2x-Tnf4",
 			"name": "Xeno-Omnilingual",
 			"reference": "B327",
-			"local_notes": "As Omnilingual, for every world of the campaign",
 			"tags": [
 				"Advantage",
 				"Language",
